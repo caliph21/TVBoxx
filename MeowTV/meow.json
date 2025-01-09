@@ -37,6 +37,10 @@
         {
             "key": "奇虎资",
             "name": "⊕奇虎资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://caiji.qhzyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -46,6 +50,10 @@
         {
             "key": "速播资",
             "name": "⊕速播资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://subocaiji.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -55,6 +63,10 @@
         {
             "key": "天空资",
             "name": "⊕天空资源网5",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.tiankongapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -64,6 +76,10 @@
         {
             "key": "光速资",
             "name": "⊕光速资源网8",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -73,6 +89,10 @@
         {
             "key": "金鹰资",
             "name": "⊕金鹰资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://jyzyapi.com/provide/vod/?ac=list",
             "searchable": 1,
@@ -82,6 +102,10 @@
         {
             "key": "红牛资",
             "name": "⊕红牛资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -91,6 +115,10 @@
         {
             "key": "鸭鸭资",
             "name": "⊕鸭鸭资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://cj2.yayazy.net/api.php/provide/vod/from/yym3u8/?ac=list",
             "searchable": 1,
@@ -100,6 +128,10 @@
         {
             "key": "快车资",
             "name": "⊕快车资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://caiji.kczyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -109,6 +141,10 @@
         {
             "key": "AGE",
             "name": "⊕AGE动漫1",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 0,
             "api": "https://ageapi.omwjhz.com/v2/search",
             "searchable": 1,
@@ -118,6 +154,10 @@
         {
             "key": "极速资",
             "name": "⊕极速资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -127,6 +167,10 @@
         {
             "key": "闪电资",
             "name": "⊕闪电资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://xsd.sdzyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -136,6 +180,10 @@
         {
             "key": "索尼资",
             "name": "⊕索尼资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/?ac=list",
             "searchable": 1,
@@ -145,6 +193,10 @@
         {
             "key": "360",
             "name": "⊕360资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://360zy.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -154,6 +206,10 @@
         {
             "key": "新浪资",
             "name": "⊕新浪资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -163,6 +219,10 @@
         {
             "key": "虎牙资",
             "name": "⊕虎牙资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -172,6 +232,10 @@
         {
             "key": "量子资",
             "name": "⊕量子资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://cj.lziapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -181,6 +245,10 @@
         {
             "key": "豪华资",
             "name": "⊕豪华资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -190,6 +258,10 @@
         {
             "key": "云解资",
             "name": "⊕云解资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -199,6 +271,10 @@
         {
             "key": "卧龙资",
             "name": "⊕卧龙资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://collect.wolongzyw.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -208,6 +284,10 @@
         {
             "key": "黑木耳",
             "name": "⊕黑木耳资源站",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://xml02.heimuer.xyz/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -217,6 +297,10 @@
         {
             "key": "无尽资",
             "name": "⊕无尽资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -226,6 +310,10 @@
         {
             "key": "淘片资",
             "name": "⊕淘片资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 0,
             "api": "https://taopianapi.com/cjapi/mc/vod/xml",
             "searchable": 1,
@@ -235,6 +323,10 @@
         {
             "key": "八戒资",
             "name": "⊕八戒资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 0,
             "api": "http://cj.bajiecaiji.com/inc/seacmsapi.php",
             "searchable": 1,
@@ -244,6 +336,10 @@
         {
             "key": "四九资",
             "name": "⊕四九资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://49zyw.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -253,6 +349,10 @@
         {
             "key": "HW8",
             "name": "⊕HW8资源",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://huawei8.live/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -262,6 +362,10 @@
         {
             "key": "暴风资",
             "name": "⊕暴风资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -271,6 +375,10 @@
         {
             "key": "最大资",
             "name": "⊕最大资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -280,6 +388,10 @@
         {
             "key": "U酷资",
             "name": "⊕U酷资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -289,6 +401,10 @@
         {
             "key": "IKu",
             "name": "⊕IKun资源网",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://www.ikunzy.com/api.php/seaxml/vod/?ac=list",
             "searchable": 1,
@@ -298,6 +414,10 @@
         {
             "key": "魔都动",
             "name": "⊕魔都动漫",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -307,6 +427,10 @@
         {
             "key": "V酷影",
             "name": "🔅TV酷影视ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 0,
             "api": "https://www.tvkuys.xyz/api.php/app",
             "searchable": 1,
@@ -316,6 +440,10 @@
         {
             "key": "零影院",
             "name": "🔅飘零影院ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://p2100.net/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -325,6 +453,10 @@
         {
             "key": "友影视",
             "name": "🔅段友影视ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 0,
             "api": "https://shangjihuoke.com/api.php/tv.vod",
             "searchable": 1,
@@ -334,6 +466,10 @@
         {
             "key": "图资源",
             "name": "🔅影图资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://cj.vodimg.top/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -343,6 +479,10 @@
         {
             "key": "花资源",
             "name": "🔅樱花资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://yhzy.cc/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -352,6 +492,10 @@
         {
             "key": "果资源",
             "name": "🔅苹果资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://pg.fenwe078.cf/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -361,6 +505,10 @@
         {
             "key": "K资源",
             "name": "🔅TK资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -370,6 +518,10 @@
         {
             "key": "为吧影",
             "name": "🔅华为吧影视ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://cjhwba.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -379,6 +531,10 @@
         {
             "key": "耳资源",
             "name": "🔅木耳资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://json02.heimuer.xyz/api.php/provide/vod/?ac=list",
             "searchable": 1,
@@ -388,152 +544,12 @@
         {
             "key": "牛资源",
             "name": "🔅牛牛资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
             "type": 1,
             "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "少女ᝰ",
-            "name": "🔞美少女ᝰ",
-            "type": 0,
-            "api": "https://www.msnii.com/api/xml.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "肉包ᝰ",
-            "name": "🔞鲜肉包ᝰ",
-            "type": 0,
-            "api": "https://www.xrbsp.com/api/xml.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "心果ᝰ",
-            "name": "🔞开心果ᝰ",
-            "type": 0,
-            "api": "https://www.kxgav.com/api/xml.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "奶儿ᝰ",
-            "name": "🔞香奶儿ᝰ",
-            "type": 0,
-            "api": "https://www.gdlsp.com/api/xml.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "鸭ᝰ",
-            "name": "🔞老鸭ᝰ",
-            "type": 1,
-            "api": "https://api.apilyzy.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "苹果香",
-            "name": "🔞 苹果香ᝰ",
-            "type": 0,
-            "api": "https://www.pgxdy.com/api/xml.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "二代ᝰ",
-            "name": "🔞富二代ᝰ",
-            "type": 0,
-            "api": "http://f2dcj6.com/sapi?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "8乐播",
-            "name": "🔞78乐播ᝰ",
-            "type": 1,
-            "api": "https://lbapi9.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "花5ᝰ",
-            "name": "🔞桃花5ᝰ",
-            "type": 1,
-            "api": "https://thzy5.me/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "花8ᝰ",
-            "name": "🔞桃花8ᝰ",
-            "type": 1,
-            "api": "https://thzy8.me/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "K资源",
-            "name": "🔞CK资源ᝰ",
-            "type": 1,
-            "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "探ᝰ",
-            "name": "🔞探探ᝰ",
-            "type": 1,
-            "api": "https://apittzy.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "猫ᝰ",
-            "name": "🔞色猫ᝰ",
-            "type": 0,
-            "api": "https://api.maozyapi.com/inc/api.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "椒ᝰ",
-            "name": "🔞辣椒ᝰ",
-            "type": 1,
-            "api": "http://api.11bat.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "号ᝰ",
-            "name": "🔞番号ᝰ",
-            "type": 1,
-            "api": "http://fhapi9.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "地ᝰ",
-            "name": "🔞大地ᝰ",
-            "type": 0,
-            "api": "https://dadiapi.com/api.php",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
