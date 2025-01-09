@@ -1,12 +1,17 @@
 [
+{
+        "name": "天空ipv6",
+        "url": "https://github.moeyy.xyz/https://github.com/vbskycn/iptv/raw/master/tv/iptv6.txt&&&https://epg.112114.xyz/logo/{name}.png"
+    },
     {
         "name": "范明明ipv6",
         "url": "https://fanmingming.com/txt?url=https://live.fanmingming.com/tv/m3u/ipv6.m3u&&&https://epg.112114.xyz/logo/{name}.png",
         "group": 1
     },
-    {
-        "name": "天空ipv6",
-        "url": "https://mirror.ghproxy.com/https://github.com/vbskycn/iptv/raw/master/tv/iptv6.txt&&&https://epg.112114.xyz/logo/{name}.png"
+    
+   {
+        "name": "天空ipv4",
+        "url": "https://github.moeyy.xyz/https://github.com/vbskycn/iptv/raw/master/tv/iptv6.txt&&&https://epg.112114.xyz/logo/{name}.png"
     },
     {
         "name": "元尊ipv6",
