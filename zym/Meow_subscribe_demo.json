@@ -3,7 +3,7 @@
     "name": "Meow资源猫站源",
     "mac": [
         {
-            "id": "ikun_demo",
+            "id": "⊕IKun资源网",
             "name": "⊕IKun资源网",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
@@ -12,26 +12,166 @@
             "usePCUserAgent": true,
             "dtEntities": [
                 {
-                    "id": "ikm3u8",
+                    "id": "hnm3u8",
                     "sort": 0,
-                    "name": "在线播放",
+                    "name": "红牛",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
-                    "id": "kbzy",
+                    "id": "ikm3u8",
                     "sort": 1,
+                    "name": "爱看",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "wjm3u8",
+                    "sort": 2,
+                    "name": "无尽",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lzm3u8",
+                    "sort": 3,
+                    "name": "量子",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "modum3u8",
+                    "sort": 4,
+                    "name": "魔都",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "snm3u8",
+                    "sort": 5,
+                    "name": "索尼",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 6,
+                    "name": "畅快",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hw8",
+                    "sort": 7,
+                    "name": "华为8",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "heimuer",
+                    "sort": 8,
+                    "name": "黑木耳",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "nnm3u8",
+                    "sort": 9,
+                    "name": "牛牛",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "fhm3u8",
+                    "sort": 10,
+                    "name": "番号",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lajiao",
+                    "sort": 11,
+                    "name": "辣椒",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ttm3u8",
+                    "sort": 12,
+                    "name": "探探",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lbm3u8",
+                    "sort": 13,
+                    "name": "乐播",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "dadim3u8",
+                    "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
+                    "name": "CK",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkm3u8",
+                    "sort": 16,
+                    "name": "天空",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "wolong",
+                    "sort": 17,
+                    "name": "卧龙",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkyun",
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅TV酷影视ᴴ",
-            "name": "🔅TV酷影视ᴴ",
+            "id": "⊕红牛资源网",
+            "name": "⊕红牛资源网",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.tvkuys.xyz/api.php/app",
+            "api": "https://www.hongniuzy3.com/api.php/provide/vod/at/xml",
             "sort": 1,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -134,40 +274,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅飘零影院ᴴ",
-            "name": "🔅飘零影院ᴴ",
+            "id": "🔅TV酷影视ᴴ",
+            "name": "🔅TV酷影视ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://p2100.net/api.php/provide/vod/at/xml",
+            "api": "https://www.tvkuys.xyz/api.php/app",
             "sort": 2,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -270,40 +438,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅段友影视ᴴ",
-            "name": "🔅段友影视ᴴ",
+            "id": "🔅飘零影院ᴴ",
+            "name": "🔅飘零影院ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://shangjihuoke.com/api.php/tv.vod",
+            "api": "https://p2100.net/api.php/provide/vod/at/xml",
             "sort": 3,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -406,40 +602,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅影图资源ᴴ",
-            "name": "🔅影图资源ᴴ",
+            "id": "🔅段友影视ᴴ",
+            "name": "🔅段友影视ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://cj.vodimg.top/api.php/provide/vod/at/xml",
+            "api": "https://shangjihuoke.com/api.php/tv.vod",
             "sort": 4,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -542,40 +766,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅樱花资源ᴴ",
-            "name": "🔅樱花资源ᴴ",
+            "id": "🔅影图资源ᴴ",
+            "name": "🔅影图资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://yhzy.cc/api.php/provide/vod/at/xml",
+            "api": "https://cj.vodimg.top/api.php/provide/vod/at/xml",
             "sort": 5,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -678,40 +930,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅苹果资源ᴴ",
-            "name": "🔅苹果资源ᴴ",
+            "id": "🔅樱花资源ᴴ",
+            "name": "🔅樱花资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://pg.fenwe078.cf/api.php/provide/vod/at/xml",
+            "api": "https://yhzy.cc/api.php/provide/vod/at/xml",
             "sort": 6,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -814,40 +1094,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅TK资源ᴴ",
-            "name": "🔅TK资源ᴴ",
+            "id": "🔅苹果资源ᴴ",
+            "name": "🔅苹果资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/at/xml",
+            "api": "https://pg.fenwe078.cf/api.php/provide/vod/at/xml",
             "sort": 7,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -950,40 +1258,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅华为吧影视ᴴ",
-            "name": "🔅华为吧影视ᴴ",
+            "id": "🔅TK资源ᴴ",
+            "name": "🔅TK资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://cjhwba.com/api.php/provide/vod/at/xml",
+            "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/at/xml",
             "sort": 8,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1086,40 +1422,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅木耳资源ᴴ",
-            "name": "🔅木耳资源ᴴ",
+            "id": "🔅华为吧影视ᴴ",
+            "name": "🔅华为吧影视ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://json02.heimuer.xyz/api.php/provide/vod/at/xml",
+            "api": "https://cjhwba.com/api.php/provide/vod/at/xml",
             "sort": 9,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1222,40 +1586,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔅牛牛资源ᴴ",
-            "name": "🔅牛牛资源ᴴ",
+            "id": "🔅木耳资源ᴴ",
+            "name": "🔅木耳资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/xml",
+            "api": "https://json02.heimuer.xyz/api.php/provide/vod/at/xml",
             "sort": 10,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1358,40 +1750,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 美少女ᝰ",
-            "name": "🔞 美少女ᝰ",
+            "id": "🔅春莹淘片ᴴ",
+            "name": "🔅春莹淘片ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.msnii.com/api/xml.php",
+            "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
             "sort": 11,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1494,40 +1914,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 鲜肉包ᝰ",
-            "name": "🔞 鲜肉包ᝰ",
+            "id": "🔅牛牛资源ᴴ",
+            "name": "🔅牛牛资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.xrbsp.com/api/xml.php",
+            "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/xml",
             "sort": 12,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1630,40 +2078,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 开心果ᝰ",
-            "name": "🔞 开心果ᝰ",
+            "id": "🔞美少女ᝰ",
+            "name": "🔞美少女ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.kxgav.com/api/xml.php",
+            "api": "https://www.msnii.com/api/xml.php",
             "sort": 13,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1766,40 +2242,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 香奶儿ᝰ",
-            "name": "🔞 香奶儿ᝰ",
+            "id": "🔞鲜肉包ᝰ",
+            "name": "🔞鲜肉包ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.gdlsp.com/api/xml.php",
+            "api": "https://www.xrbsp.com/api/xml.php",
             "sort": 14,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1902,40 +2406,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 老鸭ᝰ",
-            "name": "🔞 老鸭ᝰ",
+            "id": "🔞开心果ᝰ",
+            "name": "🔞开心果ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml",
+            "api": "https://www.kxgav.com/api/xml.php",
             "sort": 15,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2038,40 +2570,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞  苹果香ᝰ",
-            "name": "🔞  苹果香ᝰ",
+            "id": "🔞香奶儿ᝰ",
+            "name": "🔞香奶儿ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.pgxdy.com/api/xml.php",
+            "api": "https://www.gdlsp.com/api/xml.php",
             "sort": 16,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2174,40 +2734,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 富二代ᝰ",
-            "name": "🔞 富二代ᝰ",
+            "id": "🔞老鸭ᝰ",
+            "name": "🔞老鸭ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "http://f2dcj6.com/sapi?ac=list",
+            "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml",
             "sort": 17,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2310,40 +2898,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 78乐播ᝰ",
-            "name": "🔞 78乐播ᝰ",
+            "id": "🔞 苹果香ᝰ",
+            "name": "🔞 苹果香ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://lbapi9.com/api.php/provide/vod/at/xml",
+            "api": "https://www.pgxdy.com/api/xml.php",
             "sort": 18,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2446,40 +3062,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 桃花5ᝰ",
-            "name": "🔞 桃花5ᝰ",
+            "id": "🔞富二代ᝰ",
+            "name": "🔞富二代ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://thzy5.me/api.php/provide/vod/at/xml",
+            "api": "http://f2dcj6.com/sapi?ac=list",
             "sort": 19,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2582,40 +3226,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 桃花8ᝰ",
-            "name": "🔞 桃花8ᝰ",
+            "id": "🔞78乐播ᝰ",
+            "name": "🔞78乐播ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://thzy8.me/api.php/provide/vod/at/xml",
+            "api": "https://lbapi9.com/api.php/provide/vod/at/xml",
             "sort": 20,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2718,40 +3390,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 CK资源ᝰ",
-            "name": "🔞 CK资源ᝰ",
+            "id": "🔞桃花5ᝰ",
+            "name": "🔞桃花5ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://ckzy.me/api.php/provide/vod/at/xml",
+            "api": "https://thzy5.me/api.php/provide/vod/at/xml",
             "sort": 21,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2854,40 +3554,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 探探ᝰ",
-            "name": "🔞 探探ᝰ",
+            "id": "🔞桃花8ᝰ",
+            "name": "🔞桃花8ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://apittzy.com/api.php/provide/vod/at/xml",
+            "api": "https://thzy8.me/api.php/provide/vod/at/xml",
             "sort": 22,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2990,40 +3718,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 色猫ᝰ",
-            "name": "🔞 色猫ᝰ",
+            "id": "🔞CK资源ᝰ",
+            "name": "🔞CK资源ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.maozyapi.com/inc/api.php",
+            "api": "https://ckzy.me/api.php/provide/vod/at/xml",
             "sort": 23,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -3126,40 +3882,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 辣椒ᝰ",
-            "name": "🔞 辣椒ᝰ",
+            "id": "🔞探探ᝰ",
+            "name": "🔞探探ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "http://api.11bat.com/api.php/provide/vod/at/xml",
+            "api": "https://apittzy.com/api.php/provide/vod/at/xml",
             "sort": 24,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -3262,40 +4046,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 番号ᝰ",
-            "name": "🔞 番号ᝰ",
+            "id": "🔞色猫ᝰ",
+            "name": "🔞色猫ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "http://fhapi9.com/api.php/provide/vod/at/xml",
+            "api": "https://api.maozyapi.com/inc/api.php",
             "sort": 25,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -3398,40 +4210,68 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
                     "id": "tkyun",
-                    "sort": 17,
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "🔞 大地ᝰ",
-            "name": "🔞 大地ᝰ",
+            "id": "🔞辣椒ᝰ",
+            "name": "🔞辣椒ᝰ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://dadiapi.com/api.php",
+            "api": "http://api.11bat.com/api.php/provide/vod/at/xml",
             "sort": 26,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -3534,65 +4374,397 @@
                     "canDownload": true
                 },
                 {
-                    "id": "ckm3u8",
+                    "id": "dadim3u8",
                     "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
                     "name": "CK",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "tkm3u8",
-                    "sort": 15,
+                    "sort": 16,
                     "name": "天空",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
                     "id": "wolong",
-                    "sort": 16,
+                    "sort": 17,
                     "name": "卧龙",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
-                    "id": "tkyun",
-                    "sort": 17,
-                    "name": "云播放",
-                    "type": "WebView"
-                }
-            ]
-        },
-        {
-            "id": "ixkun_demo",
-            "name": "IxKun资源网",
-            "charset": "utf-8",
-            "summary": "修订日期：2022-03-03",
-            "api": "https://www.ikunzy.com/api.php/seaxml/vod/at/xml",
-            "sort": 27,
-            "usePCUserAgent": true,
-            "dtEntities": [
-                {
-                    "id": "ikm3u8",
-                    "sort": 0,
-                    "name": "在线播放",
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
                     "type": "Direct",
                     "canDownload": true
                 },
                 {
-                    "id": "kbzy",
-                    "sort": 1,
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkyun",
+                    "sort": 19,
                     "name": "云播放",
                     "type": "WebView"
                 }
             ]
         },
         {
-            "id": "subocaiji_demo",
-            "name": "速播资源网",
+            "id": "🔞番号ᝰ",
+            "name": "🔞番号ᝰ",
             "charset": "utf-8",
-            "summary": "修订日期：2022-03-03",
-            "api": "https://subocaiji.com/api.php/provide/vod/at/xml",
+            "summary": "修订日期：2025-01-07",
+            "api": "http://fhapi9.com/api.php/provide/vod/at/xml",
+            "sort": 27,
+            "usePCUserAgent": true,
+            "dtEntities": [
+                {
+                    "id": "hnm3u8",
+                    "sort": 0,
+                    "name": "红牛",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ikm3u8",
+                    "sort": 1,
+                    "name": "爱看",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "wjm3u8",
+                    "sort": 2,
+                    "name": "无尽",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lzm3u8",
+                    "sort": 3,
+                    "name": "量子",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "modum3u8",
+                    "sort": 4,
+                    "name": "魔都",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "snm3u8",
+                    "sort": 5,
+                    "name": "索尼",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 6,
+                    "name": "畅快",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hw8",
+                    "sort": 7,
+                    "name": "华为8",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "heimuer",
+                    "sort": 8,
+                    "name": "黑木耳",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "nnm3u8",
+                    "sort": 9,
+                    "name": "牛牛",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "fhm3u8",
+                    "sort": 10,
+                    "name": "番号",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lajiao",
+                    "sort": 11,
+                    "name": "辣椒",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ttm3u8",
+                    "sort": 12,
+                    "name": "探探",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lbm3u8",
+                    "sort": 13,
+                    "name": "乐播",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "dadim3u8",
+                    "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
+                    "name": "CK",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkm3u8",
+                    "sort": 16,
+                    "name": "天空",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "wolong",
+                    "sort": 17,
+                    "name": "卧龙",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkyun",
+                    "sort": 19,
+                    "name": "云播放",
+                    "type": "WebView"
+                }
+            ]
+        },
+        {
+            "id": "🔞大地ᝰ",
+            "name": "🔞大地ᝰ",
+            "charset": "utf-8",
+            "summary": "修订日期：2025-01-07",
+            "api": "https://dadiapi.com/api.php",
             "sort": 28,
+            "usePCUserAgent": true,
+            "dtEntities": [
+                {
+                    "id": "hnm3u8",
+                    "sort": 0,
+                    "name": "红牛",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ikm3u8",
+                    "sort": 1,
+                    "name": "爱看",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "wjm3u8",
+                    "sort": 2,
+                    "name": "无尽",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lzm3u8",
+                    "sort": 3,
+                    "name": "量子",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "modum3u8",
+                    "sort": 4,
+                    "name": "魔都",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "snm3u8",
+                    "sort": 5,
+                    "name": "索尼",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 6,
+                    "name": "畅快",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hw8",
+                    "sort": 7,
+                    "name": "华为8",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "heimuer",
+                    "sort": 8,
+                    "name": "黑木耳",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "nnm3u8",
+                    "sort": 9,
+                    "name": "牛牛",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "fhm3u8",
+                    "sort": 10,
+                    "name": "番号",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lajiao",
+                    "sort": 11,
+                    "name": "辣椒",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ttm3u8",
+                    "sort": 12,
+                    "name": "探探",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "lbm3u8",
+                    "sort": 13,
+                    "name": "乐播",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "dadim3u8",
+                    "sort": 14,
+                    "name": "大地",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckm3u8",
+                    "sort": 15,
+                    "name": "CK",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkm3u8",
+                    "sort": 16,
+                    "name": "天空",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "wolong",
+                    "sort": 17,
+                    "name": "卧龙",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "ckplayer",
+                    "sort": 18,
+                    "name": "ckplayer",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhyun",
+                    "sort": 19,
+                    "name": "火狐云",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "hhm3u8",
+                    "sort": 19,
+                    "name": "火狐",
+                    "type": "Direct",
+                    "canDownload": true
+                },
+                {
+                    "id": "tkyun",
+                    "sort": 19,
+                    "name": "云播放",
+                    "type": "WebView"
+                }
+            ]
+        },
+        {
+            "id": "Xsubocaiji_demo",
+            "name": "T速播资源网",
+            "charset": "utf-8",
+            "summary": "修订日期：2025-01-08",
+            "api": "https://subocaiji.com/api.php/provide/vod/at/xml",
+            "sort": 29,
             "usePCUserAgent": true,
             "dtEntities": [
                 {
@@ -3613,12 +4785,12 @@
     ],
     "web": [
         {
-            "id": "sakuracomic_demo",
+            "id": "Xsakuracomic_demo",
             "sort": 32,
             "host": "http://www.yinghuacd.com/",
-            "name": "樱花动漫",
+            "name": "T樱花动漫",
             "charset": "utf-8",
-            "summary": "修订日期：2022-03-03",
+            "summary": "修订日期：2025-01-08",
             "searchUrl": "search/{wd}/?page={pg}",
             "resListRule": "div.lpic > ul > li",
             "resNameRule": "h2 > a > @text",
@@ -3646,10 +4818,10 @@
             ]
         },
         {
-            "id": "agecomic_demo",
+            "id": "Xagecomic_demo",
             "sort": 33,
             "host": "https://web.age-spa.com:8443/#/",
-            "name": "AGE动漫",
+            "name": "TAGE动漫",
             "charset": "utf-8",
             "summary": "修订日期：2022-04-29",
             "searchUrl": "https://v2.age-api.com:8443/v2/search?page={pg}&query={wd}",
