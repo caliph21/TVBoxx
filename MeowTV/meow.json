@@ -1,13 +1,13 @@
 {
     "spider": "./custom_spider_20240522.jar;md5;60cf4bcc5db200b9e0f1112950f4c296",
     "wallpaper": "http://www.kf666888.cn/api/tvbox/img",
-    "warningText": "MeowTV 免费整理维护：资源来自网络，无盈利，纯技术分享，如有冒犯请联系删除。[所有内容仅供学习使用，请勿用于违法及商业用途，请勿付费购买]",
+    "warningText": "MeowTV 免费整理维护：资源来自网络，无盈利，纯技术分 享，如有冒犯请联系删除。[所有内容仅供学习使用，请勿用于违法及商业用途，请勿付费购买]",
     "logo": "./sites/meow/vx.png",
     "ads": [],
     "sites": [
         {
             "key": "drpy_js_豆瓣",
-            "name": "MeowTV💢v20250125",
+            "name": "MeowTV💢v20250126",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
@@ -110,7 +110,7 @@
         },
         {
             "key": "kkys_0411",
-            "name": "可可影视",
+            "name": " 可可影视",
             "type": 3,
             "api": "csp_XBPQ",
             "searchable": 1,
@@ -964,7 +964,7 @@
         },
         {
             "key": "追剧",
-            "name": "追剧┃App",
+            "name": "追 ┃App",
             "type": 3,
             "api": "csp_TTian",
             "ext": "http://app.kzjtv.com$$$null$$$1",
@@ -972,7 +972,7 @@
         },
         {
             "key": "快看",
-            "name": "快看",
+            "name": " 快看",
             "type": 3,
             "api": "csp_Kuaikan",
             "searchable": 1,
@@ -1207,7 +1207,7 @@
                 "马泰剧",
                 "大陆综艺",
                 "港台综艺",
-                "日韩综艺",
+                " 日韩综艺",
                 "欧美综艺",
                 "中国动漫",
                 "日本动漫",
@@ -1305,7 +1305,7 @@
                 "播放标题": ">&&<",
                 "播放链接": "href=\"&&\"",
                 "免嗅": "0",
-                "分类": "电影$1#电视剧$2#动漫$3#综艺$4",
+                "分类": "电影$1#电视 剧$2#动漫$3#综艺$4",
                 "分类url": "http://fagmn.com/list/{cateId}_{catePg}.html?order=time"
             }
         },
@@ -1322,7 +1322,7 @@
             "ext": {
                 "嗅探词": ".m3u8#.mp4#.m3u8?#freeok.mp4",
                 "分类url": "https://shdy2.com/list/{cateId}-{catePg}.html;;vr1au0",
-                "分类": "电影$1#电视剧$2#韩剧$22#美剧$23#动漫$4",
+                "分类": "电影$1#电视剧$2#韩剧$22# 美剧$23#动漫$4",
                 "数组二次截取": "class=\"v_list\">&&</ul>",
                 "数组": "\"v_img\"&&/div>",
                 "标题": "title=\"&&\"",
@@ -1737,7 +1737,7 @@
         },
         {
             "key": "糯米",
-            "name": "饭->🍓糯米┃秒播",
+            "name": " ->🍓糯米┃秒播",
             "type": 3,
             "api": "csp_Nmyswv",
             "searchable": 1,
@@ -1826,7 +1826,7 @@
         },
         {
             "key": "88看球",
-            "name": "饭->⚽88┃看球",
+            "name": "饭-> ⚽88┃看球",
             "type": 3,
             "api": "csp_Sir88",
             "searchable": 0,
@@ -1838,18 +1838,6 @@
         }
     ],
     "parses": [
-        {
-            "name": "APP解析",
-            "type": 1,
-            "url": "",
-            "superUrl": ""
-        },
-        {
-            "name": "WEB解析",
-            "type": 0,
-            "url": "",
-            "superUrl": ""
-        },
         {
             "name": "哔哩",
             "url": "http://localhost:5705/parse/api/哔哩.js?url=",
@@ -2557,173 +2545,6 @@
     ],
     "rules": [
         {
-            "name": "proxy",
-            "hosts": [
-                "raw.githubusercontent.com",
-                "googlevideo.com",
-                "cdn.v82u1l.com",
-                "cdn.iz8qkg.com",
-                "cdn.kin6c1.com",
-                "c.biggggg.com",
-                "c.olddddd.com",
-                "haiwaikan.com",
-                "www.histar.tv",
-                "youtube.com",
-                "uhibo.com",
-                ".*boku.*",
-                ".*nivod.*",
-                "*.t4tv.hz.cz",
-                ".*ulivetv.*"
-            ]
-        },
-        {
-            "host": "www.djuu.com",
-            "rule": [
-                "mp4.djuu.com",
-                "m4a"
-            ]
-        },
-        {
-            "host": "www.sharenice.net",
-            "rule": [
-                "huoshan.com",
-                "/item/video/"
-            ],
-            "filter": []
-        },
-        {
-            "host": "www.sharenice.net",
-            "rule": [
-                "sovv.qianpailive.com",
-                "vid="
-            ],
-            "filter": []
-        },
-        {
-            "host": "www.sharenice.net",
-            "rule": [
-                "douyin.com",
-                "/play/"
-            ]
-        },
-        {
-            "host": "m.ysxs8.vip",
-            "rule": [
-                "ysting.ysxs8.vip:81",
-                "xmcdn.com"
-            ],
-            "filter": []
-        },
-        {
-            "host": "hdmoli.com",
-            "rule": [
-                ".m3u8"
-            ]
-        },
-        {
-            "host": "https://api.live.bilibili.com",
-            "rule": [
-                "bilivideo.com",
-                "/index.m3u8"
-            ],
-            "filter": [
-                "data.bilibili.com/log/web",
-                "i0.hdslb.com/bfs/live/"
-            ]
-        },
-        {
-            "host": "www.agemys.cc",
-            "rule": [
-                "cdn-tos",
-                "obj/tos-cn"
-            ]
-        },
-        {
-            "host": "www.fun4k.com",
-            "rule": [
-                "https://hd.ijycnd.com/play",
-                "index.m3u8"
-            ]
-        },
-        {
-            "host": "zjmiao.com",
-            "rule": [
-                "play.videomiao.vip/API.php",
-                "time=",
-                "key=",
-                "path="
-            ]
-        },
-        {
-            "name": "火山嗅探",
-            "hosts": [
-                "huoshan.com"
-            ],
-            "regex": [
-                "item_id="
-            ]
-        },
-        {
-            "name": "抖音嗅探",
-            "hosts": [
-                "douyin.com"
-            ],
-            "regex": [
-                "is_play_url="
-            ]
-        },
-        {
-            "name": "農民嗅探",
-            "hosts": [
-                "toutiaovod.com"
-            ],
-            "regex": [
-                "video/tos/cn"
-            ]
-        },
-        {
-            "name": "夜市",
-            "hosts": [
-                "yeslivetv.com"
-            ],
-            "script": [
-                "document.getElementsByClassName('vjs-big-play-button')[0].click()"
-            ]
-        },
-        {
-            "name": "毛驢",
-            "hosts": [
-                "www.maolvys.com"
-            ],
-            "script": [
-                "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
-            ]
-        },
-        {
-            "name": "磁力广告",
-            "hosts": [
-                "magnet"
-            ],
-            "regex": [
-                "更多",
-                "社 區",
-                "x u u",
-                "最 新",
-                "直 播",
-                "更 新",
-                "社 区",
-                "有 趣",
-                "英皇体育",
-                "全中文AV在线",
-                "澳门皇冠赌场",
-                "哥哥快来",
-                "美女荷官",
-                "裸聊",
-                "新片首发",
-                "UUE29"
-            ]
-        },
-        {
             "name": "♻️非凡",
             "hosts": [
                 "ffzy"
@@ -3060,7 +2881,7 @@
             }
         },
         {
-            "name": "最强国内直播(-1天回看)",
+            "name": "最强国内直 播(-1天回看)",
             "type": 0,
             "url": "http://127.0.0.1:10079/c/3600/null/http://127.0.0.1:35456/tv.m3u",
             "ua": "okhttp/3.15",
@@ -3172,7 +2993,7 @@
             "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png"
         },
         {
-            "name": "肥羊斗鱼一起看",
+            "name": "肥羊斗鱼一 起看",
             "type": 0,
             "url": "http://127.0.0.1:10079/c/3600/null/http://127.0.0.1:35456/douyuyqk.m3u",
             "ua": "okhttp/3.15",
@@ -3300,7 +3121,7 @@
             "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png"
         },
         {
-            "name": "zouming.ipv6(-4天回看)",
+            "name": "zouming.ipv6(-4天 回看)",
             "type": 0,
             "url": "http://127.0.0.1:10079/c/3600/proxy/http://ww.zouming.com/ipv6.txt",
             "ua": "okhttp/3.15",
