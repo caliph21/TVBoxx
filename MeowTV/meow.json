@@ -8,7 +8,7 @@
         {
             "key": "drpy_js_豆瓣",
             "name": "MeowTV💢v20250125",
-            "type": 3,
+            "type": 3,F
             "api": "csp_Douban",
             "searchable": 0,
             "jar": "./sites/肥/jar/spider.jar"
@@ -1838,18 +1838,6 @@
         }
     ],
     "parses": [
-        {
-            "name": "APP解析",
-            "type": 1,
-            "url": "",
-            "superUrl": ""
-        },
-        {
-            "name": "WEB解析",
-            "type": 0,
-            "url": "",
-            "superUrl": ""
-        },
         {
             "name": "哔哩",
             "url": "http://localhost:5705/parse/api/哔哩.js?url=",
