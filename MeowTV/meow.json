@@ -7,7 +7,7 @@
     "sites": [
         {
             "key": "drpy_js_豆瓣",
-            "name": "MeowTV💢v250124",
+            "name": "MeowTV💢v20250125",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
@@ -116,6 +116,104 @@
             "quickSearch": 1,
             "filterable": 1,
             "ext": "./sites/meow/348.json",
+            "jar": "./sites/jar/XBPQ.jar"
+        },
+        {
+            "key": "csp_五五",
+            "name": "五五影视",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "./sites/meow/55.json",
+            "jar": "./sites/jar/XBPQ.jar"
+        },
+        {
+            "key": "xmxs_0411",
+            "name": "可可影视",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": {
+                "主页url": "https://www.kkys02.com/",
+                "分类url": "https://www.kkys02.com/{cateId}-{catePg}.html[https://www.kkys02.com/{cateId}-.html];;ak",
+                "分类": "豆瓣TOP250&2023最佳影片&毒舌电影&热映电影&热播剧集&热门综艺&Netflix电影&Netflix剧集&经典美剧&海外短画&爱情治愈&漫威宇宙&星爷系列&迪士尼&国产剧&台湾剧&韩国剧&欧美剧&香港剧&泰国剧&日本剧&动作片&喜剧片&科幻片&恐怖片&爱情片&剧情片&战争片&传记片&动画片&国产动漫&日本动漫&韩国动漫&欧美动漫&大陆综艺&香港综艺&台湾综艺&日本综艺&韩国综艺&欧美综艺&短剧",
+                "分类值": "topic/detail/1&topic/detail/460&topic/detail/3&topic/detail/12&topic/detail/15&topic/detail/456&show/1-NETFLIX----3&show/2-NETFLIX----3&topic/detail/399&topic/detail/384&topic/detail/383&topic/detail/33&topic/detail/26&topic/detail/34&show/2--%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86---3&show/2--%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE---3&show/2--%E9%9F%A9%E5%9B%BD---3&show/2--%E7%BE%8E%E5%9B%BD---3&show/2--%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF---3&show/2--%E6%B3%B0%E5%9B%BD---3&show/2--%E6%97%A5%E6%9C%AC---3&show/1-%E5%8A%A8%E4%BD%9C----3&show/1-%E5%96%9C%E5%89%A7----3&show/1-%E7%A7%91%E5%B9%BB----3&show/1-%E6%81%90%E6%80%96----3&show/1-%E7%88%B1%E6%83%85----3&show/1-%E5%89%A7%E6%83%85----3&show/1-%E6%88%98%E4%BA%89----3&show/1-%E4%BC%A0%E8%AE%B0----3&show/1-%E5%8A%A8%E7%94%BB----3&show/3--%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86---1&show/3--%E6%97%A5%E6%9C%AC---1&show/3--%E9%9F%A9%E5%9B%BD---1&show/3--%E7%BE%8E%E5%9B%BD---1&show/4--%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86---3&show/4--%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF---3&show/4--%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE---3&show/4--%E6%97%A5%E6%9C%AC---3&show/4--%E9%9F%A9%E5%9B%BD---3&show/4--%E7%BE%8E%E5%9B%BD---3&show/6-----1",
+                "数组": "module-item\">&&\"v-item-footer\">",
+                "图片": "https://61.147.93.252:15002+data-original=\"&&\"",
+                "标题": "title=\"&&\"",
+                "副标题": "可可影视提供",
+                "链接": "href=\"&&\"",
+                "搜索二次截取": "id=\"units_top\"&&id=\"units_footer\"",
+                "搜索url": "https://www.kkys02.com/search?os=pc&k={wd}",
+                "搜索数组": ">https://61.147.93.252:15002/vod1/][不包含:https://61.147.93.155:15001/vod_pc_static_kkdy/images/p/logo_placeholder_vertical.png?ver=240905]",
+                "搜索标题": "title=\"&&\"",
+                "搜索副标题": "v-item-bottom\">&&",
+                "搜索链接": "href=\"&&\"",
+                "线路数组": "可可影视提供&&&&&&<",
+                "播放链接": "href=\"&&\"",
+                "嗅探词": ".m3u8#video_mp4#tos-#.mp4#cdn.123pan.cn#huoshanvod.com",
+                "影片地区": "地区",
+                "影片年代": "class=\"detail-tags-item\">&&",
+                "影片类型": "&&立即播放",
+                "影片状态": "备注:&&",
+                "导演": "导演:&&",
+                "主演": "演员:&&",
+                "简介": "detail-desc\">&&\n"
+            },
+            "jar": "./sites/jar/XBPQ.jar"
+        },
+        {
+            "key": "xmxs_0416",
+            "name": "柯觅影视",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": {
+                "图片": "data-src=\"&&\"",
+                "副标题": " && ",
+                "影片地区": "地区",
+                "影片类型": "",
+                "导演": "導演:&&",
+                "主演": "主演:&&\n",
+                "简介": "请勿相信影片中的广告，以免上当受骗。+",
+                "线路数组": "",
+                "线路标题": ">&&",
+                "分类url": "https://kimivod.com/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/page/{catePg}/year/{year}.html",
+                "分类": "电影$2#电视剧$1#动漫$3#综艺$4#短剧$39"
+            },
+            "jar": "./sites/jar/XBPQ.jar"
+        },
+        {
+            "key": "xmxs_0353",
+            "name": "影视大全",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": {
+                "分类url": "https://www.iysdq.cc/vodshow/1-----------/area/{area}/by/{by}/class/{class}/id/{cateId}/page/{catePg}/year/{year}.html",
+                "分类": "电影$1#电视剧$2#动漫$4#综艺$3"
+            },
+            "jar": "./sites/jar/XBPQ.jar"
+        },
+        {
+            "key": "csp_红狐狸影视",
+            "name": "HHL影视",
+            "type": 3,
+            "searchable": 1,
+            "quickSearch": 1,
+            "api": "csp_XBPQ",
+            "ext": {
+                "分类url": "https://honghuli.com/leibiao/{cateId}-{area}-------{catePg}---{year}.html",
+                "分类": "电影$1#电视剧$2#综艺$3#动漫$4"
+            },
             "jar": "./sites/jar/XBPQ.jar"
         },
         {
@@ -274,63 +372,6 @@
             "filterable": 0,
             "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
             "ext": {}
-        },
-        {
-            "key": "🍚 星球 | JAR",
-            "name": "🍚 星球 | JAR",
-            "type": 3,
-            "api": "csp_Dami",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
-            "ext": {}
-        },
-        {
-            "key": "🎄 荐片 | JAR",
-            "name": "🎄 荐片 | JAR",
-            "type": 3,
-            "api": "csp_Jianpian",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 1,
-            "playerType": 1,
-            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
-            "ext": {}
-        },
-        {
-            "key": "🧲 磁力熊 | JAR",
-            "name": "🧲 磁力熊 | JAR",
-            "type": 3,
-            "api": "csp_Cilixiong",
-            "searchable": 0,
-            "quickSearch": 0,
-            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
-            "ext": {}
-        },
-        {
-            "key": "🐈️ 网飞猫 | JAR",
-            "name": "🐈️ 网飞猫 | JAR",
-            "type": 3,
-            "api": "csp_NCat",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
-            "ext": {}
-        },
-        {
-            "key": "🦛 河马 | JAR",
-            "name": "🦛 河马 | JAR",
-            "type": 3,
-            "api": "csp_Hema",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
-            "ext": {
-                "siteUrl": "https://www.hemabb.com"
-            }
         },
         {
             "key": "奇虎资",
@@ -864,6 +905,61 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
+        },
+        {
+            "key": "🐮 流光4K | JAR",
+            "name": "🐮 流光4K | JAR",
+            "type": 3,
+            "api": "csp_Streamer",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
+            "ext": {}
+        },
+        {
+            "key": "🍚 星球 | JAR",
+            "name": "🍚 星球 | JAR",
+            "type": 3,
+            "api": "csp_Dami",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
+            "ext": {}
+        },
+        {
+            "key": "🎄 荐片 | JAR",
+            "name": "🎄 荐片 | JAR",
+            "type": 3,
+            "api": "csp_Jianpian",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 1,
+            "playerType": 1,
+            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
+            "ext": {}
+        },
+        {
+            "key": "🧲 磁力熊 | JAR",
+            "name": "🧲 磁力熊 | JAR",
+            "type": 3,
+            "api": "csp_Cilixiong",
+            "searchable": 0,
+            "quickSearch": 0,
+            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
+            "ext": {}
+        },
+        {
+            "key": "🐈️ 网飞猫 | JAR",
+            "name": "🐈️ 网飞猫 | JAR",
+            "type": 3,
+            "api": "csp_NCat",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "./custom_spider_20250123.tms;md5;5cbda7026ca4215341d9458ec907c94",
+            "ext": {}
         },
         {
             "key": "🦛 河马 | JAR",

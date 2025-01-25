@@ -1,6 +1,10 @@
 [{
-    "name": "天空IPV6",
-    "url": "https://p.ntnas.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u"
+    "name": "fnOS",
+    "url": "http://192.168.5.20:5077/Sub?type=m3u"
+  },
+ {
+    "name": "MeowTV",
+    "url": "https://p.ntnas.top/https://raw.githubusercontent.com/caliph21/iptv-api/master/output/meowtv.m3u"
   },
   {
     "name": "最强国内直播",
@@ -26,9 +30,12 @@
     "name": "肥羊YY轮播",
     "url": "http://127.0.0.1:10079/c/3600/null/http://127.0.0.1:35456/yylunbo.m3u"
   },
-  
+ {
+    "name": "vbskycn",
+    "url": "https://p.ntnas.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u"
+  },
   {
-    "name": "元尊ipv6",
+    "name": "yuanzl77",
     "url": "https://p.ntnas.top/https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u"
   },
   {
