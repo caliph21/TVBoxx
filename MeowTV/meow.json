@@ -925,8 +925,7 @@
             "quickSearch": 1,
             "filterable": 1,
             "ext": {
-                "siteUrl": "https://www.voflix.fun",
-                "jxToken": "tm://tm/jxToken.txt"
+                "siteUrl": "https://www.voflix.fun"
             }
         },
         {
