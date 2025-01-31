@@ -152,103 +152,6 @@
             "jar": "./sites/jar/XBPQ.jar"
         },
         {
-            "key": "🈵 瑞气盈门 | JX",
-            "name": "🈵 瑞气盈门 | JX",
-            "type": 3,
-            "api": "csp_Blessings",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "playerType": 2,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "jxApi": "NZvYm1nqqqMKoSBbAdVOgR4X4FhYAeDCYox70Al/bpf3kB4rDp42v0ZIAJ/NGGbjbPouTVv1nC4pzHtUjDX838SIE5CQ/8/ighmeR/hww94="
-            }
-        },
-        {
-            "key": "🈵 小满万全 | JX",
-            "name": "🈵 小满万全 | JX",
-            "type": 3,
-            "api": "csp_LessIsMore",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "playerType": 2,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "jxApi": "NZvYm1nqqqMKoSBbAdVOgR4X4FhYAeDCYox70Al/bpf3kB4rDp42v0ZIAJ/NGGbjbPouTVv1nC4pzHtUjDX838SIE5CQ/8/ighmeR/hww94="
-            }
-        },
-        {
-            "key": "🈵 醉挽清风 | JX",
-            "name": "🈵 醉挽清风 | JX",
-            "type": 3,
-            "api": "csp_Breeze",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "jxApi": "NZvYm1nqqqMKoSBbAdVOgR4X4FhYAeDCYox70Al/bpf3kB4rDp42v0ZIAJ/NGGbjbPouTVv1nC4pzHtUjDX838SIE5CQ/8/ighmeR/hww94="
-            }
-        },
-        {
-            "key": "🈵 炉火茶香 | JX",
-            "name": "🈵 炉火茶香 | JX",
-            "type": 3,
-            "api": "csp_AppYsV3",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "cmsApis": "gHObazqpu51a24jeocgx1MTL2dpK7Kfixk3KRzm/7AhIMAh6hKTaLvIQ6r1D2YQb",
-                "jxApi": "NZvYm1nqqqMKoSBbAdVOgR4X4FhYAeDCYox70Al/bpf3kB4rDp42v0ZIAJ/NGGbjbPouTVv1nC4pzHtUjDX838SIE5CQ/8/ighmeR/hww94="
-            }
-        },
-        {
-            "key": "🈵 瑞雪迎春 | JX",
-            "name": "🈵 瑞雪迎春 | JX",
-            "type": 3,
-            "api": "csp_AppYsV3",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "cmsApis": "R0NNEUWaOb1LpNX5d/wBWINblRR3D6g8kwu/NNyxuEj7yYzVrqiS+6qI0Kf3e8vo",
-                "jxApi": "LnkT3kx3JdWCe+2pMS7J9F7QzQMBmyiMpJU7u3y9rlC+FjF3A9pUNaWxLlMZ8tyGotqn/T4yczs4ciKD6WbVSA=="
-            }
-        },
-        {
-            "key": "🈵 天降鸿福 | JX",
-            "name": "🈵 天降鸿福 | JX",
-            "type": 3,
-            "api": "csp_AppYsV3",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "cmsApis": "C6PDAj53BqTbVXdzd1SxC2ygnjVG614yosaYE1DNzI/J2CkdDKf6dQIdWHB+TPAF",
-                "jxApi": ""
-            }
-        },
-        {
-            "key": "🈵 财源广进 | JX",
-            "name": "🈵 财源广进 | JX",
-            "type": 3,
-            "api": "csp_AppYsV3",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "cmsApis": "BB/wVps1wa1PrsQ2bsdzHTy6HPPN+fN29QaCIqqrzgs=",
-                "jxApi": "CZBuvohwhcBaK3LIPEJHjUZQga+8TxyLiGQ2soqVyp4UltOk2eYMgo0RUxa9Z3WI"
-            }
-        },
-        {
             "key": "🎤 戏曲大全 | JAR",
             "name": "🎤 戏曲大全 | JAR",
             "type": 3,
@@ -258,17 +161,6 @@
             "filterable": 1,
             "ext": "./sites/meow/xiqu.json",
             "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce"
-        },
-        {
-            "key": "🧧 迎春4K | JAR",
-            "name": "🧧 迎春4K | JAR",
-            "type": 3,
-            "api": "csp_Ppx",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
         },
         {
             "key": "🚛 瓜子2K | DEX",
@@ -297,6 +189,96 @@
             "api": "csp_Streamer",
             "searchable": 0,
             "quickSearch": 0,
+            "filterable": 0,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "🍚 星球 | JAR",
+            "name": "🍚 星球 | JAR",
+            "type": 3,
+            "api": "csp_Dami",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "🎄 荐片 | JAR",
+            "name": "🎄 荐片 | JAR",
+            "type": 3,
+            "api": "csp_Jianpian",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 1,
+            "playerType": 1,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "🧲 磁力熊 | JAR",
+            "name": "🧲 磁力熊 | JAR",
+            "type": 3,
+            "api": "csp_Cilixiong",
+            "searchable": 0,
+            "quickSearch": 0,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "🐈️ 网飞猫 | JAR",
+            "name": "🐈️ 网飞猫 | JAR",
+            "type": 3,
+            "api": "csp_NCat",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "🦛 河马 | JAR",
+            "name": "🦛 河马 | JAR",
+            "type": 3,
+            "api": "csp_Hema",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {
+                "siteUrl": "https://www.hemabb.com"
+            }
+        },
+        {
+            "key": "🧥 短剧 | JAR",
+            "name": "🧥 短剧 | JAR",
+            "type": 3,
+            "api": "csp_Duanju",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "🎒 PCMP4 | JAR",
+            "name": "🎒 PCMP4 | JAR",
+            "type": 3,
+            "api": "csp_Pcmp4",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
+            "ext": {}
+        },
+        {
+            "key": "📣 低端直连 | JAR",
+            "name": "📣 低端直连 | JAR",
+            "type": 3,
+            "api": "csp_DdrkPlus",
+            "searchable": 1,
+            "quickSearch": 1,
             "filterable": 0,
             "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
             "ext": {}
@@ -833,96 +815,6 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
-        },
-        {
-            "key": "🐮 流光4K | JAR",
-            "name": "🐮 流光4K | JAR",
-            "type": 3,
-            "api": "csp_Streamer",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
-        },
-        {
-            "key": "🍚 星球 | JAR",
-            "name": "🍚 星球 | JAR",
-            "type": 3,
-            "api": "csp_Dami",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
-        },
-        {
-            "key": "🎄 荐片 | JAR",
-            "name": "🎄 荐片 | JAR",
-            "type": 3,
-            "api": "csp_Jianpian",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 1,
-            "playerType": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
-        },
-        {
-            "key": "🧲 磁力熊 | JAR",
-            "name": "🧲 磁力熊 | JAR",
-            "type": 3,
-            "api": "csp_Cilixiong",
-            "searchable": 0,
-            "quickSearch": 0,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
-        },
-        {
-            "key": "🐈️ 网飞猫 | JAR",
-            "name": "🐈️ 网飞猫 | JAR",
-            "type": 3,
-            "api": "csp_NCat",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
-        },
-        {
-            "key": "🦛 河马 | JAR",
-            "name": "🦛 河马 | JAR",
-            "type": 3,
-            "api": "csp_Hema",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {
-                "siteUrl": "https://www.hemabb.com"
-            }
-        },
-        {
-            "key": "🧥 短剧 | JAR",
-            "name": "🧥 短剧 | JAR",
-            "type": 3,
-            "api": "csp_Duanju",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
-        },
-        {
-            "key": "🎒 PCMP4 | JAR",
-            "name": "🎒 PCMP4 | JAR",
-            "type": 3,
-            "api": "csp_Pcmp4",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "jar": "./custom_spider_20250125.tms;md5;c4613524a95a558be56245200c07d7ce",
-            "ext": {}
         },
         {
             "key": "📣 低端直连 | JAR",
