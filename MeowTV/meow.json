@@ -65,6 +65,18 @@
             "ext": "./sites/pg/lib/feimaolive.json"
         },
         {
+            "key": "Guaziz",
+            "name": "瓜子|App",
+            "type": 3,
+            "api": "csp_Guazi",
+            "quickSearch": 1,
+            "changeable": 1,
+            "filterable": 1,
+            "timeout": 60,
+            "ext": "",
+            "jar": "./sites/pg/pg.jar"
+        },
+        {
             "key": "Yinyuetai",
             "name": "音悦台",
             "type": 3,
@@ -268,17 +280,6 @@
             "api": "csp_Pcmp4",
             "searchable": 0,
             "quickSearch": 0,
-            "filterable": 0,
-            "jar": "./custom_spider_20250322.tms;md5;23724888e7a877c436b6b2ec93fc4eb7",
-            "ext": {}
-        },
-        {
-            "key": "📣 低端直连 | JAR",
-            "name": "📣 低端直连 | JAR",
-            "type": 3,
-            "api": "csp_DdrkPlus",
-            "searchable": 1,
-            "quickSearch": 1,
             "filterable": 0,
             "jar": "./custom_spider_20250322.tms;md5;23724888e7a877c436b6b2ec93fc4eb7",
             "ext": {}
@@ -815,6 +816,17 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
+        },
+        {
+            "key": "🎒 PCMP4 | JAR",
+            "name": "🎒 PCMP4 | JAR",
+            "type": 3,
+            "api": "csp_Pcmp4",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "jar": "./custom_spider_20250322.tms;md5;23724888e7a877c436b6b2ec93fc4eb7",
+            "ext": {}
         },
         {
             "key": "📣 低端直连 | JAR",
@@ -4066,12 +4078,19 @@
             "type": 0,
             "url": "http://127.0.0.1:10079/c/3600/null/http://127.0.0.1:35456/all.m3u",
             "ua": "okhttp/3.15",
-            "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.112114.xyz/?ch={name}&date={date}",
+            "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.51zmt.top:8000/e.xml/?ch={name}&date={date}",
             "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png",
             "catchup": {
                 "type": "append",
                 "source": "?livemode=4&starttime=${(b)yyyyMMdd'T'HHmm}00.00Z&endtime=${(e)yyyyMMdd'T'HHmm}00.00Z"
             }
+        },
+        {
+            "name": "lisen",
+            "type": 0,
+            "url": "https://gitee.com/linweiku_0/tv-live-streaming-source/raw/master/linsen.txt",
+            "epg": "http://diyp2.112114.xyz/?ch={name}&date={date}",
+            "logo": "https://diyp2.112114.xyz/logo/{name}.png"
         },
         {
             "name": "最强国内直播",
