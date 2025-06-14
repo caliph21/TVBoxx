@@ -184,17 +184,6 @@
             "quickSearch": 1
         },
         {
-            "key": "🌞 暖阳初升 | JAR",
-            "name": "🌞 暖阳初升 | JAR",
-            "type": 3,
-            "api": "csp_Hdys",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3",
-            "ext": {}
-        },
-        {
             "key": "🐮 流光4K | JAR",
             "name": "🐮 流光4K | JAR",
             "type": 3,
@@ -2380,99 +2369,6 @@
                 "ratio": 1.597
             },
             "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
-        },
-        {
-            "key": "🈵 醉挽清风 | JX",
-            "name": "🈵 醉挽清风 | JX",
-            "type": 3,
-            "api": "csp_Breeze",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "jxApi": "mryyNuf38YFwIDElsErSzW1/GaCSKBjH/IxYOlDycUzguOjmMNNHDDRfWHPMcQ8O3S/2j/0pv/B5foVfoNNt6i70gx7l3zyspOgKf5MjB/miBBWYBawRBporfBSjTrVNNwUXRqe4ElYA6QbEwwrq1WBpZjbSPVATXOZEJhzs4+6K8tMJ7R5I6RTmtSpScozZ",
-                "prefix": "yQemwLacBOL9i5k7nNNyn6Ajp7ci7d+J/yR4KHyM227TGrf3WiEz3lwzLL6Ew7UK",
-                "danmu": ""
-            },
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
-        },
-        {
-            "key": "🈵 小满万全 | JX",
-            "name": "🈵 小满万全 | JX",
-            "type": 3,
-            "api": "csp_LessIsMore",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "playerType": 2,
-            "ext": {
-                "jxApi": "mryyNuf38YFwIDElsErSzW1/GaCSKBjH/IxYOlDycUzguOjmMNNHDDRfWHPMcQ8O3S/2j/0pv/B5foVfoNNt6i70gx7l3zyspOgKf5MjB/miBBWYBawRBporfBSjTrVNNwUXRqe4ElYA6QbEwwrq1WBpZjbSPVATXOZEJhzs4+6K8tMJ7R5I6RTmtSpScozZ",
-                "prefix": "aKKG6Ixij3hB8wa0VvK8Yv8/cUiIhuf2KvoTntbT0UL8PKT/aI27Tv2CqIZh9XBK",
-                "danmu": ""
-            },
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
-        },
-        {
-            "key": "🈵 瑞气盈门 | JX",
-            "name": "🈵 瑞气盈门 | JX",
-            "type": 3,
-            "api": "csp_Blessings",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "playerType": 2,
-            "ext": {
-                "jxApi": "mryyNuf38YFwIDElsErSzW1/GaCSKBjH/IxYOlDycUzguOjmMNNHDDRfWHPMcQ8O3S/2j/0pv/B5foVfoNNt6i70gx7l3zyspOgKf5MjB/miBBWYBawRBporfBSjTrVNNwUXRqe4ElYA6QbEwwrq1WBpZjbSPVATXOZEJhzs4+6K8tMJ7R5I6RTmtSpScozZ",
-                "prefix": "UPris27MuMWJyAl048qao/nd48tAp845xgreKMXD8HUrLqbgS1sq6WSTqhIT+2++",
-                "danmu": ""
-            },
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
-        },
-        {
-            "key": "🈵 酷月凝霜 | JX",
-            "name": "🈵 酷月凝霜 | JX",
-            "type": 3,
-            "api": "csp_Moonlight",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "playerType": 2,
-            "ext": {
-                "jxApi": "mryyNuf38YFwIDElsErSzW1/GaCSKBjH/IxYOlDycUzguOjmMNNHDDRfWHPMcQ8O3S/2j/0pv/B5foVfoNNt6i70gx7l3zyspOgKf5MjB/miBBWYBawRBporfBSjTrVNNwUXRqe4ElYA6QbEwwrq1WBpZjbSPVATXOZEJhzs4+6K8tMJ7R5I6RTmtSpScozZ",
-                "prefix": "/YeDHeSZiIVOxRNz5bu/VfXmuiexgsQuWPZfoKlXqjB+Xq7j/gwXpnXHf/mMp+HP",
-                "danmu": ""
-            },
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
-        },
-        {
-            "key": "🈵 帧跃星河 | JX",
-            "name": "🈵 帧跃星河 | JX",
-            "type": 3,
-            "api": "csp_BiliPlus",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./sites/码上/ys.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.333
-            },
-            "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
-        },
-        {
-            "key": "🈵 财源广进 | JX",
-            "name": "🈵 财源广进 | JX",
-            "type": 3,
-            "api": "csp_AppYsV3",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "cmsApis": "BB/wVps1wa1PrsQ2bsdzHTy6HPPN+fN29QaCIqqrzgs=",
-                "jxApi": "CZBuvohwhcBaK3LIPEJHjUZQga+8TxyLiGQ2soqVyp4UltOk2eYMgo0RUxa9Z3WI",
-                "prefix": "2rDS0IS/yYlt2zB+fKdnxX5y9fmkw6DziWs5UfrpxRA="
-            },
             "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
         },
         {
