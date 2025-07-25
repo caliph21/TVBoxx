@@ -7,7 +7,7 @@
     "sites": [
         {
             "key": "drpy_js_豆瓣",
-            "name": "MeowTV💢v20250614",
+            "name": "MeowTV💢v20250627",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
@@ -813,6 +813,123 @@
             },
             "type": 1,
             "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "电影天",
+            "name": "🌀 电影天堂资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "如意资",
+            "name": "🌀 如意资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "天涯资",
+            "name": "🌀 天涯资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "非凡影",
+            "name": "🌀 非凡影视ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "iqi",
+            "name": "🌀 iqiyi资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "豆瓣资",
+            "name": "🌀 豆瓣资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "魔爪资",
+            "name": "🌀 魔爪资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://mozhuazy.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "百度云",
+            "name": "🌀 百度云资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "旺旺短",
+            "name": "🌀 旺旺短剧ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://wwzy.tv/api.php/provide/vod/?ac=list",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
