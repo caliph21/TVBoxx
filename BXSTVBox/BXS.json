@@ -1,5 +1,5 @@
 {
-    "time": "2025.08.02",
+    "time": "2025.08.05",
     "spider": "./BXS.jar",
     "wallpaper": "./BXS.webp",
     "logo": "./BXS.gif",
@@ -11,12 +11,6 @@
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0
-        },
-        {
-            "key": "市场",
-            "name": "😎小生｜分享",
-            "type": 3,
-            "api": "csp_BxsMarket"
         },
         {
             "key": "预告",
@@ -81,6 +75,48 @@
             }
         },
         {
+            "key": "星河",
+            "name": "🌌星河｜APP",
+            "type": 3,
+            "quickSearch": 1,
+            "api": "csp_AppSy",
+            "ext": {
+                "url": "http://192.140.161.171:2563",
+                "key1": "aassddwwxxllsx1x",
+                "key2": "aassddwwxxllsx1x",
+                "key3": "aassddwwxxllsx1x"
+            }
+        },
+        {
+            "key": "云云",
+            "name": "☁️云云｜APP",
+            "type": 3,
+            "quickSearch": 1,
+            "api": "csp_AppGet2",
+            "ext": {
+                "url": "",
+                "site": "https://staraugust123456.oss-cn-hangzhou.aliyuncs.com/1.txt",
+                "dataKey": "staraugust123456",
+                "dataIv": "staraugust123456",
+                "deviceId": "",
+                "version": "120"
+            }
+        },
+        {
+            "key": "光影",
+            "name": "🌓光影｜APP",
+            "type": 3,
+            "quickSearch": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "https://www.guangyingmi.com",
+                "dataKey": "230fnsodfsdhfon2",
+                "dataIv": "230fnsodfsdhfon2",
+                "deviceId": "",
+                "version": ""
+            }
+        },
+        {
             "key": "魔方",
             "name": "🧩魔方｜APP",
             "type": 3,
@@ -92,6 +128,20 @@
                 "dataKey": "1234567887654321",
                 "dataIv": "1234567887654321",
                 "deviceId": "",
+                "version": ""
+            }
+        },
+        {
+            "key": "冬天",
+            "name": "⛄冬天｜APP",
+            "type": 3,
+            "quickSearch": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://154.37.152.97:5211",
+                "dataKey": "685bf108bc47b67d",
+                "dataIv": "685bf108bc47b67d",
+                "deviceId": "685bf108bc47b67d",
                 "version": ""
             }
         },
@@ -1854,6 +1904,18 @@
             }
         },
         {
+            "key": "小生云盘分享",
+            "name": "😎小生｜分享",
+            "type": 3,
+            "api": "csp_BxsMarket"
+        },
+        {
+            "key": "小生提取系统",
+            "name": "🤖小生｜提取",
+            "type": 3,
+            "api": "csp_BxsExtraction"
+        },
+        {
             "key": "push_agent",
             "name": "📱手机｜推送",
             "type": 3,
@@ -2038,7 +2100,7 @@
                 "www.ofiii.com"
             ],
             "script": [
-                "constplay=document.getElementsByClassName('play_icon')[0],\nevent=newMouseEvent('click',{bubbles:!0,cancelable:!0,view:window,screenX:100,screenY:100,clientX:50,clientY:50,button:0,shiftKey:!1,ctrlKey:!1,altKey:!1,metaKey:!1,modifierState:0});play.dispatchEvent(event);"
+                "constplay=document.getElementsByClassName('play_icon')[0],\n\nevent=newMouseEvent('click',{bubbles:!0,cancelable:!0,view:window,screenX:100,screenY:100,clientX:50,clientY:50,button:0,shiftKey:!1,ctrlKey:!1,altKey:!1,metaKey:!1,modifierState:0});play.dispatchEvent(event);"
             ]
         }
     ],
