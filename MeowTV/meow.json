@@ -7,7 +7,7 @@
     "sites": [
         {
             "key": "drpy_js_豆瓣",
-            "name": "MeowTV💢v20250816",
+            "name": "MeowTV💢v20250827",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
@@ -883,8 +883,8 @@
             "filterable": 1
         },
         {
-            "key": "猫咪资",
-            "name": "🌀小猫咪资源ᴴ",
+            "key": "咪资源",
+            "name": "🌀猫咪资源ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
@@ -935,8 +935,8 @@
             "filterable": 1
         },
         {
-            "key": "度云资",
-            "name": "🌀百度云资源ᴴ",
+            "key": "度资源",
+            "name": "🌀百度资源ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
@@ -948,8 +948,8 @@
             "filterable": 1
         },
         {
-            "key": "旺短剧",
-            "name": "🌀旺旺短剧ᴴ",
+            "key": "汪短剧",
+            "name": "🌀汪汪短剧ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
