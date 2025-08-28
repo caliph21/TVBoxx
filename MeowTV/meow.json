@@ -49,7 +49,7 @@
                 "channellist": "leoziyuan,ucpanpan,ydypzyfx,clouddriveresources,NewQuark,New_Sharing,alypzyhzq|1000,Mbox115|1000,shares_115|1000,wanwansubchat|1000",
                 "proxy": "noproxy",
                 "douban": "./sites/pg/lib/douban.json",
-                "danmu": true
+                "danmu": True
             },
             "style": {
                 "type": "rect",
@@ -1086,45 +1086,7 @@
             "quickSearch": 1,
             "filterable": 1
         },
-        {
-            "key": "瓣资源",
-            "name": "🌀豆瓣资源ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "汪短剧",
-            "name": "🌀汪汪短剧ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://wwzy.tv/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "台资源",
-            "name": "🌀茅台资源ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
+
         {
             "key": "🍥 荐片 | JS",
             "name": "🍥 荐片 | JS",
@@ -1992,7 +1954,7 @@
             "changeable": 1,
             "ext": {
                 "siteUrl": "http://www.zxzj.today",
-                "pure": false
+                "pure": False
             },
             "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
         },
@@ -2037,7 +1999,7 @@
             "quickSearch": 1,
             "filterable": 1,
             "ext": {
-                "pure": false
+                "pure": False
             },
             "jar": "./custom_spider_20250605.tms;md5;abe2ac0ed45f248f3bc1b7f17db372a3"
         },
