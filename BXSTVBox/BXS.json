@@ -1,9 +1,8 @@
 {
-    "time": "2025.10.31",
     "spider": "./BXS.jar",
     "wallpaper": "./BXS.webp",
     "logo": "./BXS.gif",
-    "warningText": "📢📢📢公众号〡影视百晓生提醒您！该接口来源于潇洒大佬，仅用于学习使用！请在体验后24小时内删除！",
+    "warningText": "该接口来源于潇洒大佬，仅用于学习使用！请在体验后24小时内删除！",
     "sites": [
         {
             "key": "豆瓣",
