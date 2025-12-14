@@ -1,9 +1,9 @@
 {
-    "time": "2025.11.13",
+    "time": "2025.12.11",
     "spider": "./BXS.jar",
     "wallpaper": "./BXS.webp",
     "logo": "./BXS.gif",
-    "warningText": "📢📢📢公众号〡影视百晓生提醒您！该接口来源于潇洒大佬，仅用于学习使用！请在体验后24小时内删除！",
+    "warningText": "📢📢📢公众号〡影视百晓生提醒您！该接口来源于潇洒大佬，仅用于学习使用！请在体验后24小时内删除！更新12.11",
     "sites": [
         {
             "key": "豆瓣",
@@ -11,6 +11,24 @@
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0
+        },
+        {
+            "key": "小生公告提醒",
+            "name": "📢小生｜公告",
+            "type": 3,
+            "api": "csp_BxsNotice"
+        },
+        {
+            "key": "小生云盘分享",
+            "name": "😎小生｜分享",
+            "type": 3,
+            "api": "csp_BxsMarket"
+        },
+        {
+            "key": "小生提取系统",
+            "name": "🤖小生｜提取",
+            "type": 3,
+            "api": "csp_BxsExtraction"
         },
         {
             "key": "配置中心",
@@ -63,38 +81,119 @@
             }
         },
         {
-            "key": "私人",
-            "name": "🔒私人｜APP",
+            "key": "吉米",
+            "name": "🎯吉米｜APP",
             "type": 3,
-            "changeable": 1,
-            "api": "csp_AppYsV2",
-            "ext": "https://v.catcs.cc/api.php/v1.vod"
+            "api": "csp_AppFox",
+            "ext": {
+                "host": "http://fox.tvmao.top"
+            }
         },
         {
-            "key": "火猫",
-            "name": "🐱火猫｜APP",
+            "key": "星空",
+            "name": "⭐星空｜APP",
             "type": 3,
-            "api": "csp_AppMuou",
+            "api": "csp_AppFox",
             "ext": {
-                "url": "http://app.789dd.cn",
-                "name": "火猫影视"
+                "host": "http://fox.qwqfun.com"
+            }
+        },
+        {
+            "key": "极兔",
+            "name": "🐇极兔｜APP",
+            "type": 3,
+            "api": "csp_AppFox",
+            "ext": {
+                "host": "https://www.dhxxfhsz.top",
+                "ver": 2
+            }
+        },
+        {
+            "key": "二三",
+            "name": "🔢二三｜APP",
+            "type": 3,
+            "api": "csp_AppFox",
+            "ext": {
+                "host": "http://a.cfys.xn--fiqs8s"
+            }
+        },
+        {
+            "key": "恋鱼",
+            "name": "🐟恋鱼｜APP",
+            "type": 3,
+            "api": "csp_AppFox",
+            "ext": {
+                "host": "https://173220859-1333208043.cos.ap-shanghai.myqcloud.com/1.json",
+                "ver": 2
+            }
+        },
+        {
+            "key": "木瓜",
+            "name": "🥭木瓜｜APP",
+            "type": 3,
+            "api": "csp_AppFox",
+            "ext": {
+                "host": "http://www.yezitv.top"
+            }
+        },
+        {
+            "key": "和友",
+            "name": "🤝和友｜APP",
+            "type": 3,
+            "api": "csp_AppSy",
+            "ext": {
+                "site": "http://qcb.sxtzg.com/api.txt",
+                "siteKey": "rectangleadsadxa",
+                "listKey": "gHSLmx3JQRasgztO",
+                "parsesKey": "gHSLmx3JQRasgztO"
             }
         },
         {
             "key": "金牌",
             "name": "🥇金牌｜APP",
             "type": 3,
-            "api": "csp_AppMuou",
             "searchable": 1,
             "changeable": 1,
+            "api": "csp_AppQi",
             "ext": {
-                "site": "https://muouapp.oss-cn-hangzhou.aliyuncs.com/MUOUAPP/godbbq.txt",
-                "name": "金牌影院（请断网再安装）"
+                "site": "https://dtqj1.gg1080.com:443/dtjp.txt",
+                "dataKey": "kecbio48dsq131ed",
+                "dataIv": "kecbio48dsq131ed"
             }
         },
         {
-            "key": "咖啡",
-            "name": "☕咖啡｜APP",
+            "key": "爱盈",
+            "name": "💖爱盈｜APP",
+            "type": 3,
+            "api": "csp_AppQi",
+            "changeable": "1",
+            "quickSearch": 0,
+            "filterable": 1,
+            "ext": {
+                "site": "https://aysappto.oss-cn-chengdu.aliyuncs.com/qj3.txt",
+                "dataKey": "sda1231sasddad21",
+                "dataIv": "sda1231sasddad21",
+                "ua": "okhttp/3.10.0"
+            }
+        },
+        {
+            "key": "顾我",
+            "name": "🛡️顾我｜APP",
+            "type": 3,
+            "api": "csp_AppQi",
+            "changeable": "1",
+            "quickSearch": 0,
+            "filterable": 1,
+            "ext": {
+                "site": "https://guwozj-1319364746.cos.ap-guangzhou.myqcloud.com/guwo.txt",
+                "dataKey": "ca94b06ca3c7d80e",
+                "dataIv": "ca94b06ca3c7d80e",
+                "ua": "okhttp/3.10.0"
+            }
+        },
+        {
+            "key": "幕启",
+            "name": "🎭幕启｜APP",
             "type": 3,
             "quickSearch": 1,
             "api": "csp_AppQi",
@@ -102,7 +201,7 @@
                 "site": "https://daen-1256234123.cos.ap-shanghai.myqcloud.com/MuQi/mqxh.txt",
                 "dataKey": "37kj83zs1q16jk6t",
                 "dataIv": "37kj83zs1q16jk6t",
-                "version": "101"
+                "version": "120"
             }
         },
         {
@@ -116,19 +215,6 @@
                 "dataKey": "ca94b06ca359d80e",
                 "dataIv": "ca94b06ca359d80e",
                 "version": "120"
-            }
-        },
-        {
-            "key": "开心",
-            "name": "😄开心｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppQi",
-            "ext": {
-                "site": "https://guwozj-1319364746.cos.ap-guangzhou.myqcloud.com/gw.txt",
-                "dataKey": "ca94b06ca3c7d80e",
-                "dataIv": "ca94b06ca3c7d80e",
-                "ua": "okhttp/3.10.0"
             }
         },
         {
@@ -207,6 +293,158 @@
             }
         },
         {
+            "key": "椰子",
+            "name": "🥥椰子｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://103.109.20.117:6699",
+                "dataKey": "xxm9N4P9rS2zjdyz",
+                "dataIv": "xxm9N4P9rS2zjdyz"
+            }
+        },
+        {
+            "key": "剧猫",
+            "name": "🐱剧猫｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "site": "https://zjm-1302383509.cos.ap-guangzhou.myqcloud.com/zjm.txt",
+                "dataKey": "zjmznbl2026zcxgb",
+                "dataIv": "zjmznbl2026zcxgb"
+            }
+        },
+        {
+            "key": "爱看",
+            "name": "❤️爱看｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "https://wiffxm.cn",
+                "dataKey": "AvwBFPUtGTEYPbY4",
+                "dataIv": "AvwBFPUtGTEYPbY4"
+            }
+        },
+        {
+            "key": "剧梦",
+            "name": "💭剧梦｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "https://www.jumengwu.com",
+                "dataKey": "1f0a873caf2550a5",
+                "dataIv": "1f0a873caf2550a5"
+            }
+        },
+        {
+            "key": "缘梦",
+            "name": "💫缘梦｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "https://www.zipfve.cn",
+                "dataKey": "1234567890987654",
+                "dataIv": "1234567890987654"
+            }
+        },
+        {
+            "key": "麻花",
+            "name": "🌀麻花｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://49.235.114.19:150",
+                "dataKey": "q7gj4f9br3fls6nh",
+                "dataIv": "q7gj4f9br3fls6nh"
+            }
+        },
+        {
+            "key": "星空",
+            "name": "⭐星空｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://43.154.4.75",
+                "dataKey": "HDk-7CnlK8SQUGLg",
+                "dataIv": "HDk-7CnlK8SQUGLg"
+            }
+        },
+        {
+            "key": "冷心",
+            "name": "❄️冷心｜APP",
+            "type": 3,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "https://dy.58ys.vip",
+                "dataKey": "JEWibY1AgWF0V1xx",
+                "dataIv": "JEWibY1AgWF0V1xx"
+            }
+        },
+        {
+            "key": "火猫",
+            "name": "🐱火猫｜APP",
+            "type": 3,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://103.23.148.70:14500",
+                "dataKey": "J6AIORKJ3PQOJKM8",
+                "dataIv": "J6AIORKJ3PQOJKM8"
+            }
+        },
+        {
+            "key": "魔方",
+            "name": "🧩魔方｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://app.ybn-ooo.top",
+                "dataKey": "vcfgytu7654rtyui",
+                "dataIv": "vcfgytu7654rtyui"
+            }
+        },
+        {
+            "key": "柒月",
+            "name": "7️⃣柒月｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "https://www.ys.mk",
+                "dataKey": "mayday6770249ash",
+                "dataIv": "mayday6770249ash"
+            }
+        },
+        {
+            "key": "小猫",
+            "name": "🐱小猫｜APP",
+            "type": 3,
+            "searchable": 1,
+            "changeable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "site": "http://xywlkj.oss-cn-beijing.aliyuncs.com/wp-content/uploads/2024/12/1.txt",
+                "dataKey": "xmyxmyxywlkjxywl",
+                "dataIv": "xmyxmyxywlkjxywl"
+            }
+        },
+        {
             "key": "瑞奇",
             "name": "🌟瑞奇｜APP",
             "type": 3,
@@ -228,6 +466,18 @@
                 "url": "http://zxy-ys.810211.dpdns.org",
                 "dataKey": "1234567890123456",
                 "dataIv": "1234567890123456"
+            }
+        },
+        {
+            "key": "茉莉",
+            "name": "🌼茉莉｜APP",
+            "type": 3,
+            "searchable": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "site": "https://gitee.com/wmmoliill/wimg/raw/master/img/bk/9.txt",
+                "dataKey": "88689667dce61725",
+                "dataIv": "88689667dce61725"
             }
         },
         {
@@ -255,18 +505,6 @@
             }
         },
         {
-            "key": "于浅",
-            "name": "💧于浅｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "url": "http://202.140.143.116:88",
-                "dataKey": "leroulerop.lerom",
-                "dataIv": "leroulerop.lerom"
-            }
-        },
-        {
             "key": "数字",
             "name": "🔢数字｜APP",
             "type": 3,
@@ -287,31 +525,8 @@
             "ext": {
                 "url": "https://ios.hgyx.vip",
                 "dataKey": "062dec75d039980e",
-                "dataIv": "062dec75d039980e"
-            }
-        },
-        {
-            "key": "爱看",
-            "name": "❤️爱看｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "url": "https://www.appdm.akandm.com",
-                "dataKey": "uI1TkPJC8B46AyN3",
-                "dataIv": "uI1TkPJC8B46AyN3"
-            }
-        },
-        {
-            "key": "火花",
-            "name": "🔥火花｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "site": "http://v.itcxo.cn/txt/1.txt",
-                "dataKey": "PoiUytRedFghjklm",
-                "dataIv": "PoiUytRedFghjklm"
+                "dataIv": "062dec75d039980e",
+                "ua": "Dart/3.5(dart:io)"
             }
         },
         {
@@ -376,18 +591,6 @@
             }
         },
         {
-            "key": "狂人",
-            "name": "🤪狂人｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "url": "https://www.zjkrmv.vip",
-                "dataKey": "vXeyuJFqTKqWUtWU",
-                "dataIv": "vXeyuJFqTKqWUtWU"
-            }
-        },
-        {
             "key": "驿站",
             "name": "🏤驿站｜APP",
             "type": 3,
@@ -397,18 +600,6 @@
                 "site": "https://dyyztvappapigoodgx.68.gy:12689/ciwk28vu38io8/apiurl.txt",
                 "dataKey": "dyyztvapiappyyds",
                 "dataIv": "dyyztvapiappyyds"
-            }
-        },
-        {
-            "key": "云端",
-            "name": "☁️云端｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "url": "https://c8k2n5l0i9s8b2m1jj8k2x2l9ff68.ydysapi.cfd:27899",
-                "dataKey": "k9o3p2c8b7m3z0o8",
-                "dataIv": "k9o3p2c8b7m3z0o8"
             }
         },
         {
@@ -447,29 +638,6 @@
                 "dataKey": "2SWSPFxugBLPPOKo",
                 "dataIv": "2SWSPFxugBLPPOKo",
                 "version": "120"
-            }
-        },
-        {
-            "key": "丫丫",
-            "name": "👧丫丫｜APP",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "url": "http://tv.yy-fun.cc",
-                "dataKey": "qkxnwkfjwpcnwycl",
-                "dataIv": "qkxnwkfjwpcnwycl"
-            }
-        },
-        {
-            "key": "移动",
-            "name": "📱移动｜APP",
-            "type": 3,
-            "api": "csp_YD",
-            "searchable": 1,
-            "quickSearch": 1,
-            "style": {
-                "type": "list"
             }
         },
         {
@@ -513,7 +681,7 @@
         },
         {
             "key": "爱奇艺",
-            "name": "🥝爱奇异｜视频",
+            "name": "🥝爱奇艺｜视频",
             "type": 3,
             "api": "./js/drpy2.min.js",
             "ext": "./js/爱奇艺.js"
@@ -525,6 +693,23 @@
             "api": "csp_SP360"
         },
         {
+            "key": "玩偶",
+            "name": "🎪玩偶｜4K弹幕",
+            "type": 3,
+            "api": "csp_Wogg",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "ext": {
+                "site": [
+                    "https://www.wogg.one",
+                    "https://wogg.333232.xyz",
+                    "https://woggpan.888484.xyz"
+                ]
+            }
+        },
+        {
             "key": "快映",
             "name": "🐆快映｜4K弹幕",
             "type": 3,
@@ -533,18 +718,11 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/快映.json"
-        },
-        {
-            "key": "玩偶",
-            "name": "🎪玩偶｜4K弹幕",
-            "type": 3,
-            "api": "csp_PanWebShare",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 1,
-            "ext": "./json/玩偶.json"
+            "ext": {
+                "site": [
+                    "http://xsayang.fun:12512"
+                ]
+            }
         },
         {
             "key": "木偶",
@@ -555,7 +733,14 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/木偶.json"
+            "ext": {
+                "site": [
+                    "https://123.666291.xyz",
+                    "https://666.666291.xyz",
+                    "https://www.muou.site",
+                    "https://www.muou.asia"
+                ]
+            }
         },
         {
             "key": "蜡笔",
@@ -566,7 +751,13 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/蜡笔.json"
+            "ext": {
+                "site": [
+                    "https://www.labi88.sbs",
+                    "https://feimao666.fun",
+                    "http://feimao888.fun"
+                ]
+            }
         },
         {
             "key": "至臻",
@@ -577,7 +768,16 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/至臻.json"
+            "ext": {
+                "site": [
+                    "https://mihdr.top",
+                    "https://www.miqk.cc",
+                    "https://xiaomiai.site",
+                    "https://xiaomi666.fun",
+                    "https://www.mihdr.top",
+                    "https://www.zhizhenpan.fun"
+                ]
+            }
         },
         {
             "key": "多多",
@@ -588,7 +788,13 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/多多.json"
+            "ext": {
+                "site": [
+                    "https://tv.yydsys.top",
+                    "https://tv.yydsys.cc",
+                    "https://tv.214521.xyz"
+                ]
+            }
         },
         {
             "key": "欧哥",
@@ -599,7 +805,11 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/欧哥.json"
+            "ext": {
+                "site": [
+                    "https://woog.nxog.eu.org"
+                ]
+            }
         },
         {
             "key": "二小",
@@ -610,7 +820,14 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/二小.json"
+            "ext": {
+                "site": [
+                    "https://xhww.net",
+                    "https://erxiaofn.site",
+                    "https://erxiaofn.click",
+                    "https://www.xhww.net"
+                ]
+            }
         },
         {
             "key": "虎斑",
@@ -621,7 +838,26 @@
             "quickSearch": 1,
             "filterable": 1,
             "changeable": 1,
-            "ext": "./json/虎斑.json"
+            "ext": {
+                "site": [
+                    "http://103.45.162.207:20720"
+                ]
+            }
+        },
+        {
+            "key": "清影",
+            "name": "🎞️清影｜4K",
+            "type": 3,
+            "api": "csp_PanWebShareCloudQY",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "ext": {
+                "site": [
+                    "http://www.revohd.com"
+                ]
+            }
         },
         {
             "key": "雷鲸",
@@ -669,6 +905,19 @@
             "ext": "./json/夸父.json"
         },
         {
+            "key": "盘它",
+            "name": "💾盘它｜4K",
+            "type": 3,
+            "api": "csp_PanWebShareCloudPT",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "style": {
+                "type": "list"
+            }
+        },
+        {
             "key": "123",
             "name": "🔢123｜4K弹幕",
             "type": 3,
@@ -684,24 +933,42 @@
             "ext": "./json/123.json"
         },
         {
-            "key": "双星",
-            "name": "🌟双星｜4K弹幕",
+            "key": "人人",
+            "name": "👥人人｜4K弹幕",
             "type": 3,
-            "api": "./js/drpy2.min.js",
-            "ext": "./js/双星.js",
+            "api": "csp_RenRen",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1
+        },
+        {
+            "key": "即刻",
+            "name": "🚀即刻｜4K",
+            "type": 3,
+            "api": "csp_Jike",
             "style": {
                 "type": "list"
             }
         },
         {
-            "key": "人人",
-            "name": "👥人人｜4K弹幕",
+            "key": "双星",
+            "name": "🌟双星｜4K弹幕",
             "type": 3,
-            "api": "./js/drpy2.min.js",
-            "ext": "./js/人人电影网.js",
+            "api": "csp_ShuangXing",
             "style": {
                 "type": "list"
             }
+        },
+        {
+            "key": "笒鬼短剧",
+            "name": "👻笒鬼｜短剧",
+            "type": 3,
+            "api": "csp_CenguiDJ",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1
         },
         {
             "key": "星芽短剧",
@@ -741,26 +1008,9 @@
             "ext": "./XBPQ/番茄短剧.json"
         },
         {
-            "key": "天翼影视",
-            "name": "☁️天翼｜影视",
-            "type": 1,
-            "api": "http://7.qqqtv.top/api.php/provide/vod/",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "categories": [
-                "推荐",
-                "电影",
-                "电视剧",
-                "综艺",
-                "动漫"
-            ]
-        },
-        {
             "key": "厂长影视",
             "name": "🎥厂长｜影视",
             "type": 3,
-            "playerType": "2",
             "api": "csp_Czsapp",
             "searchable": 1,
             "quickSearch": 1,
@@ -779,7 +1029,7 @@
             "name": "☁️云播｜影视",
             "type": 3,
             "api": "csp_Tvyb",
-            "ext": "http://www.viptv01.com"
+            "ext": "http://www.viptv05.com"
         },
         {
             "key": "奇优影视",
@@ -831,7 +1081,7 @@
             "name": "🌾农民｜影视",
             "type": 3,
             "api": "csp_Wwys",
-            "ext": "https://www.wwgz.cn"
+            "ext": "https://vip.wwgz.cn:5200"
         },
         {
             "key": "爱看机器人",
@@ -904,13 +1154,6 @@
             "ext": "./XBPQ/哆啦新番社.json"
         },
         {
-            "key": "56动漫",
-            "name": "📺56｜动漫",
-            "type": 3,
-            "api": "./js/drpy2.min.js",
-            "ext": "./js/56动漫.js"
-        },
-        {
             "key": "Anime1",
             "name": "🇨🇳第一｜动漫",
             "type": 3,
@@ -934,6 +1177,18 @@
                 "siteKey": "rectangleadsadxa",
                 "listKey": "aassddwwxxllsx1x",
                 "parsesKey": "aassddwwxxllsx1x"
+            }
+        },
+        {
+            "key": "丫丫动漫",
+            "name": "🦆丫丫｜动漫",
+            "type": 3,
+            "quickSearch": 1,
+            "api": "csp_AppGet",
+            "ext": {
+                "url": "http://tv.yy-fun.cc",
+                "dataKey": "qkxnwkfjwpcnwycl",
+                "dataIv": "qkxnwkfjwpcnwycl"
             }
         },
         {
@@ -1022,19 +1277,7 @@
             }
         },
         {
-            "key": "派对动漫",
-            "name": "🎉派对｜动漫",
-            "type": 3,
-            "quickSearch": 1,
-            "api": "csp_AppGet",
-            "ext": {
-                "url": "https://qjappcms.acg.party",
-                "dataKey": "AmtMYFCJDPoTlK7z",
-                "dataIv": "AmtMYFCJDPoTlK7z"
-            }
-        },
-        {
-            "key": "米饭",
+            "key": "米饭动漫",
             "name": "🍚米饭｜动漫",
             "type": 3,
             "quickSearch": 1,
@@ -1074,13 +1317,6 @@
             "ext": "./js/花子动漫.js"
         },
         {
-            "key": "动画片",
-            "name": "📺动画片｜动漫",
-            "type": 3,
-            "api": "./js/drpy2.min.js",
-            "ext": "./js/动画片大全.js"
-        },
-        {
             "key": "爱动漫",
             "name": "❤️爱动漫｜动漫",
             "type": 3,
@@ -1093,13 +1329,6 @@
             "type": 3,
             "api": "./js/drpy2.min.js",
             "ext": "./js/路漫漫.js"
-        },
-        {
-            "key": "动漫岛",
-            "name": "🏝️动漫岛｜动漫",
-            "type": 3,
-            "api": "./js/drpy2.min.js",
-            "ext": "./js/动漫岛.js"
         },
         {
             "key": "去看吧",
@@ -1120,7 +1349,7 @@
             "name": "📎荐片｜磁力",
             "api": "csp_Jianpian",
             "type": 3,
-            "ext": "https://api.ztcgi.com"
+            "ext": "https://ev5356.970xw.com"
         },
         {
             "key": "修罗",
@@ -1140,6 +1369,17 @@
             "ext": {
                 "url": "https://www.pkmp4.xyz,https://www.qwnull.com,https://www.qwmkv.com,https://www.qwfilm.com,https://www.qnmp4.com,https://www.qnnull.com,https://www.qnhot.com"
             }
+        },
+        {
+            "key": "雪花",
+            "name": "❄️雪花｜磁力",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "changeable": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "./XBPQ/雪花.json"
         },
         {
             "key": "80S",
@@ -1355,6 +1595,18 @@
             }
         },
         {
+            "key": "移动盘搜",
+            "name": "📶移动｜盘搜",
+            "type": 3,
+            "api": "csp_PanSou139",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "cloudDrives": "mobile"
+            }
+        },
+        {
             "key": "糖果",
             "name": "🍬糖果｜搜索",
             "type": 3,
@@ -1382,16 +1634,16 @@
             "api": "csp_KuLe"
         },
         {
-            "key": "爱看搜索",
-            "name": "❤️爱看｜搜索",
-            "type": 3,
-            "api": "csp_AiKan"
-        },
-        {
             "key": "鬼鬼搜索",
             "name": "👻鬼鬼｜搜索",
             "type": 3,
             "api": "csp_GuiGui"
+        },
+        {
+            "key": "趣盘",
+            "name": "🔍趣盘｜搜索",
+            "type": 3,
+            "api": "csp_QuPanSo"
         },
         {
             "key": "AList",
@@ -1423,7 +1675,10 @@
             "api": "csp_AppLY",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1
+            "filterable": 1,
+            "style": {
+                "type": "list"
+            }
         },
         {
             "key": "网络直播",
@@ -1632,18 +1887,6 @@
                 "type": "rect",
                 "ratio": 1.597
             }
-        },
-        {
-            "key": "小生云盘分享",
-            "name": "😎小生｜分享",
-            "type": 3,
-            "api": "csp_BxsMarket"
-        },
-        {
-            "key": "小生提取系统",
-            "name": "🤖小生｜提取",
-            "type": 3,
-            "api": "csp_BxsExtraction"
         },
         {
             "key": "push_agent",
