@@ -7,7 +7,7 @@
     "sites": [
         {
             "key": "drpy_js_豆瓣",
-            "name": "MeowTV💢v20251206",
+            "name": "MeowTV💢v20251224",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
@@ -541,151 +541,8 @@
             "filterable": 1
         },
         {
-            "key": "奇虎资",
-            "name": "⊕奇虎资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://caiji.qhzyapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "速播资",
-            "name": "⊕速播资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://subocaiji.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "天空资",
-            "name": "⊕天空资源网5",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://api.tiankongapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "光速资",
-            "name": "⊕光速资源网8",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "金鹰资",
-            "name": "⊕金鹰资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://jyzyapi.com/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "鸭鸭资",
-            "name": "⊕鸭鸭资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://cj2.yayazy.net/api.php/provide/vod/from/yym3u8/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "快车资",
-            "name": "⊕快车资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://caiji.kczyapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "AGE",
-            "name": "⊕AGE动漫1",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 0,
-            "api": "https://ageapi.omwjhz.com/v2/search",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "极速资",
-            "name": "⊕极速资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "闪电资",
-            "name": "⊕闪电资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://xsd.sdzyapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "索尼资",
-            "name": "⊕索尼资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "360",
-            "name": "⊕360资源网",
+            "key": "60资",
+            "name": "🔅360资源网ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
@@ -697,287 +554,66 @@
             "filterable": 1
         },
         {
-            "key": "新浪资",
-            "name": "⊕新浪资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "虎牙资",
-            "name": "⊕虎牙资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "量子资",
-            "name": "⊕量子资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://cj.lziapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "豪华资",
-            "name": "⊕豪华资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "云解资",
-            "name": "⊕云解资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "卧龙资",
-            "name": "⊕卧龙资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://collect.wolongzyw.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "黑木耳",
-            "name": "⊕黑木耳资源站",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://xml02.heimuer.xyz/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "无尽资",
-            "name": "⊕无尽资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "淘片资",
-            "name": "⊕淘片资源网",
+            "key": "迷ᴴ",
+            "name": "🔅映迷ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 0,
-            "api": "https://taopianapi.com/cjapi/mc/vod/xml",
+            "api": "https://www.inmi.app/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
-            "key": "八戒资",
-            "name": "⊕八戒资源网",
+            "key": "k资源",
+            "name": "🔅ok资源ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 0,
-            "api": "http://cj.bajiecaiji.com/inc/seacmsapi.php",
+            "api": "https://api.okzy.org/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
-            "key": "四九资",
-            "name": "⊕四九资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://49zyw.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "HW8",
-            "name": "⊕HW8资源",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://huawei8.live/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "暴风资",
-            "name": "⊕暴风资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "最大资",
-            "name": "⊕最大资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "U酷资",
-            "name": "⊕U酷资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "魔都动",
-            "name": "⊕魔都动漫",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "Kun",
-            "name": "⊕IKun资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://www.ikunzy.com/api.php/seaxml/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "牛资源",
-            "name": "⊕红牛资源网",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://www.hongniuzy3.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "V酷影",
-            "name": "🔅TV酷影视ᴴ",
+            "key": "7韩剧",
+            "name": "🔅77韩剧ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 0,
-            "api": "https://www.tvkuys.xyz/api.php/app",
+            "api": "https://www.77hanju.com/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
-            "key": "零影院",
-            "name": "🔅飘零影院ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://p2100.net/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "友影视",
-            "name": "🔅段友影视ᴴ",
+            "key": "滴资源",
+            "name": "🔅滴滴资源ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 0,
-            "api": "https://shangjihuoke.com/api.php/tv.vod",
+            "api": "https://api.ddapi.cc/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
-            "key": "图资源",
-            "name": "🔅影图资源ᴴ",
+            "key": "尽ᴴ",
+            "name": "🔅无尽ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
-            "type": 1,
-            "api": "https://cj.vodimg.top/api.php/provide/vod/?ac=list",
+            "type": 0,
+            "api": "https://api.wujinapi.net/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
@@ -996,66 +632,131 @@
             "filterable": 1
         },
         {
-            "key": "果资源",
-            "name": "🔅苹果资源ᴴ",
+            "key": "播资源",
+            "name": "🔅速播资源网ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 1,
-            "api": "https://pg.fenwe078.cf/api.php/provide/vod/?ac=list",
+            "api": "https://subocaiji.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
-            "key": "K资源",
-            "name": "🔅TK资源ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "为吧影",
-            "name": "🔅华为吧影视ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://cjhwba.com/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "耳资源",
-            "name": "🔅木耳资源ᴴ",
-            "style": {
-                "type": "rect",
-                "ratio": 0.8
-            },
-            "type": 1,
-            "api": "https://json02.heimuer.xyz/api.php/provide/vod/?ac=list",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "莹淘片",
-            "name": "🔅春莹淘片ᴴ",
+            "key": "旦影视",
+            "name": "🔅艾旦影视ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 0,
-            "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
+            "api": "https://lovedan.net/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "牛ᴴ",
+            "name": "🔅红牛ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "https://hongniuzy2.com/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "酷资源",
+            "name": "🔅U酷资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "牙资源",
+            "name": "🔅虎牙资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "速资源",
+            "name": "🔅飞速资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "http://fszy1.com/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "车资源",
+            "name": "🔅快车资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://caiji.kczyapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "解资源",
+            "name": "🔅云解资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "瓣资源",
+            "name": "🔅豆瓣资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "尽资源",
+            "name": "🔅无尽资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
@@ -1074,34 +775,177 @@
             "filterable": 1
         },
         {
-            "key": "影天堂",
-            "name": "🌀电影天堂资源ᴴ",
+            "key": "零影院",
+            "name": "🔅飘零影院ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 1,
-            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list",
+            "api": "https://p2100.net/api.php/provide/vod/?ac=list",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
-            "key": "瓣资源",
-            "name": "🌀豆瓣资源ᴴ",
+            "key": "牛资源",
+            "name": "🔅红牛资源网ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
             "type": 1,
-            "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
+            "api": "https://www.hongniuzy3.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "都动漫",
+            "name": "🔅魔都动漫ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "都资源",
+            "name": "🔅魔都资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "https://www.mdzyapi.com/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "台资源",
+            "name": "🔅茅台资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "速资源",
+            "name": "🔅极速资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "尽资源",
+            "name": "🔅无尽资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "https://api.wujinapi.com/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "大资源",
+            "name": "🔅最大资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "大ᴴ",
+            "name": "🔅最大ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "https://zuidazy.me/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "步高ᴴ",
+            "name": "🔅步步高ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "https://api.yparse.com/api/json",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "鹰资源",
+            "name": "🔅金鹰资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://jyzyapi.com/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "尼资源",
+            "name": "🔅索尼资源网ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 1,
+            "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "K资源",
+            "name": "🔅CK资源ᴴ",
+            "style": {
+                "type": "rect",
+                "ratio": 0.8
+            },
+            "type": 0,
+            "api": "http://www.feifei67.com/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
         {
             "key": "汪短剧",
-            "name": "🌀汪汪短剧ᴴ",
+            "name": "🔅汪汪短剧ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
@@ -1113,14 +957,14 @@
             "filterable": 1
         },
         {
-            "key": "台资源",
-            "name": "🌀茅台资源ᴴ",
+            "key": "K采集",
+            "name": "🔅cK采集ᴴ",
             "style": {
                 "type": "rect",
                 "ratio": 0.8
             },
-            "type": 1,
-            "api": "https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list",
+            "type": 0,
+            "api": "https://feifei67.com/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
