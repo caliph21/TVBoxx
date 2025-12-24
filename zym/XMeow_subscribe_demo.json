@@ -220,7 +220,7 @@
             "name": "🔅映迷ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.inmi.app/api.php/provide/vod",
+            "api": "https://www.inmi.app/api.php/provide/vod/at/xml",
             "sort": 1,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -433,7 +433,7 @@
             "name": "🔅ok资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.okzy.org/api.php/provide/vod",
+            "api": "https://api.okzy.org/api.php/provide/vod/at/xml",
             "sort": 2,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -646,7 +646,7 @@
             "name": "🔅77韩剧ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.77hanju.com/api.php/provide/vod",
+            "api": "https://www.77hanju.com/api.php/provide/vod/at/xml",
             "sort": 3,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -859,7 +859,7 @@
             "name": "🔅滴滴资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.ddapi.cc/api.php/provide/vod",
+            "api": "https://api.ddapi.cc/api.php/provide/vod/at/xml",
             "sort": 4,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1072,7 +1072,7 @@
             "name": "🔅无尽ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.wujinapi.net/api.php/provide/vod",
+            "api": "https://api.wujinapi.net/api.php/provide/vod/at/xml",
             "sort": 5,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1711,7 +1711,7 @@
             "name": "🔅艾旦影视ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://lovedan.net/api.php/provide/vod",
+            "api": "https://lovedan.net/api.php/provide/vod/at/xml",
             "sort": 8,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -1924,7 +1924,7 @@
             "name": "🔅红牛ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://hongniuzy2.com/api.php/provide/vod",
+            "api": "https://hongniuzy2.com/api.php/provide/vod/at/xml",
             "sort": 9,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -2563,7 +2563,7 @@
             "name": "🔅飞速资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "http://fszy1.com/api.php/provide/vod",
+            "api": "http://fszy1.com/api.php/provide/vod/at/xml",
             "sort": 12,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -4480,7 +4480,7 @@
             "name": "🔅魔都资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://www.mdzyapi.com/api.php/provide/vod",
+            "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml",
             "sort": 21,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -5119,7 +5119,7 @@
             "name": "🔅无尽资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://api.wujinapi.com/api.php/provide/vod",
+            "api": "https://api.wujinapi.com/api.php/provide/vod/at/xml",
             "sort": 24,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -5545,7 +5545,7 @@
             "name": "🔅最大ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://zuidazy.me/api.php/provide/vod",
+            "api": "https://zuidazy.me/api.php/provide/vod/at/xml",
             "sort": 26,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -6397,7 +6397,7 @@
             "name": "🔅CK资源ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "http://www.feifei67.com/api.php/provide/vod",
+            "api": "http://www.feifei67.com/api.php/provide/vod/at/xml",
             "sort": 30,
             "usePCUserAgent": true,
             "dtEntities": [
@@ -6823,7 +6823,7 @@
             "name": "🔅cK采集ᴴ",
             "charset": "utf-8",
             "summary": "修订日期：2025-01-07",
-            "api": "https://feifei67.com/api.php/provide/vod",
+            "api": "https://feifei67.com/api.php/provide/vod/at/xml",
             "sort": 32,
             "usePCUserAgent": true,
             "dtEntities": [
