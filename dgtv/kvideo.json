@@ -1,0 +1,458 @@
+[
+  {
+    "id": "ffzy1",
+    "name": "🔅非凡线路1ᴴ",
+    "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "ffzy5",
+    "name": "🔅非凡资源ᴴ",
+    "baseUrl": "http://ffzy5.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 2
+  },
+  {
+    "id": "fszy1",
+    "name": "🔅飞速资源ᴴ",
+    "baseUrl": "http://fszy1.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 3
+  },
+  {
+    "id": "caiji",
+    "name": "🔅电影天堂资源ᴴ",
+    "baseUrl": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 4
+  },
+  {
+    "id": "api",
+    "name": "🔅最大资源网ᴴ",
+    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "tvkuys",
+    "name": "🔅TV酷影视ᴴ",
+    "baseUrl": "https://www.tvkuys.xyz/api.php/app",
+    "group": "normal",
+    "enabled": true,
+    "priority": 6
+  },
+  {
+    "id": "p2100",
+    "name": "🔅飘零影院ᴴ",
+    "baseUrl": "https://p2100.net/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 7
+  },
+  {
+    "id": "360zy",
+    "name": "🔅360资源网ᴴ",
+    "baseUrl": "https://360zy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 8
+  },
+  {
+    "id": "caiji",
+    "name": "🔅快车资源网ᴴ",
+    "baseUrl": "https://caiji.kczyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 9
+  },
+  {
+    "id": "api",
+    "name": "🔅无尽资源网ᴴ",
+    "baseUrl": "https://api.wujinapi.me/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "id": "77hanju",
+    "name": "🔅77韩剧ᴴ",
+    "baseUrl": "https://www.77hanju.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 11
+  },
+  {
+    "id": "api",
+    "name": "🔅U酷资源88ᴴ",
+    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 12
+  },
+  {
+    "id": "wwzy",
+    "name": "🔅汪汪短剧ᴴ",
+    "baseUrl": "https://wwzy.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 13
+  },
+  {
+    "id": "jinyingzy",
+    "name": "🔅金鹰点播ᴴ",
+    "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 14
+  },
+  {
+    "id": "m3u8",
+    "name": "🔅云解资源网ᴴ",
+    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 15
+  },
+  {
+    "id": "api",
+    "name": "🔅ok资源ᴴ",
+    "baseUrl": "https://api.okzy.org/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 16
+  },
+  {
+    "id": "hhzyapi",
+    "name": "🔅豪华资源网ᴴ",
+    "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 17
+  },
+  {
+    "id": "hongniuzy2",
+    "name": "🔅红牛资源ᴴ",
+    "baseUrl": "https://www.hongniuzy2.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 18
+  },
+  {
+    "id": "caiji",
+    "name": "🔅茅台资源ᴴ",
+    "baseUrl": "https://caiji.maotaizy.cc/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 19
+  },
+  {
+    "id": "42",
+    "name": "🔅四二ᴴ",
+    "baseUrl": "https://42.la/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 20
+  },
+  {
+    "id": "api",
+    "name": "🔅滴滴资源ᴴ",
+    "baseUrl": "https://api.ddapi.cc/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 21
+  },
+  {
+    "id": "dbzy",
+    "name": "🔅豆瓣资源ᴴ",
+    "baseUrl": "https://dbzy.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 22
+  },
+  {
+    "id": "subocaiji",
+    "name": "🔅速播资源网ᴴ",
+    "baseUrl": "https://subocaiji.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 23
+  },
+  {
+    "id": "jyzyapi",
+    "name": "🔅金鹰资源网ᴴ",
+    "baseUrl": "https://jyzyapi.com/provide/vodsea",
+    "group": "normal",
+    "enabled": true,
+    "priority": 24
+  },
+  {
+    "id": "api",
+    "name": "🔅无尽CCᴴ",
+    "baseUrl": "https://api.wujinapi.cc/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 25
+  },
+  {
+    "id": "jszyapi",
+    "name": "🔅极速资源网ᴴ",
+    "baseUrl": "https://jszyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 26
+  },
+  {
+    "id": "caiji",
+    "name": "🔅魔都动漫ᴴ",
+    "baseUrl": "https://caiji.moduapi.cc/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 27
+  },
+  {
+    "id": "kkzy",
+    "name": "🔅KK资源ᴴ",
+    "baseUrl": "https://kkzy.me/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 28
+  },
+  {
+    "id": "api",
+    "name": "🔅旺旺APIᴴ",
+    "baseUrl": "https://api.wwzy.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 29
+  },
+  {
+    "id": "hongniuzy3",
+    "name": "🔅红牛资源网ᴴ",
+    "baseUrl": "https://www.hongniuzy3.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 30
+  },
+  {
+    "id": "api",
+    "name": "🔅无尽资源ᴴ",
+    "baseUrl": "https://api.wujinapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 31
+  },
+  {
+    "id": "feifei67",
+    "name": "🔅CK资源ᴴ",
+    "baseUrl": "http://www.feifei67.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 32
+  },
+  {
+    "id": "api",
+    "name": "🔅新浪资源网ᴴ",
+    "baseUrl": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 33
+  },
+  {
+    "id": "huyaapi",
+    "name": "🔅虎牙资源网ᴴ",
+    "baseUrl": "https://www.huyaapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 34
+  },
+  {
+    "id": "zuidazy",
+    "name": "🔅最大点播ᴴ",
+    "baseUrl": "http://zuidazy.me/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 35
+  },
+  {
+    "id": "yhzy",
+    "name": "🔅樱花资源ᴴ",
+    "baseUrl": "https://yhzy.cc/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 36
+  },
+  {
+    "id": "cj",
+    "name": "🔅如意资源ᴴ",
+    "baseUrl": "https://cj.rycjapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 37
+  },
+  {
+    "id": "mdzyapi",
+    "name": "🔅魔都资源ᴴ",
+    "baseUrl": "https://www.mdzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 38
+  },
+  {
+    "id": "api",
+    "name": "🔅步步高资源ᴴ",
+    "baseUrl": "https://api.yparse.com/api/json",
+    "group": "normal",
+    "enabled": true,
+    "priority": 39
+  },
+  {
+    "id": "api",
+    "name": "🔅牛牛资源ᴴ",
+    "baseUrl": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8",
+    "group": "normal",
+    "enabled": true,
+    "priority": 40
+  },
+  {
+    "id": "hongniuzy2",
+    "name": "🔅红牛ᴴ",
+    "baseUrl": "https://hongniuzy2.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 41
+  },
+  {
+    "id": "api",
+    "name": "🔅无尽NETᴴ",
+    "baseUrl": "https://api.wujinapi.net/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 42
+  },
+  {
+    "id": "suoniapi",
+    "name": "🔅索尼资源网ᴴ",
+    "baseUrl": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
+    "group": "normal",
+    "enabled": true,
+    "priority": 43
+  },
+  {
+    "id": "api",
+    "name": "🔅U酷资源网ᴴ",
+    "baseUrl": "https://api.ukuapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 44
+  },
+  {
+    "id": "cj",
+    "name": "🔅量子资源网ᴴ",
+    "baseUrl": "https://cj.lziapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 45
+  },
+  {
+    "id": "api",
+    "name": "🔞辣椒ᝰ",
+    "baseUrl": "http://api.11bat.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 46
+  },
+  {
+    "id": "fhapi9",
+    "name": "🔞番号ᝰ",
+    "baseUrl": "http://fhapi9.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 47
+  },
+  {
+    "id": "xrbsp",
+    "name": "🔞鲜肉包ᝰ",
+    "baseUrl": "https://www.xrbsp.com/api/xml.php",
+    "group": "premium",
+    "enabled": true,
+    "priority": 48
+  },
+  {
+    "id": "lbapi9",
+    "name": "🔞78乐播ᝰ",
+    "baseUrl": "https://lbapi9.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 49
+  },
+  {
+    "id": "gdlsp",
+    "name": "🔞香奶儿ᝰ",
+    "baseUrl": "https://www.gdlsp.com/api/xml.php",
+    "group": "premium",
+    "enabled": true,
+    "priority": 50
+  },
+  {
+    "id": "kxgav",
+    "name": "🔞开心果ᝰ",
+    "baseUrl": "https://www.kxgav.com/api/xml.php",
+    "group": "premium",
+    "enabled": true,
+    "priority": 51
+  },
+  {
+    "id": "155api",
+    "name": "🔞155资源ᴾ",
+    "baseUrl": "https://155api.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 52
+  },
+  {
+    "id": "msnii",
+    "name": "🔞美少女ᝰ",
+    "baseUrl": "https://www.msnii.com/api/xml.php",
+    "group": "premium",
+    "enabled": true,
+    "priority": 53
+  },
+  {
+    "id": "f2dcj6",
+    "name": "🔞富二代ᝰ",
+    "baseUrl": "http://f2dcj6.com/sapi?ac=list",
+    "group": "premium",
+    "enabled": true,
+    "priority": 54
+  },
+  {
+    "id": "pgxdy",
+    "name": "🔞苹果香ᝰ",
+    "baseUrl": "https://www.pgxdy.com/api/xml.php",
+    "group": "premium",
+    "enabled": true,
+    "priority": 55
+  },
+  {
+    "id": "dadiapi",
+    "name": "🔞大地ᝰ",
+    "baseUrl": "https://dadiapi.com/api.php",
+    "group": "premium",
+    "enabled": true,
+    "priority": 56
+  },
+  {
+    "id": "lbapiby",
+    "name": "🔞樂播ᝰ",
+    "baseUrl": "http://lbapiby.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 57
+  }
+]
