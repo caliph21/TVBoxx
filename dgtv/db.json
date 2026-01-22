@@ -1,15 +1,9 @@
 {
   "sites": [
     {
-      "key": "ffzy5_tv",
-      "name": "🔅非凡影视ᴴ",
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "cj_rycjapi_com",
-      "name": "🔅如意资源ᴴ",
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "key": "www_inmi_app",
+      "name": "🔅映迷ᴴ",
+      "api": "https://www.inmi.app/api.php/provide/vod",
       "active": true
     },
     {
@@ -19,69 +13,9 @@
       "active": true
     },
     {
-      "key": "www_inmi_app",
-      "name": "🔅映迷ᴴ",
-      "api": "https://www.inmi.app/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "www_tvkuys_xyz",
-      "name": "🔅TV酷影视ᴴ",
-      "api": "https://www.tvkuys.xyz/api.php/app",
-      "active": true
-    },
-    {
-      "key": "42_la",
-      "name": "🔅四二ᴴ",
-      "api": "https://42.la/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "p2100_net",
-      "name": "🔅飘零影院ᴴ",
-      "api": "https://p2100.net/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "hhzyapi_com",
-      "name": "🔅豪华资源网ᴴ",
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "caiji_kczyapi_com",
-      "name": "🔅快车资源网ᴴ",
-      "api": "https://caiji.kczyapi.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "www_aiduanju_cc",
-      "name": "🔅爱短剧.ccᴴ",
-      "api": "https://www.aiduanju.cc",
-      "active": true
-    },
-    {
-      "key": "www_77hanju_com",
-      "name": "🔅77韩剧ᴴ",
-      "api": "https://www.77hanju.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "www_huyaapi_com",
-      "name": "🔅虎牙资源网ᴴ",
-      "api": "https://www.huyaapi.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "api_zuidapi_com",
-      "name": "🔅最大资源网ᴴ",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "360zy_com",
-      "name": "🔅360资源网ᴴ",
-      "api": "https://360zy.com/api.php/provide/vod",
+      "key": "caiji_dyttzyapi_com",
+      "name": "🔅电影天堂资源ᴴ",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -91,9 +25,63 @@
       "active": true
     },
     {
-      "key": "m3u8_apiyhzy_com",
-      "name": "🔅云解资源网ᴴ",
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "key": "kkzy_me",
+      "name": "🔅KK资源ᴴ",
+      "api": "https://kkzy.me/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "guangsu",
+      "name": "🔅光速资源ᴴ",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "www_huyaapi_com",
+      "name": "🔅虎牙资源网ᴴ",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "tianya",
+      "name": "🔅天涯资源ᴴ",
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "www_aiduanju_cc",
+      "name": "🔅爱短剧.ccᴴ",
+      "api": "https://www.aiduanju.cc",
+      "active": true
+    },
+    {
+      "key": "jszyapi_com",
+      "name": "🔅极速资源网ᴴ",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "api_zuidapi_com",
+      "name": "🔅最大资源网ᴴ",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "api_okzy_org",
+      "name": "🔅ok资源ᴴ",
+      "api": "https://api.okzy.org/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wolong2",
+      "name": "🔅卧龙资源2ᴴ",
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "cj_lziapi_com",
+      "name": "🔅量子资源网ᴴ",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -103,21 +91,33 @@
       "active": true
     },
     {
-      "key": "yhzy_cc",
-      "name": "🔅樱花资源ᴴ",
-      "api": "https://yhzy.cc/api.php/provide/vod",
+      "key": "api_wujinapi_net",
+      "name": "🔅无尽ᴴ",
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
       "active": true
     },
     {
-      "key": "cj_lziapi_com",
-      "name": "🔅量子资源网ᴴ",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "key": "www_tvkuys_xyz",
+      "name": "🔅TV酷影视ᴴ",
+      "api": "https://www.tvkuys.xyz/api.php/app",
       "active": true
     },
     {
-      "key": "api_xinlangapi_com",
-      "name": "🔅新浪资源网ᴴ",
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "key": "shandian",
+      "name": "🔅閃電资源ᴴ",
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "p2100_net",
+      "name": "🔅飘零影院ᴴ",
+      "api": "https://p2100.net/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "api_ukuapi88_com",
+      "name": "🔅U酷资源88ᴴ",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -127,16 +127,34 @@
       "active": true
     },
     {
+      "key": "api_wwzy_tv",
+      "name": "🔅旺旺资源ᴴ",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "ckzy",
+      "name": "🔅CK资源ᴴ",
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "active": false
+    },
+    {
       "key": "www_hongniuzy2_com",
       "name": "🔅红牛资源2ᴴ",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "active": true
     },
     {
-      "key": "caiji_dyttzyapi_com",
-      "name": "🔅电影天堂资源ᴴ",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "key": "wwzy_tv",
+      "name": "🔅汪汪短剧ᴴ",
+      "api": "https://wwzy.tv/api.php/provide/vod",
       "active": true
+    },
+    {
+      "key": "wolong",
+      "name": "🔅卧龙资源ᴴ",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "active": false
     },
     {
       "key": "api_wujinapi_cc",
@@ -151,9 +169,135 @@
       "active": true
     },
     {
-      "key": "api_wujinapi_net",
-      "name": "🔅无尽ᴴ",
-      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "key": "42_la",
+      "name": "🔅四二ᴴ",
+      "api": "https://42.la/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "cj_rycjapi_com",
+      "name": "🔅如意资源ᴴ",
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "360zy_com",
+      "name": "🔅360资源网ᴴ",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "suoniapi_com",
+      "name": "🔅索尼资源网ᴴ",
+      "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
+      "active": true
+    },
+    {
+      "key": "caiji_maotaizy_cc",
+      "name": "🔅茅台资源ᴴ",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "dbzy_tv",
+      "name": "🔅豆瓣资源ᴴ",
+      "api": "https://dbzy.tv/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "jinyingzy_com",
+      "name": "🔅金鹰点播ᴴ",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "subocaiji_com",
+      "name": "🔅速播资源网ᴴ",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "www_hongniuzy3_com",
+      "name": "🔅红牛资源网ᴴ",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "ffzy5_tv",
+      "name": "🔅非凡影视ᴴ",
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "caiji_moduapi_cc",
+      "name": "🔅魔都动漫ᴴ",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "baofeng",
+      "name": "🔅暴风资源ᴴ",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "caiji_kczyapi_com",
+      "name": "🔅快车资源网ᴴ",
+      "api": "https://caiji.kczyapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "m3u8_apiyhzy_com",
+      "name": "🔅云解资源网ᴴ",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "api_xinlangapi_com",
+      "name": "🔅新浪资源网ᴴ",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "yayazy_duck2",
+      "name": "🔅丫丫点播ᴴ",
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "baiduyun",
+      "name": "🔅百度云资源ᴴ",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "active": false
+    },
+    {
+      "key": "jyzyapi_com",
+      "name": "🔅金鹰资源网ᴴ",
+      "api": "https://jyzyapi.com/provide/vod/at/xmlsea",
+      "active": true
+    },
+    {
+      "key": "api_yparse_com",
+      "name": "🔅步步高ᴴ",
+      "api": "https://api.yparse.com/api/json",
+      "active": true
+    },
+    {
+      "key": "hhzyapi_com",
+      "name": "🔅豪华资源网ᴴ",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "yhzy_cc",
+      "name": "🔅樱花资源ᴴ",
+      "api": "https://yhzy.cc/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "www_mdzyapi_com",
+      "name": "🔅魔都资源ᴴ",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -169,99 +313,15 @@
       "active": true
     },
     {
-      "key": "dbzy_tv",
-      "name": "🔅豆瓣资源ᴴ",
-      "api": "https://dbzy.tv/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "www_hongniuzy3_com",
-      "name": "🔅红牛资源网ᴴ",
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "active": true
+      "key": "kuaiche",
+      "name": "🔅快车资源ᴴ",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "active": false
     },
     {
       "key": "hongniuzy2_com",
       "name": "🔅红牛ᴴ",
       "api": "https://hongniuzy2.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "jyzyapi_com",
-      "name": "🔅金鹰资源网ᴴ",
-      "api": "https://jyzyapi.com/provide/vod/at/xmlsea",
-      "active": true
-    },
-    {
-      "key": "kkzy_me",
-      "name": "🔅KK资源ᴴ",
-      "api": "https://kkzy.me/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "api_wwzy_tv",
-      "name": "🔅旺旺资源ᴴ",
-      "api": "https://api.wwzy.tv/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "api_yparse_com",
-      "name": "🔅步步高ᴴ",
-      "api": "https://api.yparse.com/api/json",
-      "active": true
-    },
-    {
-      "key": "jinyingzy_com",
-      "name": "🔅金鹰点播ᴴ",
-      "api": "https://jinyingzy.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "suoniapi_com",
-      "name": "🔅索尼资源网ᴴ",
-      "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
-      "active": true
-    },
-    {
-      "key": "caiji_moduapi_cc",
-      "name": "🔅魔都动漫ᴴ",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "www_mdzyapi_com",
-      "name": "🔅魔都资源ᴴ",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "jszyapi_com",
-      "name": "🔅极速资源网ᴴ",
-      "api": "https://jszyapi.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "api_ukuapi88_com",
-      "name": "🔅U酷资源88ᴴ",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "caiji_maotaizy_cc",
-      "name": "🔅茅台资源ᴴ",
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "subocaiji_com",
-      "name": "🔅速播资源网ᴴ",
-      "api": "https://subocaiji.com/api.php/provide/vod",
-      "active": true
-    },
-    {
-      "key": "api_okzy_org",
-      "name": "🔅ok资源ᴴ",
-      "api": "https://api.okzy.org/api.php/provide/vod",
       "active": true
     },
     {
@@ -289,69 +349,9 @@
       "active": false
     },
     {
-      "key": "guangsu",
-      "name": "🔅光速资源ᴴ",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "shandian",
-      "name": "🔅閃電资源ᴴ",
-      "api": "https://sdzyapi.com/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "ckzy",
-      "name": "🔅CK资源ᴴ",
-      "api": "https://ckzy.me/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "yayazy_duck2",
-      "name": "🔅丫丫点播ᴴ",
-      "api": "https://cj.yayazy.net/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "baiduyun",
-      "name": "🔅百度云资源ᴴ",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "kuaiche",
-      "name": "🔅快车资源ᴴ",
-      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "tianya",
-      "name": "🔅天涯资源ᴴ",
-      "api": "https://tyyszy.com/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "wwzy_tv",
-      "name": "🔅汪汪短剧ᴴ",
-      "api": "https://wwzy.tv/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "wolong2",
-      "name": "🔅卧龙资源2ᴴ",
-      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "baofeng",
-      "name": "🔅暴风资源ᴴ",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "active": false
-    },
-    {
-      "key": "wolong",
-      "name": "🔅卧龙资源ᴴ",
-      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "key": "www_77hanju_com",
+      "name": "🔅77韩剧ᴴ",
+      "api": "https://www.77hanju.com/api.php/provide/vod",
       "active": false
     }
   ]

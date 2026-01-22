@@ -1,13 +1,13 @@
 {
   "sites": [
     {
-      "id": "1f3da363-6535-4b6a-a53c-cd21c88a88c7",
-      "key": "ffzy5_tv",
-      "name": "🔅非凡影视ᴴ",
-      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "id": "37675373-2cfa-4440-9a82-afb5d3da9ffb",
+      "key": "cj_rycjapi_com",
+      "name": "🔅如意资源ᴴ",
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.474+08:00",
+      "time": "2026-01-04T19:00:31.991+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -18,13 +18,13 @@
       "customProxy": ""
     },
     {
-      "id": "37675373-2cfa-4440-9a82-afb5d3da9ffb",
-      "key": "cj_rycjapi_com",
-      "name": "🔅如意资源ᴴ",
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "id": "1f3da363-6535-4b6a-a53c-cd21c88a88c7",
+      "key": "ffzy5_tv",
+      "name": "🔅非凡影视ᴴ",
+      "api": "http://ffzy5.tv/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.481+08:00",
+      "time": "2026-01-04T19:00:31.991+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -41,7 +41,7 @@
       "api": "https://api.okzy.org/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.482+08:00",
+      "time": "2026-01-04T19:00:31.995+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -58,75 +58,7 @@
       "api": "http://fszy1.com/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.472+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "e253e125-d6f2-4835-9605-c9c65f7e307a",
-      "key": "www_tvkuys_xyz",
-      "name": "🔅TV酷影视ᴴ",
-      "api": "https://www.tvkuys.xyz/api.php/app",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.476+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "2c782873-2cdf-4f99-853c-8779d2cc7d49",
-      "key": "42_la",
-      "name": "🔅四二ᴴ",
-      "api": "https://42.la/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.478+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "0635f008-b8fd-4183-ac9d-f1fd50e14342",
-      "key": "jszyapi_com",
-      "name": "🔅极速资源网ᴴ",
-      "api": "https://jszyapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.483+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "9d21e82d-d528-48bc-ad3e-aafb9f0170a0",
-      "key": "api_zuidapi_com",
-      "name": "🔅最大资源网ᴴ",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.468+08:00",
+      "time": "2026-01-04T19:00:31.992+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -143,7 +75,7 @@
       "api": "https://www.inmi.app/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.483+08:00",
+      "time": "2026-01-04T19:00:31.990+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -154,13 +86,13 @@
       "customProxy": ""
     },
     {
-      "id": "5828ea99-d56f-4a43-8659-5a490b02f40c",
-      "key": "caiji_dyttzyapi_com",
-      "name": "🔅电影天堂资源ᴴ",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "id": "2c782873-2cdf-4f99-853c-8779d2cc7d49",
+      "key": "42_la",
+      "name": "🔅四二ᴴ",
+      "api": "https://42.la/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.471+08:00",
+      "time": "2026-01-04T19:00:31.989+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -171,13 +103,13 @@
       "customProxy": ""
     },
     {
-      "id": "5d54479e-3c67-4aad-abf2-5ba08ccd562e",
-      "key": "360zy_com",
-      "name": "🔅360资源网ᴴ",
-      "api": "https://360zy.com/api.php/provide/vod",
+      "id": "e253e125-d6f2-4835-9605-c9c65f7e307a",
+      "key": "www_tvkuys_xyz",
+      "name": "🔅TV酷影视ᴴ",
+      "api": "https://www.tvkuys.xyz/api.php/app",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.480+08:00",
+      "time": "2026-01-04T19:00:31.988+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -188,13 +120,13 @@
       "customProxy": ""
     },
     {
-      "id": "45075994-2f0b-466c-9c3b-547ed5beca94",
-      "key": "suoniapi_com",
-      "name": "🔅索尼资源网ᴴ",
-      "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
+      "id": "0635f008-b8fd-4183-ac9d-f1fd50e14342",
+      "key": "jszyapi_com",
+      "name": "🔅极速资源网ᴴ",
+      "api": "https://jszyapi.com/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.482+08:00",
+      "time": "2026-01-04T19:00:31.990+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -205,13 +137,13 @@
       "customProxy": ""
     },
     {
-      "id": "458c5b06-25e7-44ae-8602-90b9f3b0289e",
-      "key": "kkzy_me",
-      "name": "🔅KK资源ᴴ",
-      "api": "https://kkzy.me/api.php/provide/vod",
+      "id": "9e98d01b-35f9-4b8c-9b84-4c6c6ce5e141",
+      "key": "api_yzzy_api_com",
+      "name": "🔅优质资源库1080ᴴ",
+      "api": "https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.471+08:00",
+      "time": "2026-01-04T19:00:31.994+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -222,353 +154,13 @@
       "customProxy": ""
     },
     {
-      "id": "941795e1-d955-4585-b4b2-c96792084db0",
-      "key": "api_ddapi_cc",
-      "name": "🔅滴滴资源ᴴ",
-      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "id": "9d21e82d-d528-48bc-ad3e-aafb9f0170a0",
+      "key": "api_zuidapi_com",
+      "name": "🔅最大资源网ᴴ",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.485+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "ac0dde68-4f39-44bc-9fe4-17180774a7c9",
-      "key": "api_niuniuzy_me",
-      "name": "🔅牛牛资源ᴴ",
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.475+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "f6582572-119f-483b-a828-f4df8a6b03f0",
-      "key": "zuidazy_me",
-      "name": "🔅最大ᴴ",
-      "api": "https://zuidazy.me/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.477+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "197af932-519b-4300-b2e8-d8498df23b81",
-      "key": "dbzy_tv",
-      "name": "🔅豆瓣资源ᴴ",
-      "api": "https://dbzy.tv/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.474+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "4d9e9982-265f-4b01-af8f-b763c55d0e32",
-      "key": "caiji_maotaizy_cc",
-      "name": "🔅茅台资源ᴴ",
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.476+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "aa45b2f3-a33d-4aeb-9b45-044072def5d8",
-      "key": "subocaiji_com",
-      "name": "🔅速播资源网ᴴ",
-      "api": "https://subocaiji.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.482+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "45856eed-49e4-4c7c-984d-3b5a195d3f39",
-      "key": "m3u8_apiyhzy_com",
-      "name": "🔅云解资源网ᴴ",
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.475+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "b939825c-6d2d-4839-81b5-c20dc528ee4e",
-      "key": "www_huyaapi_com",
-      "name": "🔅虎牙资源网ᴴ",
-      "api": "https://www.huyaapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.484+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "4cf8b012-9beb-4a06-a17b-615b81ae1621",
-      "key": "hhzyapi_com",
-      "name": "🔅豪华资源网ᴴ",
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.478+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "4f2207cb-5c58-4d4b-8dbe-3f25c471debe",
-      "key": "www_mdzyapi_com",
-      "name": "🔅魔都资源ᴴ",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.486+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "f98cd525-b047-4845-9ae3-8f3870ab5f35",
-      "key": "jyzyapi_com",
-      "name": "🔅金鹰资源网ᴴ",
-      "api": "https://jyzyapi.com/provide/vod/at/xmlsea",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.484+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "d6da852a-16f5-4435-9b98-28cc6f56b9f5",
-      "key": "www_77hanju_com",
-      "name": "🔅77韩剧ᴴ",
-      "api": "https://www.77hanju.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.485+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "f74012ff-5781-4bed-9a02-2eff7a9acf25",
-      "key": "api_wujinapi_me",
-      "name": "🔅无尽资源网ᴴ",
-      "api": "https://api.wujinapi.me/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.481+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "07f7243b-61fd-4914-a97f-392e821c315f",
-      "key": "caiji_moduapi_cc",
-      "name": "🔅魔都动漫ᴴ",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.471+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "4b870226-ce5d-445b-9c09-7c7305e2a2d5",
-      "key": "www_hongniuzy3_com",
-      "name": "🔅红牛资源网ᴴ",
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.486+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "090d87da-2357-4342-b988-998f968b7b6d",
-      "key": "yhzy_cc",
-      "name": "🔅樱花资源ᴴ",
-      "api": "https://yhzy.cc/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.479+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "2afde46d-0c24-4195-94ac-9287aa4e98eb",
-      "key": "api_wujinapi_com",
-      "name": "🔅无尽资源ᴴ",
-      "api": "https://api.wujinapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.480+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "6a6af8e2-39b8-42b3-9c23-e47a4b8e1776",
-      "key": "hongniuzy2_com",
-      "name": "🔅红牛ᴴ",
-      "api": "https://hongniuzy2.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.470+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "9c3bab8d-99c1-4c72-8771-cef896b3c56a",
-      "key": "红牛资源",
-      "name": "🔅红牛资源ᴴ",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.473+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "8174c050-7d2e-413b-892b-e991defcc5fd",
-      "key": "api_xinlangapi_com",
-      "name": "🔅新浪资源网ᴴ",
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.467+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "47ef69e2-deb4-4e39-8e9d-f01e71e9560d",
-      "key": "cj_lziapi_com",
-      "name": "🔅量子资源网ᴴ",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 1,
-      "time": "2026-01-04T18:47:58.480+08:00",
+      "time": "2026-01-04T19:00:31.994+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -585,7 +177,7 @@
       "api": "https://p2100.net/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.484+08:00",
+      "time": "2026-01-04T19:00:31.988+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -596,13 +188,183 @@
       "customProxy": ""
     },
     {
-      "id": "7bfd0c42-745e-41dc-b8e1-6bbdcc83229d",
-      "key": "api_yparse_com",
-      "name": "🔅步步高ᴴ",
-      "api": "https://api.yparse.com/api/json",
+      "id": "38efe196-391d-4383-84db-801140264ca9",
+      "key": "www_aiduanju_cc",
+      "name": "🔅爱短剧.ccᴴ",
+      "api": "https://www.aiduanju.cc",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.485+08:00",
+      "time": "2026-01-04T19:00:31.993+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "ac03f7a7-9986-4fa3-ade8-17e1b2d3b3d2",
+      "key": "api_wujinapi_cc",
+      "name": "🔅无尽ᴴ",
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.988+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "5828ea99-d56f-4a43-8659-5a490b02f40c",
+      "key": "caiji_dyttzyapi_com",
+      "name": "🔅电影天堂资源ᴴ",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.989+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "5d54479e-3c67-4aad-abf2-5ba08ccd562e",
+      "key": "360zy_com",
+      "name": "🔅360资源网ᴴ",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.994+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "b939825c-6d2d-4839-81b5-c20dc528ee4e",
+      "key": "www_huyaapi_com",
+      "name": "🔅虎牙资源网ᴴ",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.993+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "d6da852a-16f5-4435-9b98-28cc6f56b9f5",
+      "key": "www_77hanju_com",
+      "name": "🔅77韩剧ᴴ",
+      "api": "https://www.77hanju.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.994+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "45856eed-49e4-4c7c-984d-3b5a195d3f39",
+      "key": "m3u8_apiyhzy_com",
+      "name": "🔅云解资源网ᴴ",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.993+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "2afde46d-0c24-4195-94ac-9287aa4e98eb",
+      "key": "api_wujinapi_com",
+      "name": "🔅无尽资源ᴴ",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.989+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "541e2e51-af59-470e-8d41-50c216e68059",
+      "key": "caiji_kczyapi_com",
+      "name": "🔅快车资源网ᴴ",
+      "api": "https://caiji.kczyapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.988+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "9c3bab8d-99c1-4c72-8771-cef896b3c56a",
+      "key": "www_hongniuzy2_com",
+      "name": "🔅红牛资源2ᴴ",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.991+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "45075994-2f0b-466c-9c3b-547ed5beca94",
+      "key": "suoniapi_com",
+      "name": "🔅索尼资源网ᴴ",
+      "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.992+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -619,7 +381,7 @@
       "api": "https://api.wujinapi.net/api.php/provide/vod",
       "type": 2,
       "isActive": 1,
-      "time": "2026-01-04T18:47:58.472+08:00",
+      "time": "2026-01-04T19:00:31.988+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -630,13 +392,370 @@
       "customProxy": ""
     },
     {
-      "id": "514ed846-0f3c-4a8f-b5ce-34f52efc28f3",
-      "key": "iKun资源",
-      "name": "🔅iKun资源ᴴ",
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "id": "197af932-519b-4300-b2e8-d8498df23b81",
+      "key": "dbzy_tv",
+      "name": "🔅豆瓣资源ᴴ",
+      "api": "https://dbzy.tv/api.php/provide/vod",
       "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.469+08:00",
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.990+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "6870d008-4498-43b4-9512-66ef23cf67e2",
+      "key": "api_ukuapi88_com",
+      "name": "🔅U酷资源88ᴴ",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.991+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "393ddaca-0e2c-4f3a-a9f4-3b3eb8b85c80",
+      "key": "wwzy_tv",
+      "name": "🔅汪汪短剧ᴴ",
+      "api": "https://wwzy.tv/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.988+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "941795e1-d955-4585-b4b2-c96792084db0",
+      "key": "api_ddapi_cc",
+      "name": "🔅滴滴资源ᴴ",
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.988+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "bc61df0e-8c7d-4d4e-a4ee-eae105d1b3cb",
+      "key": "jinyingzy_com",
+      "name": "🔅金鹰点播ᴴ",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.990+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "f74012ff-5781-4bed-9a02-2eff7a9acf25",
+      "key": "api_wujinapi_me",
+      "name": "🔅无尽资源网ᴴ",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.993+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "4b870226-ce5d-445b-9c09-7c7305e2a2d5",
+      "key": "www_hongniuzy3_com",
+      "name": "🔅红牛资源网ᴴ",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.991+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "090d87da-2357-4342-b988-998f968b7b6d",
+      "key": "yhzy_cc",
+      "name": "🔅樱花资源ᴴ",
+      "api": "https://yhzy.cc/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.994+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "4d9e9982-265f-4b01-af8f-b763c55d0e32",
+      "key": "caiji_maotaizy_cc",
+      "name": "🔅茅台资源ᴴ",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.991+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "ac0dde68-4f39-44bc-9fe4-17180774a7c9",
+      "key": "api_niuniuzy_me",
+      "name": "🔅牛牛资源ᴴ",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.990+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "f98cd525-b047-4845-9ae3-8f3870ab5f35",
+      "key": "jyzyapi_com",
+      "name": "🔅金鹰资源网ᴴ",
+      "api": "https://jyzyapi.com/provide/vod/at/xmlsea",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.990+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "47ef69e2-deb4-4e39-8e9d-f01e71e9560d",
+      "key": "cj_lziapi_com",
+      "name": "🔅量子资源网ᴴ",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.988+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "7bfd0c42-745e-41dc-b8e1-6bbdcc83229d",
+      "key": "api_yparse_com",
+      "name": "🔅步步高ᴴ",
+      "api": "https://api.yparse.com/api/json",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.989+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "4cf8b012-9beb-4a06-a17b-615b81ae1621",
+      "key": "hhzyapi_com",
+      "name": "🔅豪华资源网ᴴ",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.989+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "9afcfcb5-39a0-4b1a-9108-4b83f18d3f8a",
+      "key": "api_wwzy_tv",
+      "name": "🔅旺旺资源ᴴ",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.992+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "8174c050-7d2e-413b-892b-e991defcc5fd",
+      "key": "api_xinlangapi_com",
+      "name": "🔅新浪资源网ᴴ",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.992+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "f6582572-119f-483b-a828-f4df8a6b03f0",
+      "key": "zuidazy_me",
+      "name": "🔅最大ᴴ",
+      "api": "https://zuidazy.me/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.990+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "aa45b2f3-a33d-4aeb-9b45-044072def5d8",
+      "key": "subocaiji_com",
+      "name": "🔅速播资源网ᴴ",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.992+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "6a6af8e2-39b8-42b3-9c23-e47a4b8e1776",
+      "key": "hongniuzy2_com",
+      "name": "🔅红牛ᴴ",
+      "api": "https://hongniuzy2.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.987+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "07f7243b-61fd-4914-a97f-392e821c315f",
+      "key": "caiji_moduapi_cc",
+      "name": "🔅魔都动漫ᴴ",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.992+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "458c5b06-25e7-44ae-8602-90b9f3b0289e",
+      "key": "kkzy_me",
+      "name": "🔅KK资源ᴴ",
+      "api": "https://kkzy.me/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.990+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "4f2207cb-5c58-4d4b-8dbe-3f25c471debe",
+      "key": "www_mdzyapi_com",
+      "name": "🔅魔都资源ᴴ",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 1,
+      "time": "2026-01-04T19:00:31.993+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -653,24 +772,7 @@
       "api": "https://api.1080zyku.com/inc/api_mac10.php",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.474+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "903b1865-5746-44fa-b158-344fd7513d94",
-      "key": "U酷资源",
-      "name": "🔅U酷资源ᴴ",
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.478+08:00",
+      "time": "2026-01-04T19:00:31.989+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -687,7 +789,41 @@
       "api": "https://mozhuazy.com/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.469+08:00",
+      "time": "2026-01-04T19:00:31.987+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "514ed846-0f3c-4a8f-b5ce-34f52efc28f3",
+      "key": "ikunzyapi_com",
+      "name": "🔅iKun资源ᴴ",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 0,
+      "time": "2026-01-04T19:00:31.991+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "903b1865-5746-44fa-b158-344fd7513d94",
+      "key": "U酷资源",
+      "name": "🔅U酷资源ᴴ",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 0,
+      "time": "2026-01-04T19:00:31.994+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -704,7 +840,7 @@
       "api": "https://tyyszy.com/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.469+08:00",
+      "time": "2026-01-04T19:00:31.987+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -721,24 +857,7 @@
       "api": "https://collect.wolongzyw.com/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.469+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "42e8be33-8671-4a86-abfa-fbf32384d8a8",
-      "key": "快车资源",
-      "name": "🔅快车资源ᴴ",
-      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.470+08:00",
+      "time": "2026-01-04T19:00:31.989+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -755,92 +874,7 @@
       "api": "https://wolongzyw.com/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.470+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "4aa83ed0-bce5-4d86-ae48-3524bf7fc907",
-      "key": "暴风资源",
-      "name": "🔅暴风资源ᴴ",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.471+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "81dd8a62-8173-4adb-b148-5dba3d3eeb6c",
-      "key": "百度云资源",
-      "name": "🔅百度云资源ᴴ",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.472+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "6298b26c-085e-4bb5-9618-f8991c548b24",
-      "key": "光速资源",
-      "name": "🔅光速资源ᴴ",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.473+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "46b14b55-308c-4c91-aedc-1e018697b60c",
-      "key": "鸭鸭资源",
-      "name": "🔅鸭鸭资源ᴴ",
-      "api": "https://cj.yayazy.net/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.477+08:00",
-      "isDefault": 0,
-      "remark": "",
-      "tags": [
-        "优秀"
-      ],
-      "priority": 1,
-      "proxyMode": "none",
-      "customProxy": ""
-    },
-    {
-      "id": "78142530-573f-46d8-a805-7d84baa395c5",
-      "key": "CK资源",
-      "name": "🔅CK资源ᴴ",
-      "api": "https://ckzy.me/api.php/provide/vod",
-      "type": 2,
-      "isActive": 0,
-      "time": "2026-01-04T18:47:58.479+08:00",
+      "time": "2026-01-04T19:00:31.991+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -857,7 +891,7 @@
       "api": "https://sdzyapi.com/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.481+08:00",
+      "time": "2026-01-04T19:00:31.991+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -868,13 +902,13 @@
       "customProxy": ""
     },
     {
-      "id": "393ddaca-0e2c-4f3a-a9f4-3b3eb8b85c80",
-      "key": "wwzy_tv",
-      "name": "🔅汪汪短剧ᴴ",
-      "api": "https://wwzy.tv/api.php/provide/vod",
+      "id": "42e8be33-8671-4a86-abfa-fbf32384d8a8",
+      "key": "快车资源",
+      "name": "🔅快车资源ᴴ",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.486+08:00",
+      "time": "2026-01-04T19:00:31.992+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -885,13 +919,81 @@
       "customProxy": ""
     },
     {
-      "id": "541e2e51-af59-470e-8d41-50c216e68059",
-      "key": "caiji_kczyapi_com",
-      "name": "🔅快车资源网ᴴ",
-      "api": "https://caiji.kczyapi.com/api.php/provide/vod",
+      "id": "46b14b55-308c-4c91-aedc-1e018697b60c",
+      "key": "鸭鸭资源",
+      "name": "🔅鸭鸭资源ᴴ",
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
       "type": 2,
       "isActive": 0,
-      "time": "2026-01-04T18:47:58.483+08:00",
+      "time": "2026-01-04T19:00:31.993+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "78142530-573f-46d8-a805-7d84baa395c5",
+      "key": "CK资源",
+      "name": "🔅CK资源ᴴ",
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "type": 2,
+      "isActive": 0,
+      "time": "2026-01-04T19:00:31.992+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "4aa83ed0-bce5-4d86-ae48-3524bf7fc907",
+      "key": "暴风资源",
+      "name": "🔅暴风资源ᴴ",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 0,
+      "time": "2026-01-04T19:00:31.993+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "81dd8a62-8173-4adb-b148-5dba3d3eeb6c",
+      "key": "百度云资源",
+      "name": "🔅百度云资源ᴴ",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 0,
+      "time": "2026-01-04T19:00:31.994+08:00",
+      "isDefault": 0,
+      "remark": "",
+      "tags": [
+        "优秀"
+      ],
+      "priority": 1,
+      "proxyMode": "none",
+      "customProxy": ""
+    },
+    {
+      "id": "6298b26c-085e-4bb5-9618-f8991c548b24",
+      "key": "光速资源",
+      "name": "🔅光速资源ᴴ",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "type": 2,
+      "isActive": 0,
+      "time": "2026-01-04T19:00:31.994+08:00",
       "isDefault": 0,
       "remark": "",
       "tags": [
@@ -902,6 +1004,6 @@
       "customProxy": ""
     }
   ],
-  "exportTime": "2026-01-04T19:00:45.254+08:00",
-  "total": 53
+  "exportTime": "2026-01-22T17:00:08.129+08:00",
+  "total": 59
 }
