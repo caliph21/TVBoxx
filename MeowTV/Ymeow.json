@@ -22,40 +22,8 @@
             "searchable": 0,
             "jar": "./sites/肥/jar/spider.jar"
         },
-        {
-            "key": "Meow肥羊",
-            "name": "🐑肥羊",
-            "type": 3,
-            "api": "csp_Douban",
-            "searchable": 0,
-            "changeable": 1,
-            "indexs": 1,
-            "jar": "./sites/pg/pg.jar",
-            "ext": "./sites/pg/lib/tokenm.json$$$./sites/pg/lib/douban.json"
-        },
-        {
-            "key": "TGDouban",
-            "name": "TG豆瓣",
-            "type": 3,
-            "api": "csp_TGDouban",
-            "timeout": 120,
-            "jar": "./sites/pg/pg.jar",
-            "ext": {
-                "token": "./sites/pg/lib/tokenm.json",
-                "json": "./sites/pg/lib/tgsearch.json",
-                "keywords": "名称,片名,推荐",
-                "tgsearch_url": "http://127.0.0.1:10199",
-                "tgsearch_media_url": "http://127.0.0.1:10199",
-                "channellist": "leoziyuan,ucpanpan,ydypzyfx,clouddriveresources,NewQuark,New_Sharing,alypzyhzq|1000,Mbox115|1000,shares_115|1000,wanwansubchat|1000",
-                "proxy": "noproxy",
-                "douban": "./sites/pg/lib/douban.json",
-                "danmu": true
-            },
-            "style": {
-                "type": "rect",
-                "ratio": 0.7
-            }
-        },
+   
+   
         {
             "key": "直播转点播",
             "name": "🐼️┃电视┃直播",

@@ -1,0 +1,173 @@
+{
+  "id": "hongniuziyuanwang",
+  "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+  "name": "🔅红牛资源网ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔅红牛资源网ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "hnyun",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    },
+    {
+      "id": "hnm3u8",
+      "name": "线路2",
+      "weight": 1,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "12",
+      "title": "国产剧",
+      "weight": 1
+    },
+    {
+      "url": "3",
+      "title": "综艺",
+      "weight": 2
+    },
+    {
+      "url": "30",
+      "title": "短剧",
+      "weight": 3
+    },
+    {
+      "url": "18",
+      "title": "韩剧",
+      "weight": 4
+    },
+    {
+      "url": "1",
+      "title": "电影",
+      "weight": 5
+    },
+    {
+      "url": "2",
+      "title": "连续剧",
+      "weight": 6
+    },
+    {
+      "url": "4",
+      "title": "动漫",
+      "weight": 7
+    },
+    {
+      "url": "5",
+      "title": "动作片",
+      "weight": 8
+    },
+    {
+      "url": "6",
+      "title": "喜剧片",
+      "weight": 9
+    },
+    {
+      "url": "7",
+      "title": "爱情片",
+      "weight": 10
+    },
+    {
+      "url": "8",
+      "title": "科幻片",
+      "weight": 11
+    },
+    {
+      "url": "9",
+      "title": "恐怖片",
+      "weight": 12
+    },
+    {
+      "url": "10",
+      "title": "剧情片",
+      "weight": 13
+    },
+    {
+      "url": "11",
+      "title": "战争片",
+      "weight": 14
+    },
+    {
+      "url": "13",
+      "title": "港澳剧",
+      "weight": 15
+    },
+    {
+      "url": "14",
+      "title": "日剧",
+      "weight": 16
+    },
+    {
+      "url": "15",
+      "title": "欧美剧",
+      "weight": 17
+    },
+    {
+      "url": "16",
+      "title": "台湾剧",
+      "weight": 18
+    },
+    {
+      "url": "17",
+      "title": "泰剧",
+      "weight": 19
+    },
+    {
+      "url": "19",
+      "title": "纪录片",
+      "weight": 20
+    },
+    {
+      "url": "20",
+      "title": "动漫电影",
+      "weight": 21
+    },
+    {
+      "url": "21",
+      "title": "伦理片",
+      "weight": 22
+    },
+    {
+      "url": "29",
+      "title": "体育赛事",
+      "weight": 23
+    },
+    {
+      "url": "31",
+      "title": "预告片",
+      "weight": 24
+    },
+    {
+      "url": "32",
+      "title": "足球",
+      "weight": 25
+    },
+    {
+      "url": "33",
+      "title": "篮球",
+      "weight": 26
+    },
+    {
+      "url": "34",
+      "title": "台球",
+      "weight": 27
+    },
+    {
+      "url": "35",
+      "title": "其他赛事",
+      "weight": 28
+    }
+  ]
+}

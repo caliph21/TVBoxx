@@ -1,0 +1,166 @@
+{
+  "id": "didiziyuan",
+  "api": "https://api.ddapi.cc/api.php/provide/vod",
+  "name": "🔅滴滴资源ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔅滴滴资源ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "didi",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "20",
+      "title": "国产专区",
+      "weight": 1
+    },
+    {
+      "url": "21",
+      "title": "国产厂商",
+      "weight": 2
+    },
+    {
+      "url": "22",
+      "title": "主播视讯",
+      "weight": 3
+    },
+    {
+      "url": "23",
+      "title": "日本无码",
+      "weight": 4
+    },
+    {
+      "url": "24",
+      "title": "日本有码",
+      "weight": 5
+    },
+    {
+      "url": "25",
+      "title": "中文字幕",
+      "weight": 6
+    },
+    {
+      "url": "26",
+      "title": "中字无码",
+      "weight": 7
+    },
+    {
+      "url": "27",
+      "title": "中字有码",
+      "weight": 8
+    },
+    {
+      "url": "28",
+      "title": "水果派解说",
+      "weight": 9
+    },
+    {
+      "url": "29",
+      "title": "麻豆传媒",
+      "weight": 10
+    },
+    {
+      "url": "30",
+      "title": "91制片厂",
+      "weight": 11
+    },
+    {
+      "url": "31",
+      "title": "蜜桃影像传媒",
+      "weight": 12
+    },
+    {
+      "url": "32",
+      "title": "天美传媒",
+      "weight": 13
+    },
+    {
+      "url": "33",
+      "title": "精东影业",
+      "weight": 14
+    },
+    {
+      "url": "34",
+      "title": "星空无限传媒",
+      "weight": 15
+    },
+    {
+      "url": "35",
+      "title": "台湾swag",
+      "weight": 16
+    },
+    {
+      "url": "36",
+      "title": "其他传媒",
+      "weight": 17
+    },
+    {
+      "url": "37",
+      "title": "三级伦理",
+      "weight": 18
+    },
+    {
+      "url": "38",
+      "title": "美女写真",
+      "weight": 19
+    },
+    {
+      "url": "39",
+      "title": "卡通动漫",
+      "weight": 20
+    },
+    {
+      "url": "40",
+      "title": "采集教程",
+      "weight": 21
+    },
+    {
+      "url": "41",
+      "title": "葫芦影业",
+      "weight": 22
+    },
+    {
+      "url": "42",
+      "title": "糖心Vlog",
+      "weight": 23
+    },
+    {
+      "url": "43",
+      "title": "欧美性爱",
+      "weight": 24
+    },
+    {
+      "url": "44",
+      "title": "黑料事件",
+      "weight": 25
+    },
+    {
+      "url": "45",
+      "title": "SM调教",
+      "weight": 26
+    },
+    {
+      "url": "46",
+      "title": "女同系列",
+      "weight": 27
+    },
+    {
+      "url": "47",
+      "title": "男同系列",
+      "weight": 28
+    }
+  ]
+}

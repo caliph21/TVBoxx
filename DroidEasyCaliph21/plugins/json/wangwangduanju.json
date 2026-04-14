@@ -1,0 +1,46 @@
+{
+  "id": "wangwangduanju",
+  "api": "https://wwzy.tv/api.php/provide/vod",
+  "name": "🔅汪汪短剧ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔅汪汪短剧ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "wwm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "1",
+      "title": "短剧",
+      "weight": 1
+    },
+    {
+      "url": "5",
+      "title": "教程",
+      "weight": 2
+    },
+    {
+      "url": "17",
+      "title": "采集教程",
+      "weight": 3
+    },
+    {
+      "url": "18",
+      "title": "其他教程",
+      "weight": 4
+    }
+  ]
+}

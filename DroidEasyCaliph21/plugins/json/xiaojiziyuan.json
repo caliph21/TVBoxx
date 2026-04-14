@@ -1,0 +1,216 @@
+{
+  "id": "xiaojiziyuan",
+  "api": "https://api.xiaojizy.live/provide/vod",
+  "name": "🔞小鸡资源",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "https://api.xiaojizy.live/favicon.ico",
+  "description": "🔞小鸡资源",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "xjplayer",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "24",
+      "title": "性感网红",
+      "weight": 1
+    },
+    {
+      "url": "49",
+      "title": "国产精选",
+      "weight": 2
+    },
+    {
+      "url": "15",
+      "title": "主播网红",
+      "weight": 3
+    },
+    {
+      "url": "11",
+      "title": "国产厂牌",
+      "weight": 4
+    },
+    {
+      "url": "14",
+      "title": "网曝黑料",
+      "weight": 5
+    },
+    {
+      "url": "16",
+      "title": "自拍偷拍",
+      "weight": 6
+    },
+    {
+      "url": "20",
+      "title": "素人特摄",
+      "weight": 7
+    },
+    {
+      "url": "1",
+      "title": "国产自拍",
+      "weight": 8
+    },
+    {
+      "url": "2",
+      "title": "日韩AV",
+      "weight": 9
+    },
+    {
+      "url": "3",
+      "title": "欧美精品",
+      "weight": 10
+    },
+    {
+      "url": "4",
+      "title": "异族风情",
+      "weight": 11
+    },
+    {
+      "url": "5",
+      "title": "动漫专栏",
+      "weight": 12
+    },
+    {
+      "url": "9",
+      "title": "强奸迷奸",
+      "weight": 13
+    },
+    {
+      "url": "10",
+      "title": "丝袜制服",
+      "weight": 14
+    },
+    {
+      "url": "12",
+      "title": "SM调教",
+      "weight": 15
+    },
+    {
+      "url": "13",
+      "title": "乱伦",
+      "weight": 16
+    },
+    {
+      "url": "17",
+      "title": "口交自慰",
+      "weight": 17
+    },
+    {
+      "url": "18",
+      "title": "群交多P",
+      "weight": 18
+    },
+    {
+      "url": "19",
+      "title": "AI换脸",
+      "weight": 19
+    },
+    {
+      "url": "21",
+      "title": "无码高清",
+      "weight": 20
+    },
+    {
+      "url": "22",
+      "title": "经典有码",
+      "weight": 21
+    },
+    {
+      "url": "23",
+      "title": "中文字幕",
+      "weight": 22
+    },
+    {
+      "url": "25",
+      "title": "重口调教",
+      "weight": 23
+    },
+    {
+      "url": "26",
+      "title": "厂牌经典",
+      "weight": 24
+    },
+    {
+      "url": "27",
+      "title": "人兽",
+      "weight": 25
+    },
+    {
+      "url": "28",
+      "title": "其他",
+      "weight": 26
+    },
+    {
+      "url": "29",
+      "title": "东南亚",
+      "weight": 27
+    },
+    {
+      "url": "30",
+      "title": "阿拉伯",
+      "weight": 28
+    },
+    {
+      "url": "31",
+      "title": "印巴拉丁",
+      "weight": 29
+    },
+    {
+      "url": "32",
+      "title": "激情H漫",
+      "weight": 30
+    },
+    {
+      "url": "33",
+      "title": "3D",
+      "weight": 31
+    },
+    {
+      "url": "41",
+      "title": "国产三级",
+      "weight": 32
+    },
+    {
+      "url": "43",
+      "title": "学生萝莉",
+      "weight": 33
+    },
+    {
+      "url": "44",
+      "title": "日韩三级",
+      "weight": 34
+    },
+    {
+      "url": "45",
+      "title": "蓝光超清",
+      "weight": 35
+    },
+    {
+      "url": "48",
+      "title": "日韩精选",
+      "weight": 36
+    },
+    {
+      "url": "50",
+      "title": "欧美精选",
+      "weight": 37
+    },
+    {
+      "url": "52",
+      "title": "VR专区",
+      "weight": 38
+    }
+  ]
+}

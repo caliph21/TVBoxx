@@ -1,0 +1,228 @@
+{
+  "id": "youzhiziyuanwang",
+  "api": "https://api.yzzy-api.com/inc/api_mac10_all.php",
+  "name": "🔅优质资源网ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔅优质资源网ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "zykyun",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    },
+    {
+      "id": "1080zyk",
+      "name": "线路2",
+      "weight": 1,
+      "videoType": "Sniff",
+      "canDownload": false
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "18",
+      "title": "日本剧",
+      "weight": 1
+    },
+    {
+      "url": "66",
+      "title": "国产动漫",
+      "weight": 2
+    },
+    {
+      "url": "14",
+      "title": "韩国剧",
+      "weight": 3
+    },
+    {
+      "url": "15",
+      "title": "欧美剧",
+      "weight": 4
+    },
+    {
+      "url": "10",
+      "title": "剧情片",
+      "weight": 5
+    },
+    {
+      "url": "12",
+      "title": "国产剧",
+      "weight": 6
+    },
+    {
+      "url": "5",
+      "title": "动作片",
+      "weight": 7
+    },
+    {
+      "url": "1",
+      "title": "电影",
+      "weight": 8
+    },
+    {
+      "url": "2",
+      "title": "连续剧",
+      "weight": 9
+    },
+    {
+      "url": "3",
+      "title": "综艺",
+      "weight": 10
+    },
+    {
+      "url": "4",
+      "title": "动漫",
+      "weight": 11
+    },
+    {
+      "url": "6",
+      "title": "喜剧片",
+      "weight": 12
+    },
+    {
+      "url": "7",
+      "title": "爱情片",
+      "weight": 13
+    },
+    {
+      "url": "8",
+      "title": "科幻片",
+      "weight": 14
+    },
+    {
+      "url": "9",
+      "title": "恐怖片",
+      "weight": 15
+    },
+    {
+      "url": "11",
+      "title": "战争片",
+      "weight": 16
+    },
+    {
+      "url": "13",
+      "title": "台湾剧",
+      "weight": 17
+    },
+    {
+      "url": "16",
+      "title": "香港剧",
+      "weight": 18
+    },
+    {
+      "url": "17",
+      "title": "泰国剧",
+      "weight": 19
+    },
+    {
+      "url": "19",
+      "title": "福利",
+      "weight": 20
+    },
+    {
+      "url": "20",
+      "title": "记录片",
+      "weight": 21
+    },
+    {
+      "url": "41",
+      "title": "动画片",
+      "weight": 22
+    },
+    {
+      "url": "54",
+      "title": "海外剧",
+      "weight": 23
+    },
+    {
+      "url": "61",
+      "title": "倫理片",
+      "weight": 24
+    },
+    {
+      "url": "62",
+      "title": "大陆综艺",
+      "weight": 25
+    },
+    {
+      "url": "63",
+      "title": "港台综艺",
+      "weight": 26
+    },
+    {
+      "url": "64",
+      "title": "日韩综艺",
+      "weight": 27
+    },
+    {
+      "url": "65",
+      "title": "欧美综艺",
+      "weight": 28
+    },
+    {
+      "url": "67",
+      "title": "日韩动漫",
+      "weight": 29
+    },
+    {
+      "url": "68",
+      "title": "欧美动漫",
+      "weight": 30
+    },
+    {
+      "url": "69",
+      "title": "港台动漫",
+      "weight": 31
+    },
+    {
+      "url": "70",
+      "title": "海外动漫",
+      "weight": 32
+    },
+    {
+      "url": "78",
+      "title": "搞笑",
+      "weight": 33
+    },
+    {
+      "url": "79",
+      "title": "音乐",
+      "weight": 34
+    },
+    {
+      "url": "80",
+      "title": "影视",
+      "weight": 35
+    },
+    {
+      "url": "81",
+      "title": "汽车",
+      "weight": 36
+    },
+    {
+      "url": "83",
+      "title": "短剧大全",
+      "weight": 37
+    },
+    {
+      "url": "94",
+      "title": "体育",
+      "weight": 38
+    },
+    {
+      "url": "95",
+      "title": "漫剧",
+      "weight": 39
+    }
+  ]
+}

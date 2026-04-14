@@ -1,0 +1,171 @@
+{
+  "id": "dadi",
+  "api": "https://dadiapi.com/api.php",
+  "name": "🔞大地ᝰ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞大地ᝰ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "dadim3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "4",
+      "title": "国产精品",
+      "weight": 1
+    },
+    {
+      "url": "1",
+      "title": "日韩无码",
+      "weight": 2
+    },
+    {
+      "url": "28",
+      "title": "AV明星",
+      "weight": 3
+    },
+    {
+      "url": "22",
+      "title": "伦理影片",
+      "weight": 4
+    },
+    {
+      "url": "23",
+      "title": "日韩精品",
+      "weight": 5
+    },
+    {
+      "url": "2",
+      "title": "强奸乱伦",
+      "weight": 6
+    },
+    {
+      "url": "3",
+      "title": "欧美精品",
+      "weight": 7
+    },
+    {
+      "url": "16",
+      "title": "人妻系列",
+      "weight": 8
+    },
+    {
+      "url": "18",
+      "title": "中文字幕",
+      "weight": 9
+    },
+    {
+      "url": "20",
+      "title": "动漫精品",
+      "weight": 10
+    },
+    {
+      "url": "25",
+      "title": "制服诱惑",
+      "weight": 11
+    },
+    {
+      "url": "27",
+      "title": "自拍偷拍",
+      "weight": 12
+    },
+    {
+      "url": "32",
+      "title": "3P合辑",
+      "weight": 13
+    },
+    {
+      "url": "36",
+      "title": "巨乳系列",
+      "weight": 14
+    },
+    {
+      "url": "37",
+      "title": "颜射系列",
+      "weight": 15
+    },
+    {
+      "url": "38",
+      "title": "口交视频",
+      "weight": 16
+    },
+    {
+      "url": "39",
+      "title": "自慰系列",
+      "weight": 17
+    },
+    {
+      "url": "40",
+      "title": "SM重味",
+      "weight": 18
+    },
+    {
+      "url": "41",
+      "title": "教师学生",
+      "weight": 19
+    },
+    {
+      "url": "42",
+      "title": "大秀视频",
+      "weight": 20
+    },
+    {
+      "url": "50",
+      "title": "柚木TINA",
+      "weight": 21
+    },
+    {
+      "url": "51",
+      "title": "原纱央莉",
+      "weight": 22
+    },
+    {
+      "url": "52",
+      "title": "大桥未久",
+      "weight": 23
+    },
+    {
+      "url": "53",
+      "title": "AV明星1",
+      "weight": 24
+    },
+    {
+      "url": "54",
+      "title": "仁科百华",
+      "weight": 25
+    },
+    {
+      "url": "55",
+      "title": "天海翼",
+      "weight": 26
+    },
+    {
+      "url": "56",
+      "title": "小川阿佐美",
+      "weight": 27
+    },
+    {
+      "url": "57",
+      "title": "三上悠亚",
+      "weight": 28
+    },
+    {
+      "url": "58",
+      "title": "长泽梓",
+      "weight": 29
+    }
+  ]
+}

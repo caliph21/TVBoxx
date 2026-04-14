@@ -1,0 +1,233 @@
+{
+  "id": "huangsecangku",
+  "api": "https://hsckzy.vip/api.php/provide/vod",
+  "name": "🔞黄色仓库",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "https://hsckzy.vip/favicon.ico",
+  "description": "🔞黄色仓库",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "hsckyun",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    },
+    {
+      "id": "hsckm3u8",
+      "name": "线路2",
+      "weight": 1,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "37",
+      "title": "国产自拍",
+      "weight": 1
+    },
+    {
+      "url": "7",
+      "title": "国产传媒",
+      "weight": 2
+    },
+    {
+      "url": "29",
+      "title": "AI换脸",
+      "weight": 3
+    },
+    {
+      "url": "8",
+      "title": "探花系列",
+      "weight": 4
+    },
+    {
+      "url": "6",
+      "title": "网红主播",
+      "weight": 5
+    },
+    {
+      "url": "1",
+      "title": "国产区",
+      "weight": 6
+    },
+    {
+      "url": "2",
+      "title": "AV区",
+      "weight": 7
+    },
+    {
+      "url": "3",
+      "title": "欧美区",
+      "weight": 8
+    },
+    {
+      "url": "5",
+      "title": "动漫区",
+      "weight": 9
+    },
+    {
+      "url": "9",
+      "title": "人妻熟女",
+      "weight": 10
+    },
+    {
+      "url": "10",
+      "title": "日本无码",
+      "weight": 11
+    },
+    {
+      "url": "11",
+      "title": "美乳巨乳",
+      "weight": 12
+    },
+    {
+      "url": "12",
+      "title": "强制侵犯",
+      "weight": 13
+    },
+    {
+      "url": "13",
+      "title": "制服诱惑",
+      "weight": 14
+    },
+    {
+      "url": "14",
+      "title": "绝色佳人",
+      "weight": 15
+    },
+    {
+      "url": "15",
+      "title": "风俗泡泡浴",
+      "weight": 16
+    },
+    {
+      "url": "16",
+      "title": "家庭乱伦",
+      "weight": 17
+    },
+    {
+      "url": "17",
+      "title": "AV解说",
+      "weight": 18
+    },
+    {
+      "url": "18",
+      "title": "三级电影",
+      "weight": 19
+    },
+    {
+      "url": "20",
+      "title": "少女萝莉",
+      "weight": 20
+    },
+    {
+      "url": "21",
+      "title": "SM调教",
+      "weight": 21
+    },
+    {
+      "url": "22",
+      "title": "绝顶潮吹",
+      "weight": 22
+    },
+    {
+      "url": "23",
+      "title": "魔镜系列",
+      "weight": 23
+    },
+    {
+      "url": "24",
+      "title": "时间停止",
+      "weight": 24
+    },
+    {
+      "url": "25",
+      "title": "催眠洗脑",
+      "weight": 25
+    },
+    {
+      "url": "26",
+      "title": "漫改系列",
+      "weight": 26
+    },
+    {
+      "url": "27",
+      "title": "电车痴汉",
+      "weight": 27
+    },
+    {
+      "url": "28",
+      "title": "淫欲痴女",
+      "weight": 28
+    },
+    {
+      "url": "30",
+      "title": "其他区",
+      "weight": 29
+    },
+    {
+      "url": "31",
+      "title": "网曝门",
+      "weight": 30
+    },
+    {
+      "url": "32",
+      "title": "TS专区",
+      "weight": 31
+    },
+    {
+      "url": "33",
+      "title": "女性向系列",
+      "weight": 32
+    },
+    {
+      "url": "34",
+      "title": "女同性恋",
+      "weight": 33
+    },
+    {
+      "url": "35",
+      "title": "男同性恋",
+      "weight": 34
+    },
+    {
+      "url": "36",
+      "title": "欧美精品",
+      "weight": 35
+    },
+    {
+      "url": "38",
+      "title": "日本动漫",
+      "weight": 36
+    },
+    {
+      "url": "39",
+      "title": "3D动漫",
+      "weight": 37
+    },
+    {
+      "url": "40",
+      "title": "韩国主播",
+      "weight": 38
+    },
+    {
+      "url": "41",
+      "title": "泰国风情",
+      "weight": 39
+    },
+    {
+      "url": "42",
+      "title": "OnlyFans",
+      "weight": 40
+    }
+  ]
+}

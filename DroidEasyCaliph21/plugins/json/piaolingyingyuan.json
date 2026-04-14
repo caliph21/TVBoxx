@@ -1,0 +1,182 @@
+{
+  "id": "piaolingyingyuan",
+  "api": "https://p2100.net/api.php/provide/vod",
+  "name": "🔅飘零影院ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "https://p2100.net/favicon.ico",
+  "description": "🔅飘零影院ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "wolong",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    },
+    {
+      "id": "wjm3u8",
+      "name": "线路2",
+      "weight": 1,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "snm3u8",
+      "name": "线路3",
+      "weight": 2,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "ikm3u8",
+      "name": "线路4",
+      "weight": 3,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "3",
+      "title": "综艺",
+      "weight": 1
+    },
+    {
+      "url": "13",
+      "title": "香港剧",
+      "weight": 2
+    },
+    {
+      "url": "4",
+      "title": "动漫",
+      "weight": 3
+    },
+    {
+      "url": "10",
+      "title": "剧情片",
+      "weight": 4
+    },
+    {
+      "url": "12",
+      "title": "国产剧",
+      "weight": 5
+    },
+    {
+      "url": "18",
+      "title": "海外剧",
+      "weight": 6
+    },
+    {
+      "url": "1",
+      "title": "电影",
+      "weight": 7
+    },
+    {
+      "url": "2",
+      "title": "连续剧",
+      "weight": 8
+    },
+    {
+      "url": "5",
+      "title": "动作片",
+      "weight": 9
+    },
+    {
+      "url": "6",
+      "title": "喜剧片",
+      "weight": 10
+    },
+    {
+      "url": "7",
+      "title": "爱情片",
+      "weight": 11
+    },
+    {
+      "url": "8",
+      "title": "科幻片",
+      "weight": 12
+    },
+    {
+      "url": "9",
+      "title": "恐怖片",
+      "weight": 13
+    },
+    {
+      "url": "11",
+      "title": "战争片",
+      "weight": 14
+    },
+    {
+      "url": "14",
+      "title": "台湾剧",
+      "weight": 15
+    },
+    {
+      "url": "15",
+      "title": "日本剧",
+      "weight": 16
+    },
+    {
+      "url": "16",
+      "title": "韩国剧",
+      "weight": 17
+    },
+    {
+      "url": "17",
+      "title": "欧美剧",
+      "weight": 18
+    },
+    {
+      "url": "19",
+      "title": "短剧",
+      "weight": 19
+    },
+    {
+      "url": "20",
+      "title": "理论片",
+      "weight": 20
+    },
+    {
+      "url": "21",
+      "title": "纪录片",
+      "weight": 21
+    },
+    {
+      "url": "22",
+      "title": "邵氏大片",
+      "weight": 22
+    },
+    {
+      "url": "23",
+      "title": "站内新闻",
+      "weight": 23
+    },
+    {
+      "url": "24",
+      "title": "娱乐动态",
+      "weight": 24
+    },
+    {
+      "url": "25",
+      "title": "八卦爆料",
+      "weight": 25
+    },
+    {
+      "url": "26",
+      "title": "影片资讯",
+      "weight": 26
+    },
+    {
+      "url": "28",
+      "title": "动漫电影",
+      "weight": 27
+    }
+  ]
+}

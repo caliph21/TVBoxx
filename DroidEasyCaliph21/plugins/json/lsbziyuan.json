@@ -1,0 +1,151 @@
+{
+  "id": "lsbziyuan",
+  "api": "https://apilsbzy1.com/api.php/provide/vod",
+  "name": "🔞lsb资源ᴾ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞lsb资源ᴾ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "ytm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "25",
+      "title": "中文字幕",
+      "weight": 1
+    },
+    {
+      "url": "24",
+      "title": "日本无码",
+      "weight": 2
+    },
+    {
+      "url": "20",
+      "title": "精品推荐",
+      "weight": 3
+    },
+    {
+      "url": "36",
+      "title": "日本片商",
+      "weight": 4
+    },
+    {
+      "url": "21",
+      "title": "国产精品",
+      "weight": 5
+    },
+    {
+      "url": "22",
+      "title": "主播秀色",
+      "weight": 6
+    },
+    {
+      "url": "23",
+      "title": "日本有码",
+      "weight": 7
+    },
+    {
+      "url": "26",
+      "title": "童颜巨乳",
+      "weight": 8
+    },
+    {
+      "url": "27",
+      "title": "性感人妻",
+      "weight": 9
+    },
+    {
+      "url": "28",
+      "title": "强奸乱伦",
+      "weight": 10
+    },
+    {
+      "url": "29",
+      "title": "欧美情色",
+      "weight": 11
+    },
+    {
+      "url": "31",
+      "title": "三级伦理",
+      "weight": 12
+    },
+    {
+      "url": "32",
+      "title": "卡通动漫",
+      "weight": 13
+    },
+    {
+      "url": "33",
+      "title": "丝袜OL",
+      "weight": 14
+    },
+    {
+      "url": "35",
+      "title": "自拍偷拍",
+      "weight": 15
+    },
+    {
+      "url": "44",
+      "title": "剧情介绍",
+      "weight": 16
+    },
+    {
+      "url": "56",
+      "title": "网曝系列",
+      "weight": 17
+    },
+    {
+      "url": "57",
+      "title": "麻豆传媒",
+      "weight": 18
+    },
+    {
+      "url": "60",
+      "title": "明星换脸",
+      "weight": 19
+    },
+    {
+      "url": "61",
+      "title": "国产乱伦",
+      "weight": 20
+    },
+    {
+      "url": "62",
+      "title": "国产丝袜",
+      "weight": 21
+    },
+    {
+      "url": "63",
+      "title": "国产SM",
+      "weight": 22
+    },
+    {
+      "url": "64",
+      "title": "国产人妻",
+      "weight": 23
+    },
+    {
+      "url": "65",
+      "title": "探花嫖娼",
+      "weight": 24
+    },
+    {
+      "url": "66",
+      "title": "同性恋",
+      "weight": 25
+    }
+  ]
+}

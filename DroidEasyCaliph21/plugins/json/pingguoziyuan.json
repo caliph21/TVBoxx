@@ -1,0 +1,183 @@
+{
+  "id": "pingguoziyuan",
+  "api": "https://pg.fenwe078.cf/api.php/provide/vod",
+  "name": "🔅苹果资源ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔅苹果资源ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "modum3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "tkm3u8",
+      "name": "线路2",
+      "weight": 1,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "sdm3u8",
+      "name": "线路3",
+      "weight": 2,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "snm3u8",
+      "name": "线路4",
+      "weight": 3,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "lzm3u8",
+      "name": "线路5",
+      "weight": 4,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "jinyingm3u8",
+      "name": "线路6",
+      "weight": 5,
+      "videoType": "Direct",
+      "canDownload": true
+    },
+    {
+      "id": "gsm3u8",
+      "name": "线路7",
+      "weight": 6,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "3",
+      "title": "综艺",
+      "weight": 1
+    },
+    {
+      "url": "15",
+      "title": "日韩剧",
+      "weight": 2
+    },
+    {
+      "url": "13",
+      "title": "国产剧",
+      "weight": 3
+    },
+    {
+      "url": "16",
+      "title": "欧美剧",
+      "weight": 4
+    },
+    {
+      "url": "14",
+      "title": "港台剧",
+      "weight": 5
+    },
+    {
+      "url": "33",
+      "title": "国产动漫",
+      "weight": 6
+    },
+    {
+      "url": "2",
+      "title": "连续剧",
+      "weight": 7
+    },
+    {
+      "url": "34",
+      "title": "日韩动漫",
+      "weight": 8
+    },
+    {
+      "url": "35",
+      "title": "欧美动漫",
+      "weight": 9
+    },
+    {
+      "url": "1",
+      "title": "电影",
+      "weight": 10
+    },
+    {
+      "url": "4",
+      "title": "动漫",
+      "weight": 11
+    },
+    {
+      "url": "27",
+      "title": "海外剧",
+      "weight": 12
+    },
+    {
+      "url": "32",
+      "title": "动漫电影",
+      "weight": 13
+    },
+    {
+      "url": "36",
+      "title": "海外动漫",
+      "weight": 14
+    },
+    {
+      "url": "48",
+      "title": "动画片",
+      "weight": 15
+    },
+    {
+      "url": "49",
+      "title": "短剧",
+      "weight": 16
+    },
+    {
+      "url": "85",
+      "title": "有声动漫",
+      "weight": 17
+    },
+    {
+      "url": "86",
+      "title": "女频恋爱",
+      "weight": 18
+    },
+    {
+      "url": "87",
+      "title": "反转爽剧",
+      "weight": 19
+    },
+    {
+      "url": "88",
+      "title": "脑洞悬疑",
+      "weight": 20
+    },
+    {
+      "url": "89",
+      "title": "年代穿越",
+      "weight": 21
+    },
+    {
+      "url": "90",
+      "title": "古装仙侠",
+      "weight": 22
+    },
+    {
+      "url": "91",
+      "title": "现代都市",
+      "weight": 23
+    }
+  ]
+}

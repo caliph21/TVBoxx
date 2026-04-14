@@ -1,0 +1,226 @@
+{
+  "id": "155ziyuan",
+  "api": "https://155api.com/api.php/provide/vod",
+  "name": "🔞155资源ᴾ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞155资源ᴾ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "155m3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "3",
+      "title": "制服诱惑",
+      "weight": 1
+    },
+    {
+      "url": "38",
+      "title": "女优明星",
+      "weight": 2
+    },
+    {
+      "url": "15",
+      "title": "美乳巨乳",
+      "weight": 3
+    },
+    {
+      "url": "12",
+      "title": "萝莉少女",
+      "weight": 4
+    },
+    {
+      "url": "39",
+      "title": "SM调教",
+      "weight": 5
+    },
+    {
+      "url": "11",
+      "title": "熟女人妻",
+      "weight": 6
+    },
+    {
+      "url": "14",
+      "title": "多人群交",
+      "weight": 7
+    },
+    {
+      "url": "1",
+      "title": "无码专区",
+      "weight": 8
+    },
+    {
+      "url": "2",
+      "title": "麻豆传媒",
+      "weight": 9
+    },
+    {
+      "url": "4",
+      "title": "三级伦理",
+      "weight": 10
+    },
+    {
+      "url": "5",
+      "title": "AI换脸",
+      "weight": 11
+    },
+    {
+      "url": "6",
+      "title": "中文字幕",
+      "weight": 12
+    },
+    {
+      "url": "7",
+      "title": "卡通动漫",
+      "weight": 13
+    },
+    {
+      "url": "8",
+      "title": "欧美系列",
+      "weight": 14
+    },
+    {
+      "url": "9",
+      "title": "美女主播",
+      "weight": 15
+    },
+    {
+      "url": "10",
+      "title": "国产自拍",
+      "weight": 16
+    },
+    {
+      "url": "13",
+      "title": "女同性爱",
+      "weight": 17
+    },
+    {
+      "url": "16",
+      "title": "强奸乱伦",
+      "weight": 18
+    },
+    {
+      "url": "17",
+      "title": "生活都市",
+      "weight": 19
+    },
+    {
+      "url": "18",
+      "title": "不偷恋情",
+      "weight": 20
+    },
+    {
+      "url": "19",
+      "title": "学生校园",
+      "weight": 21
+    },
+    {
+      "url": "20",
+      "title": "人妻熟女",
+      "weight": 22
+    },
+    {
+      "url": "21",
+      "title": "暴力虐待",
+      "weight": 23
+    },
+    {
+      "url": "22",
+      "title": "明星偶像",
+      "weight": 24
+    },
+    {
+      "url": "23",
+      "title": "玄幻仙侠",
+      "weight": 25
+    },
+    {
+      "url": "24",
+      "title": "科学幻想",
+      "weight": 26
+    },
+    {
+      "url": "25",
+      "title": "街拍偷拍",
+      "weight": 27
+    },
+    {
+      "url": "26",
+      "title": "丝袜美腿",
+      "weight": 28
+    },
+    {
+      "url": "27",
+      "title": "欧美风情",
+      "weight": 29
+    },
+    {
+      "url": "28",
+      "title": "网友自拍",
+      "weight": 30
+    },
+    {
+      "url": "29",
+      "title": "卡通漫画",
+      "weight": 31
+    },
+    {
+      "url": "30",
+      "title": "露出激情",
+      "weight": 32
+    },
+    {
+      "url": "31",
+      "title": "唯美写真",
+      "weight": 33
+    },
+    {
+      "url": "32",
+      "title": "女优情报",
+      "weight": 34
+    },
+    {
+      "url": "33",
+      "title": "抖音视频",
+      "weight": 35
+    },
+    {
+      "url": "34",
+      "title": "韩国主播",
+      "weight": 36
+    },
+    {
+      "url": "35",
+      "title": "网红头条",
+      "weight": 37
+    },
+    {
+      "url": "36",
+      "title": "网爆黑料",
+      "weight": 38
+    },
+    {
+      "url": "37",
+      "title": "欧美无码",
+      "weight": 39
+    },
+    {
+      "url": "40",
+      "title": "AV解说",
+      "weight": 40
+    }
+  ]
+}

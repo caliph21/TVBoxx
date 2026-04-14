@@ -1,0 +1,151 @@
+{
+  "id": "jkun",
+  "api": "https://jkunzyapi.com/api.php/provide/vod",
+  "name": "🔞jkun",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞jkun",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "jkm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "27",
+      "title": "黑丝诱惑",
+      "weight": 1
+    },
+    {
+      "url": "2",
+      "title": "日本有码",
+      "weight": 2
+    },
+    {
+      "url": "34",
+      "title": "VR视角",
+      "weight": 3
+    },
+    {
+      "url": "33",
+      "title": "三级伦理",
+      "weight": 4
+    },
+    {
+      "url": "3",
+      "title": "日本无码",
+      "weight": 5
+    },
+    {
+      "url": "36",
+      "title": "素人搭讪",
+      "weight": 6
+    },
+    {
+      "url": "38",
+      "title": "抖阴视频",
+      "weight": 7
+    },
+    {
+      "url": "30",
+      "title": "激情动漫",
+      "weight": 8
+    },
+    {
+      "url": "1",
+      "title": "中文字幕",
+      "weight": 9
+    },
+    {
+      "url": "29",
+      "title": "自拍偷拍",
+      "weight": 10
+    },
+    {
+      "url": "37",
+      "title": "门事件",
+      "weight": 11
+    },
+    {
+      "url": "31",
+      "title": "网红主播",
+      "weight": 12
+    },
+    {
+      "url": "32",
+      "title": "探花系列",
+      "weight": 13
+    },
+    {
+      "url": "4",
+      "title": "AV解说",
+      "weight": 14
+    },
+    {
+      "url": "5",
+      "title": "cosplay",
+      "weight": 15
+    },
+    {
+      "url": "20",
+      "title": "都市激情",
+      "weight": 16
+    },
+    {
+      "url": "21",
+      "title": "校园情事",
+      "weight": 17
+    },
+    {
+      "url": "22",
+      "title": "人妻纵情",
+      "weight": 18
+    },
+    {
+      "url": "23",
+      "title": "风俗伦理",
+      "weight": 19
+    },
+    {
+      "url": "24",
+      "title": "另类小说",
+      "weight": 20
+    },
+    {
+      "url": "25",
+      "title": "武侠古典",
+      "weight": 21
+    },
+    {
+      "url": "26",
+      "title": "长篇连载",
+      "weight": 22
+    },
+    {
+      "url": "28",
+      "title": "SWAG",
+      "weight": 23
+    },
+    {
+      "url": "35",
+      "title": "国产传媒",
+      "weight": 24
+    },
+    {
+      "url": "39",
+      "title": "成人笑话",
+      "weight": 25
+    }
+  ]
+}

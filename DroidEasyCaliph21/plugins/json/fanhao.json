@@ -1,0 +1,186 @@
+{
+  "id": "fanhao",
+  "api": "http://fhapi9.com/api.php/provide/vod",
+  "name": "🔞番号ᝰ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞番号ᝰ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "fhm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "11",
+      "title": "国产盗摄",
+      "weight": 1
+    },
+    {
+      "url": "3",
+      "title": "无码专区",
+      "weight": 2
+    },
+    {
+      "url": "10",
+      "title": "国产自拍",
+      "weight": 3
+    },
+    {
+      "url": "12",
+      "title": "伦理三级",
+      "weight": 4
+    },
+    {
+      "url": "1",
+      "title": "制服丝袜",
+      "weight": 5
+    },
+    {
+      "url": "2",
+      "title": "群交淫乱",
+      "weight": 6
+    },
+    {
+      "url": "4",
+      "title": "偷拍自拍",
+      "weight": 7
+    },
+    {
+      "url": "5",
+      "title": "卡通动漫",
+      "weight": 8
+    },
+    {
+      "url": "6",
+      "title": "中文字幕",
+      "weight": 9
+    },
+    {
+      "url": "7",
+      "title": "欧美性爱",
+      "weight": 10
+    },
+    {
+      "url": "8",
+      "title": "巨乳美乳",
+      "weight": 11
+    },
+    {
+      "url": "9",
+      "title": "国产裸聊",
+      "weight": 12
+    },
+    {
+      "url": "13",
+      "title": "女同性恋",
+      "weight": 13
+    },
+    {
+      "url": "14",
+      "title": "少女萝莉",
+      "weight": 14
+    },
+    {
+      "url": "15",
+      "title": "人妖系列",
+      "weight": 15
+    },
+    {
+      "url": "16",
+      "title": "虚拟VR",
+      "weight": 16
+    },
+    {
+      "url": "17",
+      "title": "亚州图片",
+      "weight": 17
+    },
+    {
+      "url": "18",
+      "title": "欧美图片",
+      "weight": 18
+    },
+    {
+      "url": "19",
+      "title": "美腿丝袜",
+      "weight": 19
+    },
+    {
+      "url": "20",
+      "title": "网友自拍",
+      "weight": 20
+    },
+    {
+      "url": "21",
+      "title": "清纯唯美",
+      "weight": 21
+    },
+    {
+      "url": "22",
+      "title": "另类图片",
+      "weight": 22
+    },
+    {
+      "url": "23",
+      "title": "卡通贴图",
+      "weight": 23
+    },
+    {
+      "url": "24",
+      "title": "熟女乱伦",
+      "weight": 24
+    },
+    {
+      "url": "25",
+      "title": "现代激情",
+      "weight": 25
+    },
+    {
+      "url": "26",
+      "title": "古典武侠",
+      "weight": 26
+    },
+    {
+      "url": "27",
+      "title": "暴力强奸",
+      "weight": 27
+    },
+    {
+      "url": "28",
+      "title": "校园春色",
+      "weight": 28
+    },
+    {
+      "url": "29",
+      "title": "家庭乱伦",
+      "weight": 29
+    },
+    {
+      "url": "30",
+      "title": "长篇连载",
+      "weight": 30
+    },
+    {
+      "url": "31",
+      "title": "情色幽默",
+      "weight": 31
+    },
+    {
+      "url": "32",
+      "title": "淫妻交换",
+      "weight": 32
+    }
+  ]
+}

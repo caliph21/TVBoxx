@@ -1,0 +1,126 @@
+{
+  "id": "baiwanziyuan",
+  "api": "https://api.bwzyz.com/api.php/provide/vod",
+  "name": "🔞百万资源",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞百万资源",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "bwm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "32",
+      "title": "国产视频",
+      "weight": 1
+    },
+    {
+      "url": "33",
+      "title": "国产主播",
+      "weight": 2
+    },
+    {
+      "url": "31",
+      "title": "百万一区",
+      "weight": 3
+    },
+    {
+      "url": "34",
+      "title": "91大神",
+      "weight": 4
+    },
+    {
+      "url": "35",
+      "title": "热门事件",
+      "weight": 5
+    },
+    {
+      "url": "36",
+      "title": "传媒自拍",
+      "weight": 6
+    },
+    {
+      "url": "37",
+      "title": "百万二区",
+      "weight": 7
+    },
+    {
+      "url": "38",
+      "title": "日本有码",
+      "weight": 8
+    },
+    {
+      "url": "39",
+      "title": "日本无码",
+      "weight": 9
+    },
+    {
+      "url": "40",
+      "title": "日韩主播",
+      "weight": 10
+    },
+    {
+      "url": "41",
+      "title": "动漫肉番",
+      "weight": 11
+    },
+    {
+      "url": "42",
+      "title": "女同性恋",
+      "weight": 12
+    },
+    {
+      "url": "43",
+      "title": "中文字幕",
+      "weight": 13
+    },
+    {
+      "url": "44",
+      "title": "强奸乱伦",
+      "weight": 14
+    },
+    {
+      "url": "45",
+      "title": "熟女人妻",
+      "weight": 15
+    },
+    {
+      "url": "46",
+      "title": "制服诱惑",
+      "weight": 16
+    },
+    {
+      "url": "47",
+      "title": "AV解说",
+      "weight": 17
+    },
+    {
+      "url": "48",
+      "title": "女星换脸",
+      "weight": 18
+    },
+    {
+      "url": "49",
+      "title": "百万三区",
+      "weight": 19
+    },
+    {
+      "url": "50",
+      "title": "欧美精品",
+      "weight": 20
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+软件安装完成后，安卓端点击右下角“我的“（win端在右上角）---”资源库”---点击右上角三个横线---“导入”---在“数据源”的位置粘贴上下方提供的数据源地址
+数据源：https://try.gogs.io/NB666/test/raw/main/Cinetry.txt
+数据密码为空，不需要填写，点击确定，等待检测添加完毕即可。
+
+如果需要显示弹幕，可以在“我的”中找到“弹幕服务器”，添加下列任意一个弹幕接口地址
+弹幕接口,可以试一试
+御坂弹幕
+接口一：https://danmu.embycc.link/api/v1/G7HQnU2q4dU2KsIZdFH8
+接口二：https://dm.saodu.work:8888/api/v1/CdQqdVhU2nsZkcq2vIOj
+LogVar 弹幕
+接口一：https://xx.626333.xyz/87654321
+接口二：https://danmu.appp.pp.ua/danmuapi
+接口三：https://dm.appp.pp.ua/danmuapi
+
+软件已支持TV模式，安装完毕后，需要在“我的”开启“TV模式”

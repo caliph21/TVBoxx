@@ -1,0 +1,191 @@
+{
+  "id": "78lebo",
+  "api": "https://lbapi9.com/api.php/provide/vod",
+  "name": "🔞78乐播ᝰ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "https://lbapi9.com/favicon.ico",
+  "description": "🔞78乐播ᝰ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "lbm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "33",
+      "title": "福利姬",
+      "weight": 1
+    },
+    {
+      "url": "3",
+      "title": "国产自拍",
+      "weight": 2
+    },
+    {
+      "url": "2",
+      "title": "国产主播",
+      "weight": 3
+    },
+    {
+      "url": "1",
+      "title": "亚洲情色",
+      "weight": 4
+    },
+    {
+      "url": "4",
+      "title": "无码专区",
+      "weight": 5
+    },
+    {
+      "url": "5",
+      "title": "欧美性爱",
+      "weight": 6
+    },
+    {
+      "url": "6",
+      "title": "熟女人妻",
+      "weight": 7
+    },
+    {
+      "url": "7",
+      "title": "强奸乱伦",
+      "weight": 8
+    },
+    {
+      "url": "8",
+      "title": "巨乳美乳",
+      "weight": 9
+    },
+    {
+      "url": "9",
+      "title": "中文字幕",
+      "weight": 10
+    },
+    {
+      "url": "10",
+      "title": "制服诱惑",
+      "weight": 11
+    },
+    {
+      "url": "11",
+      "title": "女同性恋",
+      "weight": 12
+    },
+    {
+      "url": "12",
+      "title": "卡通动画",
+      "weight": 13
+    },
+    {
+      "url": "13",
+      "title": "视频伦理",
+      "weight": 14
+    },
+    {
+      "url": "14",
+      "title": "少女萝莉",
+      "weight": 15
+    },
+    {
+      "url": "15",
+      "title": "重口色情",
+      "weight": 16
+    },
+    {
+      "url": "16",
+      "title": "人兽性交",
+      "weight": 17
+    },
+    {
+      "url": "17",
+      "title": "暴力虐待",
+      "weight": 18
+    },
+    {
+      "url": "18",
+      "title": "学生校园",
+      "weight": 19
+    },
+    {
+      "url": "19",
+      "title": "玄幻仙侠",
+      "weight": 20
+    },
+    {
+      "url": "20",
+      "title": "明星偶像",
+      "weight": 21
+    },
+    {
+      "url": "21",
+      "title": "生活都市",
+      "weight": 22
+    },
+    {
+      "url": "22",
+      "title": "不伦恋情",
+      "weight": 23
+    },
+    {
+      "url": "23",
+      "title": "经验故事",
+      "weight": 24
+    },
+    {
+      "url": "24",
+      "title": "科学幻想",
+      "weight": 25
+    },
+    {
+      "url": "25",
+      "title": "唯美清纯",
+      "weight": 26
+    },
+    {
+      "url": "26",
+      "title": "网友自拍",
+      "weight": 27
+    },
+    {
+      "url": "27",
+      "title": "亚洲性爱",
+      "weight": 28
+    },
+    {
+      "url": "28",
+      "title": "欧美激情",
+      "weight": 29
+    },
+    {
+      "url": "29",
+      "title": "露出偷窥",
+      "weight": 30
+    },
+    {
+      "url": "30",
+      "title": "高跟丝袜",
+      "weight": 31
+    },
+    {
+      "url": "31",
+      "title": "卡通漫画",
+      "weight": 32
+    },
+    {
+      "url": "32",
+      "title": "Gif动图",
+      "weight": 33
+    }
+  ]
+}

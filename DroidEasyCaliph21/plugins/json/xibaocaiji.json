@@ -1,0 +1,196 @@
+{
+  "id": "xibaocaiji",
+  "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+  "name": "🔞细胞采集",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞细胞采集",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "xxbm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "24",
+      "title": "卡通动漫",
+      "weight": 1
+    },
+    {
+      "url": "6",
+      "title": "国产色情",
+      "weight": 2
+    },
+    {
+      "url": "35",
+      "title": "国产直播",
+      "weight": 3
+    },
+    {
+      "url": "28",
+      "title": "传媒原创",
+      "weight": 4
+    },
+    {
+      "url": "40",
+      "title": "吃瓜爆料",
+      "weight": 5
+    },
+    {
+      "url": "33",
+      "title": "重口调教",
+      "weight": 6
+    },
+    {
+      "url": "1",
+      "title": "热门视频",
+      "weight": 7
+    },
+    {
+      "url": "7",
+      "title": "日本无码",
+      "weight": 8
+    },
+    {
+      "url": "8",
+      "title": "自拍偷拍",
+      "weight": 9
+    },
+    {
+      "url": "20",
+      "title": "视频一区",
+      "weight": 10
+    },
+    {
+      "url": "21",
+      "title": "人妻熟女",
+      "weight": 11
+    },
+    {
+      "url": "22",
+      "title": "黑人洋屌",
+      "weight": 12
+    },
+    {
+      "url": "23",
+      "title": "欧美精品",
+      "weight": 13
+    },
+    {
+      "url": "26",
+      "title": "视频二区",
+      "weight": 14
+    },
+    {
+      "url": "27",
+      "title": "乱伦中出",
+      "weight": 15
+    },
+    {
+      "url": "29",
+      "title": "口爆颜射",
+      "weight": 16
+    },
+    {
+      "url": "31",
+      "title": "岛国女优",
+      "weight": 17
+    },
+    {
+      "url": "32",
+      "title": "萝莉少女",
+      "weight": 18
+    },
+    {
+      "url": "34",
+      "title": "视频三区",
+      "weight": 19
+    },
+    {
+      "url": "36",
+      "title": "岛国群交",
+      "weight": 20
+    },
+    {
+      "url": "37",
+      "title": "日本有码",
+      "weight": 21
+    },
+    {
+      "url": "38",
+      "title": "中文字幕",
+      "weight": 22
+    },
+    {
+      "url": "39",
+      "title": "岛国素人",
+      "weight": 23
+    },
+    {
+      "url": "41",
+      "title": "角色扮演",
+      "weight": 24
+    },
+    {
+      "url": "42",
+      "title": "淫娃自慰",
+      "weight": 25
+    },
+    {
+      "url": "43",
+      "title": "视频四区",
+      "weight": 26
+    },
+    {
+      "url": "44",
+      "title": "公开漏出",
+      "weight": 27
+    },
+    {
+      "url": "45",
+      "title": "韩国直播",
+      "weight": 28
+    },
+    {
+      "url": "46",
+      "title": "户外打野",
+      "weight": 29
+    },
+    {
+      "url": "47",
+      "title": "高潮喷水",
+      "weight": 30
+    },
+    {
+      "url": "48",
+      "title": "电车痴汉",
+      "weight": 31
+    },
+    {
+      "url": "49",
+      "title": "AI换脸",
+      "weight": 32
+    },
+    {
+      "url": "50",
+      "title": "AV解说",
+      "weight": 33
+    },
+    {
+      "url": "51",
+      "title": "伦理三级",
+      "weight": 34
+    }
+  ]
+}

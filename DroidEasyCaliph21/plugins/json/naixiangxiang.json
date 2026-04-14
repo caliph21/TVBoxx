@@ -1,0 +1,191 @@
+{
+  "id": "naixiangxiang",
+  "api": "https://Naixxzy.com/api.php/provide/vod",
+  "name": "🔞奶香香",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔞奶香香",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "naixx",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Sniff",
+      "canDownload": false
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "35",
+      "title": "重口激情",
+      "weight": 1
+    },
+    {
+      "url": "32",
+      "title": "强奸乱伦",
+      "weight": 2
+    },
+    {
+      "url": "33",
+      "title": "女优明星",
+      "weight": 3
+    },
+    {
+      "url": "29",
+      "title": "中文字幕",
+      "weight": 4
+    },
+    {
+      "url": "22",
+      "title": "探花约炮",
+      "weight": 5
+    },
+    {
+      "url": "38",
+      "title": "SM调教",
+      "weight": 6
+    },
+    {
+      "url": "40",
+      "title": "VR视角",
+      "weight": 7
+    },
+    {
+      "url": "21",
+      "title": "主播诱惑",
+      "weight": 8
+    },
+    {
+      "url": "31",
+      "title": "换脸明星",
+      "weight": 9
+    },
+    {
+      "url": "24",
+      "title": "网曝吃瓜",
+      "weight": 10
+    },
+    {
+      "url": "1",
+      "title": "精品国产",
+      "weight": 11
+    },
+    {
+      "url": "2",
+      "title": "精品日韩",
+      "weight": 12
+    },
+    {
+      "url": "3",
+      "title": "精品综合",
+      "weight": 13
+    },
+    {
+      "url": "4",
+      "title": "精品小说",
+      "weight": 14
+    },
+    {
+      "url": "5",
+      "title": "精品美图",
+      "weight": 15
+    },
+    {
+      "url": "20",
+      "title": "国产自拍",
+      "weight": 16
+    },
+    {
+      "url": "23",
+      "title": "偷拍偷窥",
+      "weight": 17
+    },
+    {
+      "url": "25",
+      "title": "抖阴短片",
+      "weight": 18
+    },
+    {
+      "url": "26",
+      "title": "传媒剧情",
+      "weight": 19
+    },
+    {
+      "url": "27",
+      "title": "日韩主播",
+      "weight": 20
+    },
+    {
+      "url": "28",
+      "title": "日韩无码",
+      "weight": 21
+    },
+    {
+      "url": "30",
+      "title": "AV解说",
+      "weight": 22
+    },
+    {
+      "url": "34",
+      "title": "欧美激情",
+      "weight": 23
+    },
+    {
+      "url": "36",
+      "title": "三级伦理",
+      "weight": 24
+    },
+    {
+      "url": "37",
+      "title": "剧情动漫",
+      "weight": 25
+    },
+    {
+      "url": "39",
+      "title": "女同性恋",
+      "weight": 26
+    },
+    {
+      "url": "41",
+      "title": "都市言情",
+      "weight": 27
+    },
+    {
+      "url": "42",
+      "title": "暴力侵犯",
+      "weight": 28
+    },
+    {
+      "url": "43",
+      "title": "家庭伦伦",
+      "weight": 29
+    },
+    {
+      "url": "44",
+      "title": "性感身体",
+      "weight": 30
+    },
+    {
+      "url": "45",
+      "title": "角色扮演",
+      "weight": 31
+    },
+    {
+      "url": "46",
+      "title": "福利姬",
+      "weight": 32
+    },
+    {
+      "url": "47",
+      "title": "漫画连载",
+      "weight": 33
+    }
+  ]
+}

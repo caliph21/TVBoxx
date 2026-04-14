@@ -1,0 +1,66 @@
+{
+  "id": "yingmi",
+  "api": "https://www.inmi.app/api.php/provide/vod",
+  "name": "🔅映迷ᴴ",
+  "weight": 0,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "favicon": "",
+  "description": "🔅映迷ᴴ",
+  "supportClass": true,
+  "supportSearch": true,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "dtNodesEntities": [
+    {
+      "id": "dyttm3u8",
+      "name": "线路1",
+      "weight": 0,
+      "videoType": "Direct",
+      "canDownload": true
+    }
+  ],
+  "classEntities": [
+    {
+      "url": "21",
+      "title": "電視劇",
+      "weight": 1
+    },
+    {
+      "url": "22",
+      "title": "動漫",
+      "weight": 2
+    },
+    {
+      "url": "23",
+      "title": "綜藝",
+      "weight": 3
+    },
+    {
+      "url": "20",
+      "title": "電影",
+      "weight": 4
+    },
+    {
+      "url": "24",
+      "title": "直播",
+      "weight": 5
+    },
+    {
+      "url": "25",
+      "title": "專題列表",
+      "weight": 6
+    },
+    {
+      "url": "26",
+      "title": "短劇",
+      "weight": 7
+    },
+    {
+      "url": "27",
+      "title": "體育",
+      "weight": 8
+    }
+  ]
+}
