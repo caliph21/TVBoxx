@@ -1,0 +1,37 @@
+{
+  "name": "DroidEasyCaliph21",
+  "icon": "/zym.index.main.png",
+  "description": "插件仓库订阅测试，此订阅仅供学习使用，请勿分享和传播。",
+  "list": [
+    {
+      "id": "feifanyingshi",
+      "icon": "http://ffzy5.tv/favicon.ico",
+      "name": "🔅非凡影视ᴴ",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "description": "🔅非凡影视ᴴ",
+      "updateDescription": "",
+      "isSupportClass": true,
+      "isSupportSearch": true,
+      "isSupportHomeRecommends": false,
+      "autoInstallAtFirstLaunch": true,
+      "downloadUrl": "/plugins/json/feifanyingshi.json",
+      "engineType": "Mac"
+    },
+    {
+      "id": "yingmi",
+      "icon": "",
+      "name": "🔅映迷ᴴ",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "description": "🔅映迷ᴴ",
+      "updateDescription": "",
+      "isSupportClass": true,
+      "isSupportSearch": true,
+      "isSupportHomeRecommends": false,
+      "autoInstallAtFirstLaunch": true,
+      "downloadUrl": "/plugins/json/yingmi.json",
+      "engineType": "Mac"
+    }
+  ]
+}
