@@ -22,11 +22,11 @@
     12. 支持 XML 格式响应（/xml.html, .xml.php 等）
     13. 已存在的配置文件自动跳过，避免重复处理
     14. 无数据时自动跳过，不保存空配置
-    15. 自动更新 ./zym.main.json 的 list 数组（每次运行清空重建）
+    15. 自动更新 ./zym.index.main.json 的 list 数组（每次运行清空重建）
 
 输出：
     ./plugins/json/{拼音}.json
-    ./zym.main.json (更新 list)
+    ./zym.index.main.json (更新 list)
 """
 
 import json
@@ -205,7 +205,7 @@ def load_apis_from_file(filepath):
         return None
 
 
-def load_main_json(filepath="./zym.main.json"):
+def load_main_json(filepath="./zym.index.main.json"):
     """加载主配置文件"""
     if os.path.exists(filepath):
         try:
@@ -217,19 +217,19 @@ def load_main_json(filepath="./zym.main.json"):
     # 默认结构
     return {
         "name": "DroidEasyCaliph21",
-        "icon": "/zym.main.png",
+        "icon": "/zym.index.main.png",
         "description": "插件仓库订阅测试，此订阅仅供学习使用，请勿分享和传播。",
         "list": []
     }
 
 
-def save_main_json(data, filepath="./zym.main.json"):
+def save_main_json(data, filepath="./zym.index.main.json"):
     """保存主配置文件"""
     with open(filepath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-def update_main_json(all_configs, filepath="./zym.main.json"):
+def update_main_json(all_configs, filepath="./zym.index.main.json"):
     """
     更新主配置文件的 list 数组
     先清空，再重新添加所有成功生成的配置
@@ -263,7 +263,7 @@ def update_main_json(all_configs, filepath="./zym.main.json"):
     print(f"\n📝 已更新主配置文件: {filepath}，共 {len(all_configs)} 个站点")
 
 
-def generate_config(apis_input, output_dir="./plugins/json", skip_existing=True, main_json_path="./zym.main.json"):
+def generate_config(apis_input, output_dir="./plugins/json", skip_existing=True, main_json_path="./zym.index.main.json"):
     """根据输入的 apis 字典生成配置文件，支持多值"""
     if not apis_input:
         raise ValueError("apis 输入为空")
@@ -441,6 +441,6 @@ if __name__ == "__main__":
     apis = load_apis_from_file(input_file)
     
     if apis:
-        generate_config(apis, output_dir="./plugins/json", skip_existing=True, main_json_path="./zym.main.json")
+        generate_config(apis, output_dir="./plugins/json", skip_existing=True, main_json_path="./zym.index.main.json")
     else:
         print("❌ 无法读取 apis 数据，程序退出")
