@@ -22,8 +22,40 @@
             "searchable": 0,
             "jar": "./sites/肥/jar/spider.jar"
         },
-   
-   
+        {
+            "key": "Meow肥羊",
+            "name": "🐑肥羊",
+            "type": 3,
+            "api": "csp_Douban",
+            "searchable": 0,
+            "changeable": 1,
+            "indexs": 1,
+            "jar": "./sites/pg/pg.jar",
+            "ext": "./sites/pg/lib/tokenm.json$$$./sites/pg/lib/douban.json"
+        },
+        {
+            "key": "TGDouban",
+            "name": "TG豆瓣",
+            "type": 3,
+            "api": "csp_TGDouban",
+            "timeout": 120,
+            "jar": "./sites/pg/pg.jar",
+            "ext": {
+                "token": "./sites/pg/lib/tokenm.json",
+                "json": "./sites/pg/lib/tgsearch.json",
+                "keywords": "名称,片名,推荐",
+                "tgsearch_url": "http://127.0.0.1:10199",
+                "tgsearch_media_url": "http://127.0.0.1:10199",
+                "channellist": "leoziyuan,ucpanpan,ydypzyfx,clouddriveresources,NewQuark,New_Sharing,alypzyhzq|1000,Mbox115|1000,shares_115|1000,wanwansubchat|1000",
+                "proxy": "noproxy",
+                "douban": "./sites/pg/lib/douban.json",
+                "danmu": true
+            },
+            "style": {
+                "type": "rect",
+                "ratio": 0.7
+            }
+        },
         {
             "key": "直播转点播",
             "name": "🐼️┃电视┃直播",
@@ -56,7 +88,7 @@
         },
         {
             "key": "gqzx在线",
-            "name": "高清在线",
+            "name": "1080在线",
             "type": 3,
             "api": "csp_XBPQ",
             "searchable": 1,
@@ -1817,13 +1849,6 @@
                 "斯诺克",
                 "影视解说",
                 "爽文短剧",
-                "伦理",
-                "港台三级",
-                "韩国伦理",
-                "西方伦理",
-                "日本伦理",
-                "两性课堂",
-                "写真热舞",
                 "4K电影",
                 "有声动漫",
                 "女频恋爱",
@@ -1883,12 +1908,6 @@
                 "影视解说",
                 "爽文短剧",
                 "伦理",
-                "港台三级",
-                "韩国伦理",
-                "西方伦理",
-                "日本伦理",
-                "两性课堂",
-                "写真热舞",
                 "4K电影",
                 "有声动漫",
                 "女频恋爱",

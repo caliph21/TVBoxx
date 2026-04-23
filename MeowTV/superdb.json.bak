@@ -7,7 +7,7 @@
     "sites": [
         {
             "key": "drpy_js_豆瓣",
-            "name": "MeowTV💢v250124",
+            "name": "MeowTV💢v260123",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
@@ -21,17 +21,6 @@
             "playerType": 2,
             "searchable": 0,
             "jar": "./sites/肥/jar/spider.jar"
-        },
-        {
-            "key": "Meow肥羊",
-            "name": "🐑肥羊",
-            "type": 3,
-            "api": "csp_Douban",
-            "searchable": 0,
-            "changeable": 1,
-            "indexs": 1,
-            "jar": "./sites/pg/pg.jar",
-            "ext": "./sites/pg/lib/tokenm.json$$$./sites/pg/lib/douban.json"
         },
   
         {
